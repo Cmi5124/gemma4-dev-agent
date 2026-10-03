@@ -1,0 +1,33 @@
+# Competition datasets and generated outputs
+data/
+dataset/
+datasets/
+local/
+results/
+snapshots/
+graphs/
+embeddings/
+wheels/
+
+# Archives, arrays, tables, and packages
+*.tgz
+*.tar
+*.tar.gz
+*.npz
+*.npy
+*.parquet
+*.whl
+
+# Python and local environments
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets and machine-local files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
