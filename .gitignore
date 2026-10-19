@@ -3,6 +3,7 @@ data/
 dataset/
 datasets/
 local/
+/.local/
 results/
 snapshots/
 graphs/
