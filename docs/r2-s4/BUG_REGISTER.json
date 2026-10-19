@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "at_utc": "2026-10-19T15:15:57+00:00",
+  "scope": "R2-S4 bounded E2E stabilization; no general system audit",
+  "P0_observed": 0,
+  "findings": [
+    {
+      "finding_id": "R2S4-001",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P1",
+      "kind": "DEFECT",
+      "observed_status": "CLOSED_RUNTIME_VERIFIED",
+      "confidence": "VERIFIED",
+      "root_cause_group": "DOCKER_LIFECYCLE",
+      "description": "Official stop suppresses API errors; local close previously cleared the container ID without verifying removal. Final review preserves the create-response ID before SDK inspect and treats ambiguous creation as unresolved. The authorized CPU smoke reported cleanup PASS for both owned containers; independent checks confirmed both IDs absent and the pre-existing inventory unchanged.",
+      "affected_components": [
+        "Docker adapter"
+      ],
+      "blocking_scope": "Future Docker execution only",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-001",
+      "dependent_stages_skipped": [],
+      "error_message_sanitized": "Official stop suppresses API errors; local close cleared the container ID without verifying removal.",
+      "evidence_paths": [
+        "INDEPENDENT_FINDINGS_BEFORE_FIX.json",
+        "TARGETED_BEFORE_FIX.log",
+        "LOCAL_TESTS_FINAL.log",
+        ".local\\artifacts\\r2-s4\\20261018T041008Z-stabilization\\post-review-20261018T042040Z\\CREATE_WINDOW_BEFORE_FIX.log",
+        ".local\\artifacts\\r2-s4\\20261018T041008Z-stabilization\\post-review-20261018T042040Z\\LOCAL_TESTS_FINAL.log"
+      ],
+      "dependency_fanout": [
+        "Docker tools",
+        "Sandbox readiness"
+      ],
+      "critical_path_impact": "Future Docker execution only",
+      "remediation_priority": 1,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Actual Docker cleanup and absence verified for the trusted fixture; future ambiguous outcomes remain fail-closed",
+      "rollback": "Original source in before/; frozen v2 stays unchanged",
+      "runtime_evidence": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/DOCKER_RUNTIME_CLEANUP.json"
+    },
+    {
+      "finding_id": "R2S4-002",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P1",
+      "kind": "DEFECT",
+      "observed_status": "CLOSED_RUNTIME_VERIFIED",
+      "confidence": "VERIFIED",
+      "root_cause_group": "DOCKER_IMAGE_SELECTION",
+      "description": "Manager fallback tags and SDK containers.run implicit pull could violate the no-acquisition/exact-image requirement. Final adapter uses APIClient.create_container, not high-level create; use_config_proxy=False prevents implicit client-proxy environment merging.",
+      "affected_components": [
+        "Docker adapter"
+      ],
+      "blocking_scope": "Future Docker startup",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-002",
+      "dependent_stages_skipped": [],
+      "error_message_sanitized": "Manager fallback tags and SDK containers.run implicit pull could violate the no-acquisition/exact-image requirement.",
+      "evidence_paths": [
+        "official-source/swegemma/sandbox/docker.py",
+        "SDK_PRIMARY_SOURCES.json",
+        "LOCAL_TESTS_FINAL.log"
+      ],
+      "dependency_fanout": [
+        "Docker tools",
+        "Sandbox readiness"
+      ],
+      "critical_path_impact": "Future Docker startup",
+      "remediation_priority": 1,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "SDK create/start and exact-image inspection verified on the selected Linux host for the trusted fixture",
+      "rollback": "Original source in before/; frozen v2 stays unchanged",
+      "runtime_evidence": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/DOCKER_FIXTURE_RESULT.json"
+    },
+    {
+      "finding_id": "R2S4-003",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P1",
+      "kind": "DEFECT",
+      "observed_status": "CLOSED_RUNTIME_VERIFIED",
+      "confidence": "VERIFIED",
+      "root_cause_group": "DOCKER_INSPECTION",
+      "description": "Missing or malformed Mounts and missing Env were accepted as empty isolation evidence.",
+      "affected_components": [
+        "Docker adapter"
+      ],
+      "blocking_scope": "Docker boundary attestation",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-003",
+      "dependent_stages_skipped": [],
+      "error_message_sanitized": "Missing or malformed Mounts and missing Env were accepted as empty isolation evidence.",
+      "evidence_paths": [
+        "INDEPENDENT_FINDINGS_BEFORE_FIX.json",
+        "LOCAL_TESTS_FINAL.log"
+      ],
+      "dependency_fanout": [
+        "Docker tools",
+        "Sandbox readiness"
+      ],
+      "critical_path_impact": "Docker boundary attestation",
+      "remediation_priority": 1,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Live complete inspection passed for both trusted-fixture containers",
+      "rollback": "Original source in before/; frozen v2 stays unchanged",
+      "runtime_evidence": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/DOCKER_FIXTURE_RESULT.json"
+    },
+    {
+      "finding_id": "R2S4-004",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P2",
+      "kind": "DEFECT",
+      "observed_status": "CLOSED_LOCAL_TESTED",
+      "confidence": "VERIFIED",
+      "root_cause_group": "DOCKER_LIFECYCLE",
+      "description": "A second start could overwrite the owned container handle; now refused.",
+      "affected_components": [
+        "Docker adapter"
+      ],
+      "blocking_scope": "Docker lease ownership",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-004",
+      "dependent_stages_skipped": [],
+      "error_message_sanitized": "A second start could overwrite the owned container handle; now refused.",
+      "evidence_paths": [
+        "TARGETED_BEFORE_FIX.log",
+        "LOCAL_TESTS_FINAL.log"
+      ],
+      "dependency_fanout": [],
+      "critical_path_impact": "Docker lease ownership",
+      "remediation_priority": 2,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Single-start/failed-start cleanup regressions pass",
+      "rollback": "Original source in before/; frozen v2 stays unchanged"
+    },
+    {
+      "finding_id": "R2S4-005",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P1",
+      "kind": "ENVIRONMENT_BLOCKER",
+      "observed_status": "INTERMITTENT / ROOT_CAUSE_UNRESOLVED",
+      "confidence": "VERIFIED",
+      "root_cause_group": "DOCKER_ENDPOINT",
+      "description": "A prior preflight found the Ubuntu WSL Docker socket missing and stopped before container creation. After Windows restart and restored WSL integration, isolated SDK preflight and the trusted CPU smoke connected successfully. The cause of the earlier endpoint loss is not verified.",
+      "affected_components": [
+        "Docker adapter"
+      ],
+      "blocking_scope": "Real Docker tests",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-005",
+      "dependent_stages_skipped": [],
+      "error_message_sanitized": "Earlier WSL endpoint lookup found a missing socket; later preflight and smoke connected successfully.",
+      "evidence_paths": [
+        "LOCAL_DOCKER_READ_ONLY.json"
+      ],
+      "dependency_fanout": [
+        "Docker tools",
+        "Sandbox readiness"
+      ],
+      "critical_path_impact": "Real Docker tests",
+      "remediation_priority": 1,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Monitor recurrence; root cause remains NOT_VERIFIED. No Docker settings were changed.",
+      "rollback": "No source or Docker configuration change; report recurrence",
+      "runtime_evidence": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/CPU_TWO_CONTAINER_SMOKE_REPORT.md"
+    },
+    {
+      "finding_id": "R2S4-006",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P1",
+      "kind": "ENVIRONMENT_BLOCKER",
+      "observed_status": "CLOSED_CURRENTLY_VERIFIED",
+      "confidence": "VERIFIED",
+      "root_cause_group": "DOCKER_IMAGE_PROVENANCE",
+      "description": "The Owner-approved local sandbox image ID and build provenance were verified against the live Linux Engine: exact ID, platform, size, and payload-manifest label matched the immutable build record. This closes image availability for the bounded trusted fixture only; registry publication and scorer compatibility remain NOT_VERIFIED.",
+      "affected_components": [
+        "Docker adapter"
+      ],
+      "blocking_scope": "Docker/scorer readiness",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-006",
+      "dependent_stages_skipped": [],
+      "error_message_sanitized": "Earlier inspection could not establish an approved local image; current exact-image inspection passed.",
+      "evidence_paths": [
+        "LOCAL_DOCKER_READ_ONLY.json",
+        "OFFICIAL_RECIPE_IDENTITIES.json"
+      ],
+      "dependency_fanout": [
+        "Docker tools",
+        "Sandbox readiness"
+      ],
+      "critical_path_impact": "Docker/scorer readiness",
+      "remediation_priority": 1,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Local exact-image identity/provenance verified for trusted fixture; hidden scorer image remains NOT_VERIFIED. Do not substitute GPU model-host image",
+      "rollback": "No image change made during smoke; preserve approved local image",
+      "runtime_evidence": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/APPROVED_IMAGE_INSPECT.json"
+    },
+    {
+      "finding_id": "R2S4-007",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P1",
+      "kind": "ENVIRONMENT_BLOCKER",
+      "observed_status": "CLOSED_CURRENTLY_VERIFIED",
+      "confidence": "VERIFIED",
+      "root_cause_group": "DOCKER_HOST_DEPENDENCIES",
+      "description": "The selected isolated Linux Python3.13.16 virtual environment imports Docker SDK7.1.0 and required harness modules, connects to the Linux Engine, and provides native Linux workspace semantics. This closes the bounded fixture host/runtime prerequisite only.",
+      "affected_components": [
+        "Docker adapter"
+      ],
+      "blocking_scope": "CPU Docker fixture",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-007",
+      "dependent_stages_skipped": [],
+      "error_message_sanitized": "The earlier tested environment lacked SDK/Linux semantics; the selected isolated Linux venv and Engine connection now pass.",
+      "evidence_paths": [
+        "LOCAL_DOCKER_READ_ONLY.json",
+        "LOCAL_TESTS_FINAL.log",
+        "DEPENDENCY_ACQUISITION_PROPOSAL.json"
+      ],
+      "dependency_fanout": [
+        "Docker tools",
+        "Sandbox readiness"
+      ],
+      "critical_path_impact": "CPU Docker fixture",
+      "remediation_priority": 1,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Selected isolated Linux Python3.13 venv, SDK, imports, and Engine connection verified; no package installed during smoke",
+      "rollback": "No dependency or environment changes made during smoke",
+      "runtime_evidence": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/PREFLIGHT_LINUX.json"
+    },
+    {
+      "finding_id": "R2S4-008",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P1",
+      "kind": "VERIFICATION_GAP",
+      "observed_status": "OPEN_NOT_VERIFIED",
+      "confidence": "NOT_VERIFIED",
+      "root_cause_group": "SCORER_CONTRACT",
+      "description": "Default public Docker contract is known; hidden scorer backend, image digest, daemon endpoint and official task acceptance are not available from inspected artifacts.",
+      "affected_components": [
+        "Production/scorer claims"
+      ],
+      "blocking_scope": "Production/scorer claims",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-008",
+      "dependent_stages_skipped": [
+        "Real Docker fixture"
+      ],
+      "error_message_sanitized": "Default public Docker contract is known; hidden scorer backend, image digest, daemon endpoint and official task acceptance are not available from inspected artifacts.",
+      "evidence_paths": [
+        "DOCKER_SCORER_CONTRACT.md"
+      ],
+      "dependency_fanout": [
+        "Docker tools",
+        "Sandbox readiness"
+      ],
+      "critical_path_impact": "Production/scorer claims",
+      "remediation_priority": 1,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Organizer configuration or separately authorized actual scorer-compatible validation; synthetic fixture cannot certify scorer",
+      "rollback": "Original source in before/; frozen v2 stays unchanged"
+    },
+    {
+      "finding_id": "R2S4-009",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P2",
+      "kind": "VERIFICATION_GAP",
+      "observed_status": "OPEN_NOT_VERIFIED",
+      "confidence": "NOT_VERIFIED",
+      "root_cause_group": "MODEL_POLICY_RECOVERY",
+      "description": "Real v2 Gemma made zero denied attempts. Controller and local denial recovery passed, distinct from genuine Gemma recovery.",
+      "affected_components": [
+        "Genuine model denial coverage"
+      ],
+      "blocking_scope": "Genuine model denial coverage",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-009",
+      "dependent_stages_skipped": [
+        "Real Docker fixture"
+      ],
+      "error_message_sanitized": "Real v2 Gemma made zero denied attempts. Controller and local denial recovery passed, distinct from genuine Gemma recovery.",
+      "evidence_paths": [
+        ".local\\artifacts\\r2-s3\\20261017T125656Z-recovery-gpu-v2\\R2_S3_V2_EVALUATION_FINAL.json",
+        "local-denial-e2e/trajectory.jsonl"
+      ],
+      "dependency_fanout": [],
+      "critical_path_impact": "Genuine model denial coverage",
+      "remediation_priority": 2,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Future separately authorized targeted runtime only if needed; no forced PASS",
+      "rollback": "Original source in before/; frozen v2 stays unchanged"
+    },
+    {
+      "finding_id": "R2S4-010",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P2",
+      "kind": "ADVISORY",
+      "observed_status": "OPEN_NONBLOCKING_FOR_OBSERVED_PATH",
+      "confidence": "VERIFIED",
+      "root_cause_group": "GLOBAL_METADATA",
+      "description": "Base/overlay global pip check returned1 with6/11 conflict lines; scoped resolver/install and real E2E passed.",
+      "affected_components": [
+        "Unexecuted dependency paths"
+      ],
+      "blocking_scope": "Unexecuted dependency paths",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-010",
+      "dependent_stages_skipped": [
+        "Real Docker fixture"
+      ],
+      "error_message_sanitized": "Base/overlay global pip check returned1 with6/11 conflict lines; scoped resolver/install and real E2E passed.",
+      "evidence_paths": [
+        ".local\\artifacts\\r2-s3\\20261017T125656Z-recovery-gpu-v2\\R2_S3_V2_EVALUATION_FINAL.json"
+      ],
+      "dependency_fanout": [],
+      "critical_path_impact": "Unexecuted dependency paths",
+      "remediation_priority": 2,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Do not modify known-good GPU packages without a demonstrated failure",
+      "rollback": "Original source in before/; frozen v2 stays unchanged"
+    },
+    {
+      "finding_id": "R2S4-011",
+      "run_id": "20261018T041008Z-stabilization",
+      "timestamp_utc": "2026-10-18T04:19:53.680348+00:00",
+      "severity": "P3",
+      "kind": "DOCUMENTATION",
+      "observed_status": "CLOSED_UPDATED",
+      "confidence": "VERIFIED",
+      "root_cause_group": "STATUS_DRIFT",
+      "description": "Roadmap pointer still described R2-S3 as local-only/in progress after the accepted real v2 result.",
+      "affected_components": [
+        "Canonical project status"
+      ],
+      "blocking_scope": "Canonical project status",
+      "gate/stage": "R2-S4 stabilization",
+      "check_id": "R2S4-011",
+      "dependent_stages_skipped": [],
+      "error_message_sanitized": "Roadmap pointer still described R2-S3 as local-only/in progress after the accepted real v2 result.",
+      "evidence_paths": [
+        "STATUS_AND_CODE.diff"
+      ],
+      "dependency_fanout": [],
+      "critical_path_impact": "Canonical project status",
+      "remediation_priority": 3,
+      "owner": "project owner / Codex local remediation",
+      "verification_required": "Roadmap/status/baseline pointers updated with trusted/production scope distinction",
+      "rollback": "Original source in before/; frozen v2 stays unchanged"
+    },
+    {
+      "finding_id": "R2S4-012",
+      "run_id": "post-review-20261018T042040Z",
+      "timestamp_utc": "2026-10-18T04:23:12.636246+00:00",
+      "severity": "P1",
+      "kind": "DEFECT",
+      "observed_status": "CLOSED_RUNTIME_VERIFIED",
+      "confidence": "VERIFIED",
+      "root_cause_group": "DOCKER_LIFECYCLE",
+      "description": "SDK high-level create calls inspect before returning Container; an inspect failure could lose the created ID. Low-level create now records the ID first. Lost/malformed create responses retain unresolved state and fail cleanup/retry instead of claiming PASS.",
+      "affected_components": [
+        "DockerLease.start",
+        "DockerLease.close"
+      ],
+      "blocking_scope": "Future Docker execution; no impact on frozen trusted subprocess v2",
+      "evidence_paths": [
+        ".local\\artifacts\\r2-s4\\20261018T041008Z-stabilization\\post-review-20261018T042040Z\\CREATE_WINDOW_BEFORE_FIX.log",
+        ".local\\artifacts\\r2-s4\\20261018T041008Z-stabilization\\post-review-20261018T042040Z\\LOCAL_TESTS_FINAL.log"
+      ],
+      "verification_required": "Approved Docker transport and cleanup verified for trusted fixture; scorer validation remains separate",
+      "owner": "Codex local fix / owner environment provisioning",
+      "rollback": "Append-only checkpoint before/ and original initial before/ snapshots",
+      "runtime_evidence": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/DOCKER_FIXTURE_RESULT.json"
+    }
+  ],
+  "infrastructure_risks": [
+    {
+      "finding_id": "INFRA-WSL-001",
+      "run_id": "20261019T130248Z-two-container-smoke",
+      "severity": "P2",
+      "kind": "ENVIRONMENT_INTERMITTENCY",
+      "observed_status": "INTERMITTENT / ROOT_CAUSE_UNRESOLVED",
+      "confidence": "VERIFIED",
+      "root_cause_status": "NOT_VERIFIED",
+      "description": "An earlier preflight failed before container creation because the Ubuntu WSL Docker socket was absent. After Windows restart and WSL integration restoration, isolated Python Docker SDK 7.1.0 connected to Engine 29.6.1 and the authorized trusted CPU two-container smoke passed. The cause of endpoint loss is not established.",
+      "evidence_paths": [
+        ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/PREFLIGHT_FAILURE.json",
+        ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/PREFLIGHT_LINUX.json",
+        ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/CPU_TWO_CONTAINER_SMOKE_REPORT.md"
+      ],
+      "action": "Monitor recurrence; do not infer or claim root cause."
+    }
+  ],
+  "current_state": {
+    "run_id": "20261019T130248Z-two-container-smoke/smoke-run-01",
+    "precheck": "PASS",
+    "docker_sdk_connected": true,
+    "local_docker_sandbox_verified": "PASS_TRUSTED_FIXTURE_SCOPE",
+    "local_docker_two_container_pass": true,
+    "containers_created": 2,
+    "containers_removed_and_absence_verified": true,
+    "frozen_baselines_reverified": "7/7 unchanged",
+    "remaining_not_verified": [
+      "Production/hidden-scorer compatibility",
+      "Genuine Gemma GPU inference in the Docker fixture",
+      "Genuine Gemma policy-denial recovery"
+    ],
+    "stable_baseline_ready": false
+  },
+  "confirmed_local_defect_root_causes": 3,
+  "note": "Multiple lifecycle symptoms grouped; verification gaps and environment blockers are not claimed as observed model failures",
+  "readiness": "R2_S4_LOCAL_DOCKER_FIXTURE_PASS_WITH_RESIDUALS",
+  "STABLE_BASELINE_READY": false,
+  "latest_evidence_directory": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01",
+  "tests": {
+    "run": 251,
+    "pass": 249,
+    "skip": 2
+  },
+  "gate_review": {
+    "date": "2026-10-19",
+    "decision": "LOCAL_DOCKER_TWO_CONTAINER_PASS_WITH_RESIDUALS",
+    "STABLE_BASELINE_READY": false,
+    "document": "docs/r2-s4/GATE_REVIEW.md",
+    "severity_changes": [],
+    "owner_disposition_required": [
+      "R2S4-005 overlapping INFRA-WSL-001: residual P1 infrastructure risk"
+    ],
+    "scoped_NOT_VERIFIED": [
+      "R2S4-008 production/hidden scorer compatibility",
+      "R2S4-009 genuine Gemma policy-denial recovery"
+    ]
+  }
+}
