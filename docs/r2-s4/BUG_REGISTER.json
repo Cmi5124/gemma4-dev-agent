@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "at_utc": "2026-10-19T15:15:57+00:00",
+  "at_utc": "2026-10-20T05:54:30.753441+00:00",
   "scope": "R2-S4 bounded E2E stabilization; no general system audit",
   "P0_observed": 0,
   "findings": [
@@ -155,7 +155,10 @@
       "dependent_stages_skipped": [],
       "error_message_sanitized": "Earlier WSL endpoint lookup found a missing socket; later preflight and smoke connected successfully.",
       "evidence_paths": [
-        "LOCAL_DOCKER_READ_ONLY.json"
+        "LOCAL_DOCKER_READ_ONLY.json",
+        ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/PREFLIGHT_FAILURE.json",
+        ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/PREFLIGHT_LINUX.json",
+        ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/CPU_TWO_CONTAINER_SMOKE_REPORT.md"
       ],
       "dependency_fanout": [
         "Docker tools",
@@ -166,7 +169,55 @@
       "owner": "project owner / Codex local remediation",
       "verification_required": "Monitor recurrence; root cause remains NOT_VERIFIED. No Docker settings were changed.",
       "rollback": "No source or Docker configuration change; report recurrence",
-      "runtime_evidence": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/CPU_TWO_CONTAINER_SMOKE_REPORT.md"
+      "runtime_evidence": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/CPU_TWO_CONTAINER_SMOKE_REPORT.md",
+      "aliases": [
+        "INFRA-WSL-001"
+      ],
+      "root_cause_status": "ROOT_CAUSE_UNRESOLVED",
+      "owner_risk_disposition": {
+        "decision": "ACCEPT_BOUNDED_CARRY_FORWARD",
+        "report_status": "ACCEPTED_BOUNDED",
+        "authority": "Explicit project owner message on 2026-10-19",
+        "scope": "Local Docker infrastructure availability only",
+        "conditions": [
+          {
+            "id": 1,
+            "requirement": "Live Docker CLI plus SDK preflight before every execution in the Docker scope."
+          },
+          {
+            "id": 2,
+            "requirement": "Verify exact image identity, network isolation and resource restrictions."
+          },
+          {
+            "id": 3,
+            "requirement": "Fail closed when endpoint or isolation is invalid."
+          },
+          {
+            "id": 4,
+            "requirement": "No automatic restart, retry or system-configuration change."
+          },
+          {
+            "id": 5,
+            "requirement": "Preserve container ownership and cleanup evidence."
+          },
+          {
+            "id": 6,
+            "requirement": "On recurrence reassess continuation of Docker-dependent operations."
+          },
+          {
+            "id": 7,
+            "requirement": "Consolidate the P1/P2 records of the same symptom without loss of evidence."
+          }
+        ],
+        "security_integrity_waiver": false,
+        "fixed": false,
+        "document": "docs/r2-s4/OWNER_RISK_DISPOSITION.md"
+      },
+      "gate_disposition": {
+        "blocks_stable_baseline": false,
+        "reason": "Explicit owner bounded risk disposition permitted by roadmap section 5; unresolved P1 retained",
+        "future_execution_blocked_if": "Any mandatory CLI/SDK preflight, image, isolation, resource or cleanup condition fails; recurrence requires continuation reassessment"
+      }
     },
     {
       "finding_id": "R2S4-006",
@@ -266,7 +317,15 @@
       "remediation_priority": 1,
       "owner": "project owner / Codex local remediation",
       "verification_required": "Organizer configuration or separately authorized actual scorer-compatible validation; synthetic fixture cannot certify scorer",
-      "rollback": "Original source in before/; frozen v2 stays unchanged"
+      "rollback": "Original source in before/; frozen v2 stays unchanged",
+      "gate_disposition": {
+        "readiness_assessment": "Public contract/topology and trusted local Docker lifecycle verified; hidden scorer and production task acceptance remain NOT_VERIFIED",
+        "blocks_r2_s4_accepted_stable_baseline": false,
+        "blocks_production_scorer_claims_and_untrusted_execution": true,
+        "release_verification_required": true,
+        "reason": "P1 verification gap with NOT_VERIFIED confidence, not a demonstrated defect in the accepted trusted baseline; section 11 readiness ownership is documented, not waived",
+        "document": "docs/r2-s4/GATE_REVIEW.md"
+      }
     },
     {
       "finding_id": "R2S4-009",
@@ -397,7 +456,14 @@
         ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/PREFLIGHT_LINUX.json",
         ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01/CPU_TWO_CONTAINER_SMOKE_REPORT.md"
       ],
-      "action": "Monitor recurrence; do not infer or claim root cause."
+      "action": "Monitor recurrence; do not infer or claim root cause.",
+      "record_role": "HISTORICAL_ALIAS",
+      "canonical_finding_id": "R2S4-005",
+      "historical_severity": "P2",
+      "canonical_current_severity": "P1",
+      "count_as_independent_risk": false,
+      "root_cause_group": "DOCKER_ENDPOINT",
+      "owner_disposition_reference": "R2S4-005.owner_risk_disposition"
     }
   ],
   "current_state": {
@@ -414,30 +480,69 @@
       "Genuine Gemma GPU inference in the Docker fixture",
       "Genuine Gemma policy-denial recovery"
     ],
-    "stable_baseline_ready": false
+    "stable_baseline_ready": true,
+    "r2_s4": "DONE_ACCEPTED_TRUSTED_BASELINE",
+    "r2_s5": "ENTRY_READY_NOT_STARTED",
+    "owner_risk_disposition": "ACCEPTED_BOUNDED"
   },
   "confirmed_local_defect_root_causes": 3,
   "note": "Multiple lifecycle symptoms grouped; verification gaps and environment blockers are not claimed as observed model failures",
-  "readiness": "R2_S4_LOCAL_DOCKER_FIXTURE_PASS_WITH_RESIDUALS",
-  "STABLE_BASELINE_READY": false,
-  "latest_evidence_directory": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01",
+  "readiness": "R2_S4_DONE_ACCEPTED_TRUSTED_BASELINE",
+  "STABLE_BASELINE_READY": true,
+  "latest_evidence_directory": ".local/artifacts/r2-s4/20261019T155313Z-owner-risk-disposition",
   "tests": {
     "run": 251,
     "pass": 249,
     "skip": 2
   },
   "gate_review": {
-    "date": "2026-10-19",
-    "decision": "LOCAL_DOCKER_TWO_CONTAINER_PASS_WITH_RESIDUALS",
-    "STABLE_BASELINE_READY": false,
+    "date": "2026-10-20",
+    "decision": "DONE_ACCEPTED_TRUSTED_BASELINE",
+    "STABLE_BASELINE_READY": true,
+    "R2_S5_ENTRY_READY": true,
+    "R2_S5_STARTED": false,
     "document": "docs/r2-s4/GATE_REVIEW.md",
     "severity_changes": [],
-    "owner_disposition_required": [
-      "R2S4-005 overlapping INFRA-WSL-001: residual P1 infrastructure risk"
-    ],
+    "owner_risk_disposition": "ACCEPTED_BOUNDED",
+    "owner_disposition_required": [],
     "scoped_NOT_VERIFIED": [
       "R2S4-008 production/hidden scorer compatibility",
       "R2S4-009 genuine Gemma policy-denial recovery"
-    ]
-  }
+    ],
+    "accepted_regression": {
+      "tests": 251,
+      "pass": 249,
+      "skip": 2,
+      "source_test_hashes_matched": 13,
+      "rerun_this_review": false
+    },
+    "no_security_integrity_waiver": true
+  },
+  "risk_consolidation": {
+    "canonical_finding_id": "R2S4-005",
+    "aliases": [
+      "INFRA-WSL-001"
+    ],
+    "current_severity": "P1",
+    "root_cause_status": "ROOT_CAUSE_UNRESOLVED",
+    "distinct_current_infrastructure_risks": 1,
+    "evidence_preserved": true
+  },
+  "runtime_evidence_directory": ".local/artifacts/r2-s4/20261019T130248Z-two-container-smoke/smoke-run-01",
+  "gate_review_history": [
+    {
+      "date": "2026-10-19",
+      "decision": "LOCAL_DOCKER_TWO_CONTAINER_PASS_WITH_RESIDUALS",
+      "STABLE_BASELINE_READY": false,
+      "document": "docs/r2-s4/GATE_REVIEW.md",
+      "severity_changes": [],
+      "owner_disposition_required": [
+        "R2S4-005 overlapping INFRA-WSL-001: residual P1 infrastructure risk"
+      ],
+      "scoped_NOT_VERIFIED": [
+        "R2S4-008 production/hidden scorer compatibility",
+        "R2S4-009 genuine Gemma policy-denial recovery"
+      ]
+    }
+  ]
 }

@@ -1,13 +1,15 @@
 # R2-S3 closeout / R2-S4 stabilization milestone
 
-Current acceptance review (2026-10-19): [Gate Review](GATE_REVIEW.md).
-Trusted Docker execution passed. Stable readiness remains NO pending explicit
-disposition of the overlapping P1/P2 infrastructure entries; missing genuine
-Gemma denial coverage and hidden scorer results are scoped separately there.
+Current acceptance review (2026-10-20): [Gate Review](GATE_REVIEW.md).
+Trusted Docker execution passed. R2-S4 is DONE for the accepted baseline;
+STABLE_BASELINE_READY is YES after the owner's ACCEPTED_BOUNDED infrastructure
+risk disposition. Canonical P1 remains ROOT_CAUSE_UNRESOLVED. Genuine Gemma
+denial coverage and hidden scorer results remain NOT_VERIFIED, scoped there.
 Earlier dated environment descriptions below are retained as history.
 
 Client date2026-10-18. R2-S3 CLOSED_TRUSTED_FUNCTIONAL_E2E.
-R2-S4 IN_PROGRESS / LOCAL_DOCKER_TWO_CONTAINER_PASS_WITH_RESIDUALS; not STABLE_BASELINE_READY.
+The earlier R2-S4 IN_PROGRESS/NO readiness decision below is historical and
+superseded only by the final 2026-10-20 review linked above.
 
 ## VERIFIED
 

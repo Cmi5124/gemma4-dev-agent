@@ -186,3 +186,22 @@ Sắp hạng theo: **safety/integrity (P0) > critical-path block (P1) > common r
 R2-S3 closeout / R2-S4 local stabilization (2026-10-18): trusted functional E2E v2 is CLOSED and locked in docs/runtime/GEMMA_E2E_TRUSTED_V2_BASELINE.json. 711 historical manifest entries plus frozen B0–B3 verified unchanged. R2-S4 collected Docker image-selection, cleanup and incomplete-inspection defects before fixing; explicit create/start prevents manager fallback/implicit pull, cleanup verifies absence and retains failed handles, missing Mounts/Env fail closed; double start rejected.248 local tests:246 PASS/2 SKIP. Trusted local ADK/controller denial→repair→pristine tests PASS. These are not new Gemma or Docker execution results. Current Linux Docker named pipe unavailable, Docker SDK missing in local tested environment; immutable sandbox image/provenance unresolved. CPU two-container fixture candidate prepared with execution guard closed; Linux Python required. No image/package download/install, container creation, Kaggle run, publication or submission. R2-S4 remains LOCAL_VALIDATED_SANDBOX_BLOCKED; STABLE_BASELINE_READY is false. Gemma denial recovery and hidden scorer remain NOT_VERIFIED. Evidence: `.local/artifacts/r2-s4/20261018T041008Z-stabilization/`.
 
 R2-S3 accepted scope is the owner-approved trusted synthetic issue, not hidden scoring or an untrusted benchmark task. R2-S4 now owns production sandbox/scorer readiness; the five-phase schedule and historical target dates remain unchanged. No R2-S5 work is started.
+
+## Current gate disposition — 2026-10-20
+
+The unchanged section 5 exit has been reviewed against the final regression and
+accepted genuine Gemma E2E plus trusted Docker evidence. R2-S4 is DONE for that
+accepted baseline; STABLE_BASELINE_READY is YES after explicit owner
+ACCEPT_BOUNDED_CARRY_FORWARD for the single P1 Docker availability risk
+R2S4-005 / historical INFRA-WSL-001. Severity remains P1 and root cause unresolved;
+all seven execution conditions apply without security/integrity waiver.
+
+Section 11 production/scorer readiness ownership is preserved. Public contract,
+image/topology and actual trusted Docker lifecycle are documented; R2S4-008
+production/hidden-scorer compatibility is still OPEN_NOT_VERIFIED and blocks those
+release claims and untrusted execution. Genuine Gemma denial recovery and the
+combined genuine Gemma + Docker path are separately NOT_VERIFIED.
+
+R2-S5 ENTRY_READY is YES but NOT_STARTED. No new implementation or execution is
+authorized. Final review: [R2-S4 Gate Review](../r2-s4/GATE_REVIEW.md).
+Owner conditions: [Risk disposition](../r2-s4/OWNER_RISK_DISPOSITION.md).

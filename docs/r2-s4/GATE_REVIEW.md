@@ -1,9 +1,16 @@
-# R2-S4 gate review — 2026-10-19
+# R2-S4 final gate review — 2026-10-20
 
 ## Decision
 
-**R2-S4_GATE_REVIEW: LOCAL_DOCKER_TWO_CONTAINER_PASS_WITH_RESIDUALS.**
-**STABLE_BASELINE_READY: NO.** Git checkpoint readiness is a separate decision.
+**OWNER_RISK_DISPOSITION: ACCEPTED_BOUNDED.**
+**R2-S4_GATE_REVIEW: DONE — STABLE_BASELINE_READY: YES.**
+**R2-S5 ENTRY_READY: YES; NOT_STARTED.**
+
+This decision covers the accepted trusted functional baseline and its documented
+Docker verification scope. It is not production, hidden-scorer, arbitrary
+untrusted-task or combined real Gemma + Docker certification. The earlier review
+with readiness NO remains preserved in commit
+`cd52b57fb9bd30c28a0bef1f7e77b9176ec792b0` and its local evidence.
 
 Acceptance authority: adopted roadmap v2.0, section 5, in
 `docs/planning/GEMMA4_ROADMAP_V2_0_FUNCTIONAL_FIRST_2026-10-15.md`.
@@ -47,7 +54,7 @@ their exact commands are recorded in the review evidence.
 
 | Finding | Existing severity/status | Gate disposition |
 | --- | --- | --- |
-| R2S4-005 / INFRA-WSL-001 | P1 environment blocker and overlapping P2 intermittency; root cause unresolved | Docker operation is proven for the accepted run, but reliable availability is not. Keep severity unchanged. Owner disposition of the residual P1, reconciled with the P2 entry, is required before declaring the stable gate. |
+| R2S4-005 / INFRA-WSL-001 | One current P1 risk; original P2 record retained as historical alias; root cause unresolved | Owner ACCEPT_BOUNDED_CARRY_FORWARD, subject to all seven mandatory conditions in OWNER_RISK_DISPOSITION.md. Not fixed or closed; invalid preflight/isolation still blocks execution. |
 | R2S4-008 | P1 production/scorer verification gap, NOT_VERIFIED | R2-S4 documents contract/readiness and fails closed for untrusted execution. Actual hidden-scorer/production acceptance remains a release blocker for that claim, to be verified before R2-S5 release. It does not invalidate the trusted Docker PASS. |
 | R2S4-009 | P2 genuine Gemma denial recovery, NOT_VERIFIED | Local/controller denial recovery is tested. Real Gemma v2 had zero denials; carry the explicit coverage gap forward. No roadmap requirement mandates a new denial-generating GPU run to close R2-S4. |
 | R2S4-010 | P2 global pip-check advisory | Carry forward as nonblocking for the observed working paths; reassess only with evidence of impact. |
@@ -55,19 +62,32 @@ their exact commands are recorded in the review evidence.
 No P0 was observed in the reviewed run. Unknown root cause is not a confirmed
 security defect or a claim of repair. No severity is silently downgraded.
 
-## Minimum R2-S4 closeout
+## Final acceptance against roadmap sections 5 and 11
 
-1. Obtain one explicit owner disposition for the residual infrastructure risk:
-   retain P1 as blocking until targeted recurrence evidence resolves it, or accept
-   a bounded carry-forward with live fail-closed preflight before execution,
-   no automatic retry/restart, retained container ownership and evidence on error.
-   Reconcile the duplicate entries without inventing a root cause. This proposal
-   is not an accepted waiver and does not waive security/integrity.
-2. Confirm mandatory regression coverage against the preserved candidate and
-   documented skips; retain actual CPU runtime evidence already obtained.
-3. Re-evaluate `STABLE_BASELINE_READY` against the unchanged roadmap contract.
+Section 5 states: "P0/P1 đã xác nhận trong release scope đóng hoặc risk disposition
+do owner quyết định (không waiver security/integrity)" and requires mandatory tests,
+E2E regression, transparent P2/P3 management and complete evidence. The complete
+exit text and section 11 were read without changing either acceptance requirement.
 
-No Docker rerun, build, pull or GPU execution is needed for this review.
+| Exit obligation | Evidence-backed disposition |
+| --- | --- |
+| Mandatory regression on candidate | Historical final suite: 251 tests, 249 PASS, two documented skips. All 13 recorded source/test hashes still match. Coverage includes startup/import, session/correlation, timeout/recovery, patch, sandbox/security, provenance and parser/worker checks. |
+| Skip disposition | Optional historical wheel test lacked its opt-in input; one Windows symlink test lacked host privilege. Other containment/boundary tests passed; Linux Docker runtime inspection and exact trusted-fixture scope are separately evidenced. These skips do not certify untested symlink scenarios or arbitrary repositories. |
+| E2E regression | Actual local ADK/controller regression, accepted genuine Gemma v2 and later real two-container trusted Docker evidence retained. Gemma v2: 6 model calls / 5 tools, patch/pristine 3/3 PASS. Docker: actual official tools, fresh-container patch verification 3/3 PASS and independent cleanup. These distinct executions are not combined into an unobserved Gemma+Docker PASS. |
+| Confirmed P0/P1 | No observed P0; local image-selection/inspection/cleanup defects runtime-verified closed in their tested scope. Residual availability P1 has the explicit bounded owner disposition, with no security/integrity exemption. |
+| P2/P3 and verification gaps | Managed explicitly in BUG_REGISTER.json; genuine model denial recovery remains NOT_VERIFIED, global pip advisory remains nonblocking only for observed paths, historical helper EOF warning remains documented P3. |
+| Logs/reproducible candidate | 35 prior gate-checkpoint, 31 CPU-envelope, 36 final regression and 101 Gemma-v2 manifest entries rehashed PASS; preserved candidate/source and seven frozen baseline items retain their pins. No run repeated. |
+| Section 11 production sandbox/scorer readiness ownership | R2-S4 completed public contract/topology/image/lifecycle assessment and actual trusted Docker verification. R2S4-008 remains an OPEN_NOT_VERIFIED P1 verification gap for production/scorer claims, not a demonstrated defect of the accepted baseline. Release/untrusted operations remain blocked pending that evidence. Section 11 does not specify a hidden-scorer runtime PASS as a separate stable-baseline exit. |
+
+Result: the unchanged section 5 exit is met for the accepted baseline after the
+explicit owner disposition. R2-S4 is DONE in that scope. This does not close
+R2S4-008, lower its severity or waive any production security requirement.
+
+Full stabilization matrix: [Bug sweep report](BUG_SWEEP_REPORT.md).
+Owner conditions: [Risk disposition](OWNER_RISK_DISPOSITION.md).
+Final review evidence:
+`.local/artifacts/r2-s4/20261019T155313Z-owner-risk-disposition/`.
+No Docker rerun, build, pull, GPU execution or source edit occurred in this review.
 
 ## NOT_VERIFIED and next sprint
 
@@ -76,13 +96,13 @@ remain NOT_VERIFIED. Genuine Gemma plus this Docker transport has not been joint
 executed. A trusted deterministic Docker test and a separate genuine Gemma test
 do not prove that combined path or production safety for arbitrary repositories.
 
-R2-S5 is planning-only until the R2-S4 gate decision. See
+R2-S5 entry is ready following this gate decision, but remains NOT_STARTED. See
 [R2-S5 handoff](R2_S5_HANDOFF_PLAN.md). No new implementation or execution
-permission follows from the handoff or from the Git checkpoint.
+permission follows from the handoff, disposition or documentation checkpoint.
 
 ## Evidence labels
 
-VERIFIED statements above are backed by saved execution records and this review's
-hash checks. Sprint allocation and risk treatment proposals are INFERRED from
-the adopted acceptance contract. No ASSUMED result is used for PASS. The explicit
-NOT_VERIFIED items remain open.
+VERIFIED facts above are backed by saved records, owner authorization and this
+review's hash checks. The gate conclusion and allocation of the scoped release
+verification gap are INFERRED by applying the unchanged roadmap to those facts.
+No ASSUMED result is used for PASS. The explicit NOT_VERIFIED items remain open.
