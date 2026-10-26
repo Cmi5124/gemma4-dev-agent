@@ -1,0 +1,29 @@
+{
+  "issue_id": "CASR-SP01-R1-001",
+  "baseline": {
+    "file": "b1_frozen_reference.zip",
+    "bytes": 2169,
+    "sha256": "A8B4B940F1253EC107003F2417AFDFE8A9E498D9848F255EB31FFC1FB6D28B57",
+    "source_identity": "Frozen B1 submission archive; owner-approved immutable SHA-256",
+    "import_verification": "VERIFIED_SHA256_AT_IMPORT",
+    "runtime_validation": "LOCAL_FIXTURE_SHA256_ONLY_NO_EXTERNAL_ARCHIVE_REQUIRED"
+  },
+  "trusted_task": {
+    "file": "trusted_addition_task.json",
+    "sha256": "6D461C777E672BE6EB75B53400ED42E08B7E337B7B0A2FF9A7F5E714B39C79CF",
+    "source_artifact_id": "r2-s5/20261020T121738Z-wp2-cpu-authorized-retry/INPUT_IDENTITIES.json",
+    "source_sha256": "CCEC5AB983AE6338433D71E5ECB2F1FACEAD5E999C75E3A51B466D9D83E1992C",
+    "source_verification": "VERIFIED_SOURCE_HASH_AND_ALLOWLIST_PROJECTION_AT_IMPORT",
+    "source_available_at_import": true,
+    "external_source_revalidation": "NOT_PERFORMED_BY_CONTRACT_TESTS",
+    "allowed_fields": [
+      "instance_id",
+      "repo",
+      "base_commit",
+      "problem_statement"
+    ],
+    "runtime_claim": "PINNED_LOCAL_PROJECTION_INTEGRITY_NOT_FRESH_UPSTREAM_AUTHENTICITY"
+  },
+  "imported_utc": "2026-10-26T13:29:02.068879+00:00",
+  "immutability": "Reference bytes are SHA-pinned; no automatic regeneration/download/fallback. Changes need separate owner review. This is not a C1 candidate freeze."
+}

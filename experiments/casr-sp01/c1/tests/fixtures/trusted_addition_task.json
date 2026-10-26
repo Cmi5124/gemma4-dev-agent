@@ -1,0 +1,6 @@
+{
+  "instance_id": "r2_s5_verifier_addition",
+  "repo": "local/r2-s5-trusted-addition",
+  "base_commit": "dfa5fb35f58d87cde55c38ac2e9dc7a204c75df1",
+  "problem_statement": "Fix calculator.add so it returns the arithmetic sum."
+}
