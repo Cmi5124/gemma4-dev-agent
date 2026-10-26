@@ -1,0 +1,285 @@
+{
+  "scope": "TEST_ONLY_SPECIFICATION_CASES_NOT_MODEL_TRAJECTORIES",
+  "cases": [
+    {
+      "id": "completed_relevant_test_pass",
+      "feedback": {
+        "completed": true,
+        "exit_code": 0,
+        "stdout": "1 selected test passed",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "warning_on_stderr_does_not_erase_success",
+      "feedback": {
+        "completed": true,
+        "exit_code": 0,
+        "stdout": "1 selected test passed",
+        "stderr": "nonfatal diagnostic",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "no_tests_collected_is_not_pass",
+      "feedback": {
+        "completed": true,
+        "exit_code": 0,
+        "stdout": "Ran 0 tests",
+        "stderr": "",
+        "tests_run": 0,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "successful_search_is_not_verification",
+      "feedback": {
+        "completed": true,
+        "exit_code": 0,
+        "stdout": "1 selected test passed",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": false,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "missing_stdout_and_stderr",
+      "feedback": {
+        "completed": true,
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "nonzero_without_code_link",
+      "feedback": {
+        "completed": true,
+        "exit_code": 1,
+        "stdout": "selected test failed",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "completed_assertion_with_source_link",
+      "feedback": {
+        "completed": true,
+        "exit_code": 1,
+        "stdout": "AssertionError in selected target",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "selected target source and assertion inspected",
+        "environment_error": null
+      },
+      "expected": "CODE_FAILURE"
+    },
+    {
+      "id": "code_link_without_diagnostics",
+      "feedback": {
+        "completed": true,
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "unsubstantiated link",
+        "environment_error": null
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "missing_completion",
+      "feedback": {
+        "completed": null,
+        "exit_code": 0,
+        "stdout": "1 selected test passed",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "boolean_exit_is_invalid",
+      "feedback": {
+        "completed": true,
+        "exit_code": true,
+        "stdout": "1 selected test passed",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "negative_test_count_is_invalid",
+      "feedback": {
+        "completed": true,
+        "exit_code": 0,
+        "stdout": "1 selected test passed",
+        "stderr": "",
+        "tests_run": -1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "missing_exit_status",
+      "feedback": {
+        "completed": true,
+        "exit_code": null,
+        "stdout": "1 selected test passed",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": null
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "evidenced_dependency",
+      "feedback": {
+        "completed": false,
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "evidenced dependency failure",
+        "tests_run": 0,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": "dependency"
+      },
+      "expected": "ENVIRONMENT_OR_TOOL_FAILURE"
+    },
+    {
+      "id": "evidenced_permission",
+      "feedback": {
+        "completed": false,
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "evidenced permission failure",
+        "tests_run": 0,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": "permission"
+      },
+      "expected": "ENVIRONMENT_OR_TOOL_FAILURE"
+    },
+    {
+      "id": "evidenced_environment",
+      "feedback": {
+        "completed": false,
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "evidenced environment failure",
+        "tests_run": 0,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": "environment"
+      },
+      "expected": "ENVIRONMENT_OR_TOOL_FAILURE"
+    },
+    {
+      "id": "evidenced_timeout",
+      "feedback": {
+        "completed": false,
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "evidenced timeout failure",
+        "tests_run": 0,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": "timeout"
+      },
+      "expected": "ENVIRONMENT_OR_TOOL_FAILURE"
+    },
+    {
+      "id": "evidenced_command_launch",
+      "feedback": {
+        "completed": false,
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "evidenced command_launch failure",
+        "tests_run": 0,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": "command_launch"
+      },
+      "expected": "ENVIRONMENT_OR_TOOL_FAILURE"
+    },
+    {
+      "id": "evidenced_tool",
+      "feedback": {
+        "completed": false,
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "evidenced tool failure",
+        "tests_run": 0,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": "tool"
+      },
+      "expected": "ENVIRONMENT_OR_TOOL_FAILURE"
+    },
+    {
+      "id": "contradictory_success_and_environment_failure",
+      "feedback": {
+        "completed": true,
+        "exit_code": 0,
+        "stdout": "1 selected test passed",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": "dependency"
+      },
+      "expected": "INCONCLUSIVE"
+    },
+    {
+      "id": "unrecognized_environment_label",
+      "feedback": {
+        "completed": false,
+        "exit_code": 0,
+        "stdout": "1 selected test passed",
+        "stderr": "",
+        "tests_run": 1,
+        "relevant_check_exercised": true,
+        "code_link": "",
+        "environment_error": "unverified"
+      },
+      "expected": "INCONCLUSIVE"
+    }
+  ]
+}

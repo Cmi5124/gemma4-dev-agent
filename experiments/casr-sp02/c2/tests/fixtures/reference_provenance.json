@@ -1,0 +1,30 @@
+{
+  "source_commit": "08e190f0ed86529e03651765af25b55d50dba8fb",
+  "baseline": {
+    "file": "c1_frozen_reference.zip",
+    "bytes": 2808,
+    "sha256": "B3028F3A1CE2DB09B71B95BA6CCAF215F96DC07089BF3B08F3200574B45BE0E5",
+    "source_identity": "Owner-approved frozen C1; bytes compared against all three pinned Git commit blobs at import",
+    "member_hashes": {
+      "agent.yaml": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF",
+      "eval_config.yaml": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "prompts/system.md": "BE5B1AA451F20E54FB092E07D111310CB48124A27A26F44F26E6837DF2524872"
+    }
+  },
+  "trusted_task": {
+    "file": "trusted_addition_task.json",
+    "sha256": "6D461C777E672BE6EB75B53400ED42E08B7E337B7B0A2FF9A7F5E714B39C79CF",
+    "source_identity": "Pinned C1 repository fixture at 08e190f0ed86529e03651765af25b55d50dba8fb",
+    "allowed_fields": [
+      "instance_id",
+      "repo",
+      "base_commit",
+      "problem_statement"
+    ],
+    "scope": "Existing trusted synthetic input projection; no reference patch/test_patch or hidden task contents",
+    "external_source_revalidation": "NOT_PERFORMED_BY_CONTRACT_TESTS"
+  },
+  "imported_utc": "2026-10-26T19:23:42.612355+00:00",
+  "import_verification": "VERIFIED_FROZEN_SHA_AND_COMMIT_BLOB_IDENTITY",
+  "runtime_scope": "Tests check local SHA pins only, without external file fallback; not a model evaluation"
+}

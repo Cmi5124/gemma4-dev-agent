@@ -1,0 +1,45 @@
+{
+  "sprint_id": "CASR-SP02",
+  "candidate": "C2",
+  "state": "WORKING_DRAFT_NOT_FROZEN",
+  "baseline_source_commit": "08e190f0ed86529e03651765af25b55d50dba8fb",
+  "baseline_sha256": "B3028F3A1CE2DB09B71B95BA6CCAF215F96DC07089BF3B08F3200574B45BE0E5",
+  "baseline_path": "tests/fixtures/c1_frozen_reference.zip",
+  "working_package": "submission",
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "budgets": {
+    "timeout_seconds": 120,
+    "max_tool_calls": 20,
+    "max_time_minutes": 10,
+    "max_turns": 100
+  },
+  "prompt_replacements": [
+    {
+      "old": "Briefly classify a failed check as an implementation failure or an environment, dependency, permission, timeout, or command failure; do not treat missing verification as a pass.",
+      "new": "Classify its observed feedback as PASS, CODE_FAILURE, ENVIRONMENT_OR_TOOL_FAILURE, or INCONCLUSIVE using the controller below; missing verification is never PASS."
+    },
+    {
+      "old": "If a targeted check fails and its output directly supports a simple correction, make at most one focused correction and rerun that check. Do not start an open-ended repair loop. Do not create a structured execution-feedback record or use graph-based relocalization; those are later-variant features.",
+      "new": "After a failed targeted check, make at most one focused correction only when new diagnostic evidence directly supports it and the known tool/time reserve covers the edit, rerun, and final review. Rerun that same targeted check after the source change. Do not start an open-ended repair loop. Keep short structured feedback in the current context only; do not create a persistent execution-feedback file in the task repository. Do not use graph-based relocalization."
+    }
+  ],
+  "prompt_addition": "Patch-Test-Repair feedback controller (in context only):\n- Keep one brief feedback summary in context: selected check, completion/exit status, actual test evidence, diagnostic link, classification, correction count, and any known remaining budget. Read actual stdout/stderr and tool errors. Do not invent unavailable fields or persist this summary in the task repository.\n- PASS requires that the selected relevant check actually completed successfully, with observed success status and evidence it exercised the intended behavior. An empty selection, no tests collected, an absent test, missing output, or a shell command that failed to run is not PASS. A successful search or unrelated command is not verification of the patch.\n- CODE_FAILURE requires a completed failing check and concrete diagnostics that link the failure to the relevant source or patch. A nonzero exit alone does not establish a code defect. ENVIRONMENT_OR_TOOL_FAILURE means evidenced dependency, permission, environment, timeout, command-launch, or tool failure; do not change application code merely to suppress it. Use INCONCLUSIVE when evidence is missing, contradictory, or cannot distinguish those causes; retain UNKNOWN or BLOCKED and state the uncertainty.\n- Allow correction only for CODE_FAILURE supported by new diagnostic evidence. The single focused correction must address that diagnosis, preserve the protected tests and configuration, and leave enough known calls/time for the same narrow check and final diff/status review. If a correction was already used, the diagnosis is unsupported, or verification/finalization budget is insufficient or unknown, do not start another edit; report UNKNOWN or BLOCKED. Never claim success from a missing check.\n- Before repeating a command, compare its last observed result with the source, evidence, and relevant environment/tool state. The same command/result with no source change, new evidence, or relevant state change is no progress: stop the loop. A real source change permits the required targeted retest; a demonstrated environment repair may justify rechecking that check within the unchanged budget. A changed timestamp or a desire for PASS is not new evidence. These permissions do not reset the one-correction limit or justify unrelated edits.\n- After the check or one permitted correction/retest, review the actual diff and final status. A defensible patch still requires the existing verification and exactly-once final submit_patch rule. If no defensible patch or verification exists, report the blocker rather than success. Do not call submit_patch twice or use any tool after it.\n\n",
+  "addition_anchor": "Use only these registered tools:",
+  "implementation_scope": "Declarative prompt policy only; no custom controller/runtime included in submission",
+  "policy_test_scope": "Test-only reference oracle and synthetic fixtures; no Gemma behavioral validation",
+  "baseline_score": "C1 pending per Owner context; not queried; B1 scored incumbent0.15",
+  "execution_authorized": false,
+  "freeze_authorized": false,
+  "reviews_completed": 0,
+  "max_owner_fix_rereview_cycles": 3,
+  "AGENT_BEHAVIOR_SCORE": "NOT_VERIFIED",
+  "review_status": "READY_FOR_REVIEW_1"
+}
