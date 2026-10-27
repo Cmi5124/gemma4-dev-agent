@@ -1,0 +1,184 @@
+{
+  "schema": "CASR-C3-REGRESSION-READINESS-v1",
+  "REGRESSION_STATUS": "VERIFIED_RETAINED_SOURCE_IDENTICAL_RECEIPTS",
+  "reviewed_source_files": {
+    "ISSUE_LEDGER.jsonl": {
+      "bytes": 1029,
+      "sha256": "730FC3B0C29E2971EE0E4CE56AFED6553836A3D239F9A9A10C1687611320BE27",
+      "lines": 2
+    },
+    "README.md": {
+      "bytes": 4913,
+      "sha256": "C29F6E92823F605C7D2E39E6CCBE9C51FB60999B56FB88CC6A95287F14156B83",
+      "lines": 83
+    },
+    "REVIEW_CONTEXT.json": {
+      "bytes": 4831,
+      "sha256": "090841E3B136B6F54726413CB8805A07B4E004E27B0BE55DF2726761E5FAB0E3",
+      "lines": 39
+    },
+    "submission/agent.yaml": {
+      "bytes": 198,
+      "sha256": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF",
+      "lines": 10
+    },
+    "submission/eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "lines": 5
+    },
+    "submission/prompts/system.md": {
+      "bytes": 11209,
+      "sha256": "BEDE99E0AA5D594C27580D509C87B5513DBBC0C567085AB894394C599651E834",
+      "lines": 38
+    },
+    "tests/fixtures/c2_frozen_reference.zip": {
+      "bytes": 3781,
+      "sha256": "63E6956F57E6C34F6E7B6D593B1A2E1A25772F91EA66624EECB1E412125EADB6",
+      "lines": null
+    },
+    "tests/fixtures/recovery_cases.json": {
+      "bytes": 16691,
+      "sha256": "222785DC2F2BE37CA73F991E8BB0D5F8E2AF784688EC3EAAC35B2D4D92D0ADBB",
+      "lines": 600
+    },
+    "tests/fixtures/reference_provenance.json": {
+      "bytes": 983,
+      "sha256": "D63197568F95C16D84B77ED77E7F3EDEECEDB42187E39FB9FC5CB5FA6C04DB4F",
+      "lines": 17
+    },
+    "tests/fixtures/synthetic_sources.json": {
+      "bytes": 1049,
+      "sha256": "919DC0BFEABBD18447ECAF8D8EF05F5E4928C0190ABDEE1AE2330B0124DCCD3F",
+      "lines": 35
+    },
+    "tests/recovery_policy_oracle.py": {
+      "bytes": 6610,
+      "sha256": "BAA911FEFDF10039786F002125A204894FE2903CC38224381AF8832A8690C9B4",
+      "lines": 118
+    },
+    "tests/test_c3_contract.py": {
+      "bytes": 23087,
+      "sha256": "311FDDB3CA9CCBE254A96E3D84C6E0F67C157E697A9844437BCAED5F2BA792BD",
+      "lines": 402
+    }
+  },
+  "local_test_receipts": {
+    "WINDOWS_FINAL_TARGETED_TESTS": {
+      "sha256": "53965912FA0FD15C4EFBAFA052B8225E69DE7E82F9B0B4C713E8F721FA851278",
+      "tests": 46,
+      "status": "PASS_RETAINED_RECEIPT",
+      "exit_code": 0,
+      "duration_seconds": 0.8020086999749765,
+      "utc": "2026-10-27T14:51:50.297556+00:00",
+      "reference": "Review bundle member experiments/casr-sp03/c3/evidence/local-validation-v1/WINDOWS_FINAL_TARGETED_TESTS.json",
+      "source_identity_check": "Matches reviewed 12-file source and final TESTED_INPUT_APPLICABILITY mapping"
+    },
+    "WINDOWS_FINAL_CLEAN_SOURCE": {
+      "sha256": "81A336F9172B973C8DB60B61222B7911A60D286B34C688718CA8554030F5533F",
+      "tests": 46,
+      "status": "PASS_RETAINED_RECEIPT",
+      "exit_code": 0,
+      "duration_seconds": 0.8048627999960445,
+      "utc": "2026-10-27T14:51:51.137670+00:00",
+      "reference": "Review bundle member experiments/casr-sp03/c3/evidence/local-validation-v1/WINDOWS_FINAL_CLEAN_SOURCE.json",
+      "source_identity_check": "Matches reviewed 12-file source and final TESTED_INPUT_APPLICABILITY mapping"
+    },
+    "LINUX_FINAL_TARGETED_TESTS": {
+      "sha256": "74EA28F9A6C25B4BBDBE9141D1BC05B7D1723F84EDD86276FCDB8F50791F7D37",
+      "tests": 46,
+      "status": "PASS_RETAINED_RECEIPT",
+      "exit_code": 0,
+      "duration_seconds": 0.8537454170000007,
+      "utc": "2026-10-27T14:51:59.519124+00:00",
+      "reference": "Review bundle member experiments/casr-sp03/c3/evidence/local-validation-v1/LINUX_FINAL_TARGETED_TESTS.json",
+      "source_identity_check": "Matches reviewed 12-file source and final TESTED_INPUT_APPLICABILITY mapping"
+    },
+    "LINUX_FINAL_CLEAN_SOURCE": {
+      "sha256": "6D908991F1D667F3442AFD6D187CF943EF15B108245241CF85E08D0390615214",
+      "tests": 46,
+      "status": "PASS_RETAINED_RECEIPT",
+      "exit_code": 0,
+      "duration_seconds": 4.708707542999999,
+      "utc": "2026-10-27T14:52:04.916451+00:00",
+      "reference": "Review bundle member experiments/casr-sp03/c3/evidence/local-validation-v1/LINUX_FINAL_CLEAN_SOURCE.json",
+      "source_identity_check": "Matches reviewed 12-file source and final TESTED_INPUT_APPLICABILITY mapping"
+    }
+  },
+  "independent_review_reproduction": {
+    "tests": 46,
+    "status": "PASS_OWNER_CONFIRMED",
+    "environment": "Not specified in Owner confirmation",
+    "provenance": "Current Owner authorization confirms independent Review1 PASS,46/46 tests,0 actionable findings; no separate raw reviewer transcript supplied"
+  },
+  "official_compiler": {
+    "status": "LOCAL_COMPILER_PASS",
+    "receipt_sha256": "8E84AEFCD340958F6996DADF9DF5946341230D9D99EB1E980498AD582DEFA368",
+    "reference": "Review bundle member experiments/casr-sp03/c3/evidence/local-validation-v2/official-compiler/COMPILER_RESULT.json",
+    "python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+    "versions": {
+      "adk-submission": "0.2.13",
+      "google-adk": "1.36.1",
+      "swegemma": "0.2.11",
+      "pydantic": "2.14.0",
+      "PyYAML": "6.0.3"
+    },
+    "source_pins": {
+      "adk_submission/compiler.py": "39CC4884699FAF147CA1B326664E888C1861F750FE36525B840B5F812D593EED",
+      "adk_submission/builders/llm.py": "97C27324CE60AC6DC466941BCC19F5482F7693AF9FC02FB760A40526C84C10B5",
+      "adk_submission/resolvers/tools.py": "AE44A5CA815A05EDFD763B92283D0444C77755AFBD827FC35BCB87EB2633259E",
+      "swegemma/context.py": "97F06280C50DF3132D1AF7EF6126884B66B48887A1CF94B293AF01E5907DC2A7",
+      "swegemma/config.py": "F035916218F895796C4D39F1F9EC25284152A6DF57CF6DE1FEA4931165D2349F",
+      "swegemma/tools/__init__.py": "E19D1E81D90976FDA93F346104D7F34F74018747AC81838A363DE2E357358C31",
+      "swegemma/tools/execution.py": "FF4DF981AE1070334665CE8AB726C231E139AC5CF34BB5EBC4660EADA28A7B2D",
+      "swegemma/tools/workspace.py": "D38BA2F68636C5E33C9F607BD9E5401DBF81D77125B966EF87C799A1615B05C6",
+      "swegemma/tools/graph.py": "74B74D151925F99FFA37FD68513C234E25B74136369C3A3B072519D36AF577CD"
+    },
+    "prompt_sha256": "BEDE99E0AA5D594C27580D509C87B5513DBBC0C567085AB894394C599651E834",
+    "tool_count": 6,
+    "root_config_count": 1,
+    "known_import_ipv6_bind_probes_blocked": 1,
+    "runtime_model_calls": 0,
+    "tool_invocations": 0
+  },
+  "local_reproduction_command": "python -B -m unittest discover -s experiments/casr-sp03/c3/tests -v",
+  "portable_reference": {
+    "file": "tests/fixtures/c2_frozen_reference.zip",
+    "sha256": "63E6956F57E6C34F6E7B6D593B1A2E1A25772F91EA66624EECB1E412125EADB6",
+    "no_external_owner_paths_or_Git_required_by_tests": true
+  },
+  "retained_evidence_availability": "Receipts remain in the SHA-pinned external review bundle; they are not copied into this17-file checkpoint. Self-contained reviewed test sources are included.",
+  "new_checks_this_work_package": [
+    "Exact reviewed source and bundle identity",
+    "B1-C1-C2-C3 prompt/YAML composition",
+    "Feature/test-reference resolution",
+    "Five integration-record consistency",
+    "Staged17-file identity and whitespace",
+    "Checkpoint ancestry and preservation"
+  ],
+  "new_agent_test_runs": 0,
+  "new_compiler_runs": 0,
+  "MODEL_TOOL_BUDGET_PARITY": "PASS",
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "budgets": {
+    "timeout_seconds": 120,
+    "max_tool_calls": 20,
+    "max_time_minutes": 10,
+    "max_turns": 100
+  },
+  "GEMMA_BEHAVIORAL_EVALUATION": "NOT_VERIFIED",
+  "KAGGLE_BENCHMARK_STATUS": "NOT_RUN_FOR_C3",
+  "known_limitations": [
+    "Prompt does not enforce recovery or correction counts at runtime",
+    "Synthetic oracle tests do not evaluate Gemma instruction compliance",
+    "Longer prompt may affect context/latency; no inference or SWE improvement verified"
+  ]
+}

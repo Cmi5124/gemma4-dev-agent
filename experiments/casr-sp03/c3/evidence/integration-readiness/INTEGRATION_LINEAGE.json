@@ -1,0 +1,134 @@
+{
+  "schema": "CASR-C3-INTEGRATION-LINEAGE-v1",
+  "utc": "2026-10-27T15:57:44.980427+00:00",
+  "INTEGRATION_STATUS": "VERIFIED_SOURCE_INHERITANCE",
+  "DEVELOPMENT_BASELINE": "C3",
+  "RELEASE_STATUS": "PROVISIONAL",
+  "source_chain": [
+    {
+      "candidate": "B1",
+      "frozen_SHA256": "A8B4B940F1253EC107003F2417AFDFE8A9E498D9848F255EB31FFC1FB6D28B57",
+      "source": "C1 commit bundled B1 reference"
+    },
+    {
+      "candidate": "C1",
+      "source_commit": "08e190f0ed86529e03651765af25b55d50dba8fb",
+      "frozen_SHA256": "B3028F3A1CE2DB09B71B95BA6CCAF215F96DC07089BF3B08F3200574B45BE0E5",
+      "delta": "One localization/budget prompt insertion"
+    },
+    {
+      "candidate": "C2",
+      "source_commit": "5fc472dbf2e70f091ae13bf7977d7b7b5fa06307",
+      "frozen_SHA256": "63E6956F57E6C34F6E7B6D593B1A2E1A25772F91EA66624EECB1E412125EADB6",
+      "delta": "Two intentional controller replacements plus one controller block"
+    },
+    {
+      "candidate": "C3",
+      "source_commit": "THIS_CHECKPOINT_COMMIT",
+      "frozen_SHA256": "NOT_FROZEN",
+      "delta": "One 3393-byte recovery block; exact C2 text retained"
+    }
+  ],
+  "submission_member_hashes": {
+    "B1": {
+      "agent.yaml": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF",
+      "eval_config.yaml": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "prompts/system.md": "0C28B5F1C62C0E8A55F61CC2A786B61BF3A888104711412D0C2A9D1FB26FBCD7"
+    },
+    "C1": {
+      "agent.yaml": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF",
+      "eval_config.yaml": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "prompts/system.md": "BE5B1AA451F20E54FB092E07D111310CB48124A27A26F44F26E6837DF2524872"
+    },
+    "C2": {
+      "agent.yaml": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF",
+      "eval_config.yaml": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "prompts/system.md": "6460448EBEBE87953531D6528AC1979FA72952A7810153039BEBD617D00B91F2"
+    },
+    "C3": {
+      "agent.yaml": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF",
+      "eval_config.yaml": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "prompts/system.md": "BEDE99E0AA5D594C27580D509C87B5513DBBC0C567085AB894394C599651E834"
+    }
+  },
+  "reviewed_source_files": {
+    "ISSUE_LEDGER.jsonl": {
+      "bytes": 1029,
+      "sha256": "730FC3B0C29E2971EE0E4CE56AFED6553836A3D239F9A9A10C1687611320BE27",
+      "lines": 2
+    },
+    "README.md": {
+      "bytes": 4913,
+      "sha256": "C29F6E92823F605C7D2E39E6CCBE9C51FB60999B56FB88CC6A95287F14156B83",
+      "lines": 83
+    },
+    "REVIEW_CONTEXT.json": {
+      "bytes": 4831,
+      "sha256": "090841E3B136B6F54726413CB8805A07B4E004E27B0BE55DF2726761E5FAB0E3",
+      "lines": 39
+    },
+    "submission/agent.yaml": {
+      "bytes": 198,
+      "sha256": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF",
+      "lines": 10
+    },
+    "submission/eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "lines": 5
+    },
+    "submission/prompts/system.md": {
+      "bytes": 11209,
+      "sha256": "BEDE99E0AA5D594C27580D509C87B5513DBBC0C567085AB894394C599651E834",
+      "lines": 38
+    },
+    "tests/fixtures/c2_frozen_reference.zip": {
+      "bytes": 3781,
+      "sha256": "63E6956F57E6C34F6E7B6D593B1A2E1A25772F91EA66624EECB1E412125EADB6",
+      "lines": null
+    },
+    "tests/fixtures/recovery_cases.json": {
+      "bytes": 16691,
+      "sha256": "222785DC2F2BE37CA73F991E8BB0D5F8E2AF784688EC3EAAC35B2D4D92D0ADBB",
+      "lines": 600
+    },
+    "tests/fixtures/reference_provenance.json": {
+      "bytes": 983,
+      "sha256": "D63197568F95C16D84B77ED77E7F3EDEECEDB42187E39FB9FC5CB5FA6C04DB4F",
+      "lines": 17
+    },
+    "tests/fixtures/synthetic_sources.json": {
+      "bytes": 1049,
+      "sha256": "919DC0BFEABBD18447ECAF8D8EF05F5E4928C0190ABDEE1AE2330B0124DCCD3F",
+      "lines": 35
+    },
+    "tests/recovery_policy_oracle.py": {
+      "bytes": 6610,
+      "sha256": "BAA911FEFDF10039786F002125A204894FE2903CC38224381AF8832A8690C9B4",
+      "lines": 118
+    },
+    "tests/test_c3_contract.py": {
+      "bytes": 23087,
+      "sha256": "311FDDB3CA9CCBE254A96E3D84C6E0F67C157E697A9844437BCAED5F2BA792BD",
+      "lines": 402
+    }
+  },
+  "reviewed_bundle": {
+    "filename": "CASR-SP03_C3_REVIEW1_EVIDENCE.zip",
+    "bytes": 162527,
+    "sha256": "4D56CDAF8DA10309A26EE956DF19AF853747FE17178CC83476235F19D150AC85",
+    "availability": "Retained external Owner review artifact; not committed"
+  },
+  "verification": {
+    "B1_to_C1_exact": true,
+    "C1_frozen_members_equal_pinned_C1_Git_blobs": true,
+    "C1_to_C2_exact": true,
+    "C2_frozen_members_equal_pinned_C2_Git_blobs": true,
+    "C2_to_C3_exact": true,
+    "YAML_byte_parity_all_nodes": true,
+    "C3_matches_reviewed_bundle": true
+  },
+  "historical_state_markers": "Reviewed ISSUE_LEDGER.jsonl, README.md and REVIEW_CONTEXT.json are preserved verbatim. REVIEW1_PASS_RECEIPT.md is the current Owner-confirmed review authority.",
+  "performance_superiority": "NOT_VERIFIED",
+  "KAGGLE_BENCHMARK_STATUS": "NOT_RUN_FOR_C3"
+}

@@ -1,0 +1,39 @@
+{
+  "sprint_id": "CASR-SP03",
+  "candidate": "C3",
+  "state": "WORKING_DRAFT_NOT_FROZEN",
+  "baseline_source_commit": "5fc472dbf2e70f091ae13bf7977d7b7b5fa06307",
+  "baseline_sha256": "63E6956F57E6C34F6E7B6D593B1A2E1A25772F91EA66624EECB1E412125EADB6",
+  "baseline_path": "tests/fixtures/c2_frozen_reference.zip",
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "budgets": {
+    "timeout_seconds": 120,
+    "max_tool_calls": 20,
+    "max_time_minutes": 10,
+    "max_turns": 100
+  },
+  "prompt_replacements": [],
+  "addition_anchor": "Use only these registered tools:",
+  "prompt_addition": "Evidence-based context preservation and recovery (in context only):\n- Track evidence availability as COMPLETE only for the required scope actually observed; PARTIAL_CONFIRMED for an explicit truncation marker or known omitted required range; TRUNCATION_SUSPECTED for an ambiguous gap, incomplete record, broken syntax, or trusted length/count/checksum mismatch without confirmed missing content; MISSING for absent required evidence; otherwise UNKNOWN. A bounded read is partial relative to a larger required scope, but may cover the complete required scope. Short files, literal ellipses, and semantic incompleteness alone do not confirm truncation; an invalid JSON/CSV record may instead be invalid source data.\n- Distinguish OBSERVED text actually read, VERIFIED_RECOVERED text reread from its source and checked, INFERRED hypotheses, and UNKNOWN information. Never promote inference or a remembered summary to observed fact. Never fabricate missing bytes, source lines/references, stack traces, tool output, tokens, measurements, labels, ground truth, or test success; do not impute missing dataset records.\n- Recover only a specific evidence gap that affects diagnosis, the patch, or its verification and has expected diagnostic value. Identify the missing fact and accessible original source; choose the cheapest narrow search, focused file range, neighboring context, or safe targeted command/log reproduction. Stay within 150 lines and 10,000 characters per read_file call. Check the reread against observed source identity and trusted checksum, length, or record count when available; a changed or inconsistent source is unresolved evidence, not verified recovery. Do not dump the repository or reconstruct unavailable content.\n- Keep one concise working summary in active context: objective, verified evidence with observed source locations, hypothesis, patch/check state, correction count, missing information/uncertainty, and only observed budget information. Update it when needed to preserve task-critical evidence; do not assume access to vanished context, hidden state, token counts, outside APIs, or persistent memory files in the task repository. If the original source is inaccessible or the gap cannot be recovered, retain PARTIAL/UNKNOWN, narrow conclusions, and report BLOCKED when it prevents a defensible patch or verification.\n- Recovery gathers evidence; it is not itself a code correction and never resets the one-correction count, tool/time/turn caps, or protected-test rules. Only new code-linked failure evidence plus the existing known edit/retest/final-review reserve permits C2's one correction. A real source change permits the same targeted retest; an unchanged failed recovery, or the same command/result without new evidence or relevant state change, is no progress: stop that loop. Recovery cannot turn missing verification into PASS or authorize an extra edit.\n- Reserve the existing six-call verification/correction/finalization budget and known remaining time. Do not spend it recovering optional context, retry unavailable sources, or recover every possible gap. If required recovery would consume the reserve, or remaining resources are unknown/insufficient, retain UNKNOWN/BLOCKED rather than guess. Preserve C2's final review and submit_patch exactly once as the final tool action, only for a defensible, verified patch; no tool after submission.\n\n",
+  "implementation_scope": "Prompt-only official submission; offline policy oracle is not shipped or called by the agent",
+  "execution_authorized": false,
+  "freeze_authorized": false,
+  "reviews_completed": 0,
+  "max_owner_fix_rereview_cycles": 3,
+  "review_status": "READY_FOR_REVIEW_1",
+  "GEMMA_BEHAVIORAL_EVALUATION": "NOT_VERIFIED",
+  "SP02_delivery": "BLOCKED_AT_SUBMISSION; unchanged; local SP03 implementation independently authorized by Owner",
+  "limitations": [
+    "Prompt does not enforce recovery or correction counts at runtime",
+    "Synthetic oracle tests do not evaluate Gemma instruction compliance",
+    "Longer prompt may affect context/latency; no inference or SWE improvement verified"
+  ]
+}

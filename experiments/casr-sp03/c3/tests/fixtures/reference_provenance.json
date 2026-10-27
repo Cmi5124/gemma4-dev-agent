@@ -1,0 +1,17 @@
+{
+  "source_commit": "5fc472dbf2e70f091ae13bf7977d7b7b5fa06307",
+  "baseline": {
+    "file": "c2_frozen_reference.zip",
+    "bytes": 3781,
+    "sha256": "63E6956F57E6C34F6E7B6D593B1A2E1A25772F91EA66624EECB1E412125EADB6",
+    "member_hashes": {
+      "agent.yaml": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF",
+      "eval_config.yaml": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "prompts/system.md": "6460448EBEBE87953531D6528AC1979FA72952A7810153039BEBD617D00B91F2"
+    }
+  },
+  "import_verification": "VERIFIED_FROZEN_SHA_AND_COMMIT_BLOB_IDENTITY",
+  "imported_utc": "2026-10-27T14:44:52.497955+00:00",
+  "policy_fixture_origin": "Original first-party synthetic examples created for CASR-SP03; no issue/task dataset, reference patch, test_patch or hidden scorer data read",
+  "test_scope": "Local byte identity and test-only policy oracle; external revalidation is an import-time receipt, not performed by clean-source tests"
+}
