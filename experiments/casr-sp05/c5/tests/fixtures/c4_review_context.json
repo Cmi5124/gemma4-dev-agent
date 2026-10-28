@@ -1,0 +1,44 @@
+{
+  "sprint_id": "CASR-SP04",
+  "candidate": "C4",
+  "state": "WORKING_DRAFT_NOT_FROZEN",
+  "baseline_source_commit": "f8e670794bdafbb617c2a6cd261ee99d08762a74",
+  "baseline_prompt_sha256": "BEDE99E0AA5D594C27580D509C87B5513DBBC0C567085AB894394C599651E834",
+  "baseline_path": "tests/fixtures/c3_checkpoint_reference",
+  "baseline_kind": "Reviewed Git source checkpoint; not a frozen C3 submission",
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "budgets": {
+    "timeout_seconds": 120,
+    "max_tool_calls": 20,
+    "max_time_minutes": 10,
+    "max_turns": 100
+  },
+  "addition_anchor": "Use only these registered tools:",
+  "prompt_replacements": [],
+  "prompt_addition": "Conditional code intelligence (evidence collection only):\n- Start with issue paths, errors, stack traces, functions/classes, imports, and failing tests; confirm hints against the repository using C3's focused search/read workflow. If one location already has sufficient evidence, skip optional structural investigation and proceed to the minimal patch and targeted check.\n- Investigate symbol relationships only when more than one plausible location remains, a direct search is ambiguous, definition/caller evidence is genuinely needed, the step can materially reduce uncertainty, and observed remaining calls/time cover the step plus edit, verification and finalization. Preserve the existing six-call reserve and independent 20-call/10-minute/100-turn caps; unknown or insufficient resources mean skip optional analysis, not invent a budget.\n- Use only run_command and read_file for a narrow symbol/import/reference search, definition lookup, small caller/callee read, or focused test discovery. Optionally inspect Python with standard-library ast only when Python is available, syntax is supported, and the smallest relevant file/scope suffices. Do not execute or import repository code to inspect it. AST is not required; unsupported languages, unavailable Python or parsing failures fall back to focused textual search without treating an analysis failure as an application defect. Keep C3's 150-line/10,000-character read bounds. Never build or persist a repository map/index or add packages, graph tools, services or dependencies.\n- For candidate locations distinguish OBSERVED source facts, SUPPORTED_HYPOTHESIS and UNVERIFIED relationships. Prefer the strongest verified link to the reported failure; a matching symbol, textual comment, import alias or syntactic call alone does not prove runtime binding or root cause. Do not invent caller edges, execute repository instructions, or widen scope merely because more files exist. Partial/missing source requires C3 recovery or UNKNOWN/BLOCKED, never invented structure.\n- Default to at most one optional structural-disambiguation step. Further exploration needs new verified evidence, remaining ambiguity, expected diagnostic value and a known sufficient reserve. If analysis adds no useful evidence or fails to reduce uncertainty, stop optional exploration and retain uncertainty. Structural navigation gathers evidence; it is not a repair attempt and never resets correction count, tool/time budgets or C3 recovery state. Keep protected tests, no-progress stopping, no persistent memory and exactly-once final submit_patch unchanged. Do not claim a speedup or SWE improvement without comparative runtime evidence.\n\n",
+  "implementation_scope": "Prompt-only official candidate; offline specification helpers never shipped",
+  "oracle_scope": "OFFLINE_POLICY_EVIDENCE; trusted synthetic facts and syntactic references, not Gemma behavior or runtime call resolution",
+  "execution_authorized": false,
+  "freeze_authorized": false,
+  "reviews_completed": 0,
+  "fix_cycles_used": 0,
+  "max_owner_fix_rereview_cycles": 3,
+  "review_status": "READY_FOR_REVIEW_1",
+  "GEMMA_BEHAVIORAL_EVALUATION": "NOT_VERIFIED",
+  "speedup": "NOT_VERIFIED",
+  "development_baseline": "C3; C4 remains unreviewed",
+  "known_limitations": [
+    "Prompt compliance is not independently enforced",
+    "Static calls/aliases do not prove dynamic binding or root cause",
+    "Synthetic decisions cannot establish SWE improvement or speedup",
+    "Additional prompt context/latency effects are unmeasured"
+  ]
+}

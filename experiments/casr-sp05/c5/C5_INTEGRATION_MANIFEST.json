@@ -1,0 +1,127 @@
+{
+  "C5_IMPLEMENTATION_STATUS": "LOCALLY_COMPLETE",
+  "C5_RELEASE_STATUS": "PENDING_INDEPENDENT_REVIEW",
+  "BASELINE_C3_COMMIT": "f8e670794bdafbb617c2a6cd261ee99d08762a74",
+  "C4_SOURCE_IDENTITY": "18/18_LOCAL_MANIFEST_AND_REVIEW_BUNDLE_MATCH",
+  "C4_source_manifest_sha256": "952662C826DC01F4EA31C218D0D68E6F732C959A1BB8A343CE56DEB2C435C090",
+  "C4_review_bundle_sha256": "38757ADF6D15E95CBFB0AD31C7E5F451834207B2C4C5A363FF8C37F38B869190",
+  "C4_independent_review": "PENDING",
+  "C5_independent_review": "READY_FOR_INDEPENDENT_REVIEW_1",
+  "lineage": [
+    "B1",
+    "C1",
+    "C2",
+    "C3",
+    "C4_PROVISIONAL",
+    "C5_PROVISIONAL"
+  ],
+  "final_submission_members": {
+    "agent.yaml": {
+      "bytes": 198,
+      "sha256": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 13884,
+      "sha256": "DA54D4FAF1CE50F3E9838D46E0307612A2D053DB0EDDA49ED267F6BAF422C52E"
+    }
+  },
+  "C4_to_C5_agent_diff": "EMPTY_NO_DEMONSTRATED_DEFECT_REQUIRES_EDIT",
+  "C3_to_C4_diff": "Inherited one2675-byte conditional-intelligence insertion, pending C4 review",
+  "integration_conflicts": "NONE_DEMONSTRATED_BY_BOUNDED_STATIC_AUDIT",
+  "correctness_fixes": "NONE_TO_AGENT_SOURCE",
+  "changes_this_work_package": [
+    "C5 source/reference/identity checks",
+    "Inherited portable policy tests and exact synthetic fixtures",
+    "PhaseA integration/conflict audit",
+    "Actual C5 structural compiler validation",
+    "Release traceability and separate review gates"
+  ],
+  "feature_verification": {
+    "source": "SOURCE_VERIFIED",
+    "offline": "OFFLINE_POLICY_TESTED",
+    "runtime": "NOT_VERIFIED"
+  },
+  "test_receipts": {
+    "WINDOWS_TARGETED_TESTS": {
+      "receipt": "evidence/local-validation/WINDOWS_TARGETED_TESTS.json",
+      "sha256": "756317868E8BAC8C73BADEBFA20C82FECE1E2464F77F11DAA300BE42C7E25653",
+      "log_sha256": "C2EC5860401B6CCD16CE7A17D1236347F9CD2CECFE85468DD817B3F760808AA5",
+      "tests": 60,
+      "status": "PASS",
+      "scope": "OFFLINE_POLICY_TESTED",
+      "command": [
+        "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/casr-sp05/c5/tests",
+        "-v"
+      ],
+      "utc": "2026-10-28T04:01:49.430410+00:00"
+    },
+    "WINDOWS_CLEAN_SOURCE": {
+      "receipt": "evidence/local-validation/WINDOWS_CLEAN_SOURCE.json",
+      "sha256": "34A9C45765C5620D5552CF8F267907EEA1F446D4AD52718D99F1AA0EAADC7E53",
+      "log_sha256": "C5C0DD9A8FFD8163C465C589A14B3423021022EBEFD8D650E6867E568F0F4E52",
+      "tests": 60,
+      "status": "PASS",
+      "scope": "OFFLINE_POLICY_TESTED",
+      "command": [
+        "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "-B",
+        "C:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\experiments\\casr-sp05\\c5\\evidence\\local-validation\\clean-source-windows\\checkout\\clean_source_runner.py",
+        "C:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent"
+      ],
+      "utc": "2026-10-28T04:01:49.864698+00:00"
+    },
+    "LINUX_TARGETED_TESTS": {
+      "receipt": "evidence/local-validation/LINUX_TARGETED_TESTS.json",
+      "sha256": "AD88BC7599359BC9242F7113741B53F1390B95E00531FFE0EAF820141331348C",
+      "log_sha256": "CD8FE8645D3769D82FA0199FF18C1563BFCBF5B8EDB6141D74A6359B1E1BE462",
+      "tests": 60,
+      "status": "PASS",
+      "scope": "OFFLINE_POLICY_TESTED",
+      "command": [
+        "/root/.local/share/gemma4-validation/r2-s4/20261018T110334Z-bounded-acquisition/harness-venv313/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/casr-sp05/c5/tests",
+        "-v"
+      ],
+      "utc": "2026-10-28T04:01:54.242389+00:00"
+    },
+    "LINUX_CLEAN_SOURCE": {
+      "receipt": "evidence/local-validation/LINUX_CLEAN_SOURCE.json",
+      "sha256": "85971F3FBB9C31B97098EE30B5C6F306D5A08F248CA46C81B2F6CF8B1C1274C4",
+      "log_sha256": "B1B9D2B21EE3181B68B4D667E977877975EAD314A3DDD5A4557BE1E2E02F68A7",
+      "tests": 60,
+      "status": "PASS",
+      "scope": "OFFLINE_POLICY_TESTED",
+      "command": [
+        "/root/.local/share/gemma4-validation/r2-s4/20261018T110334Z-bounded-acquisition/harness-venv313/bin/python",
+        "-B",
+        "/mnt/c/Users/ADMIN/Documents/Project/gemma4-dev-agent/experiments/casr-sp05/c5/evidence/local-validation/clean-source-linux/checkout/clean_source_runner.py",
+        "/mnt/c/Users/ADMIN/Documents/Project/gemma4-dev-agent"
+      ],
+      "utc": "2026-10-28T04:01:57.558338+00:00"
+    }
+  },
+  "release_readiness": "BLOCKED_BY_PENDING_C4_AND_C5_INDEPENDENT_REVIEWS",
+  "scored_incumbent": {
+    "candidate": "C1",
+    "score": "0.17",
+    "provenance": "OWNER_REPORTED_NO_NEW_QUERY"
+  },
+  "KAGGLE_OPERATIONS": "NONE",
+  "GIT_MUTATION": "NONE",
+  "FREEZE_STATUS": "NOT_FROZEN"
+}

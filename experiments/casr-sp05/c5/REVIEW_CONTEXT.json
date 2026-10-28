@@ -1,0 +1,43 @@
+{
+  "sprint_id": "CASR-SP05",
+  "candidate": "C5",
+  "BASELINE_C3_COMMIT": "f8e670794bdafbb617c2a6cd261ee99d08762a74",
+  "baseline_C4_bundle_sha256": "38757ADF6D15E95CBFB0AD31C7E5F451834207B2C4C5A363FF8C37F38B869190",
+  "baseline_C4_source_manifest_sha256": "952662C826DC01F4EA31C218D0D68E6F732C959A1BB8A343CE56DEB2C435C090",
+  "baseline_kind": "Locally validated C4; independent review pending",
+  "C4_independent_review": "PENDING",
+  "C5_review_status": "READY_FOR_INDEPENDENT_REVIEW_1",
+  "reviews_completed": 0,
+  "fix_cycles_used": 0,
+  "max_fix_rereview_cycles": 3,
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "budgets": {
+    "timeout_seconds": 120,
+    "max_tool_calls": 20,
+    "max_time_minutes": 10,
+    "max_turns": 100
+  },
+  "agent_prompt_delta_bytes": 0,
+  "prompt_sha256": "DA54D4FAF1CE50F3E9838D46E0307612A2D053DB0EDDA49ED267F6BAF422C52E",
+  "state": "WORKING_DRAFT_NOT_FROZEN",
+  "execution_authorized": false,
+  "freeze_authorized": false,
+  "release_status": "PENDING_INDEPENDENT_REVIEW",
+  "GEMMA_BEHAVIORAL_EVALUATION": "NOT_VERIFIED",
+  "scored_incumbent": {
+    "candidate": "C1",
+    "score": "0.17",
+    "provenance": "OWNER_REPORTED_NO_NEW_QUERY"
+  },
+  "benchmark_hold": "NOT_ACTIVE_NO_C5_SUBMISSION",
+  "future_benchmark_hold": "Activate only after separately authorized C5 submission acknowledgement",
+  "optimization": "No vNext implementation before actual C5 score and new Owner decision"
+}

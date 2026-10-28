@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "validation_scope": "ACTUAL_FINAL_C5_PACKAGE_STRUCTURAL_COMPILER_NO_RUNTIME",
+  "submission_members": {
+    "agent.yaml": {
+      "bytes": 198,
+      "sha256": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 13884,
+      "sha256": "DA54D4FAF1CE50F3E9838D46E0307612A2D053DB0EDDA49ED267F6BAF422C52E"
+    }
+  },
+  "C4_to_C5_diff": "EMPTY",
+  "YAML_byte_parity": true,
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "budgets": {
+    "timeout_seconds": 120,
+    "max_tool_calls": 20,
+    "max_time_minutes": 10,
+    "max_turns": 100
+  },
+  "compiler_result": "evidence/local-validation/official-compiler/COMPILER_RESULT.json",
+  "compiler_sha256": "3B4913EE08E7BADCE9EDA704F030FAFD3C1E7B58FDCF87AC86FDFB6B2C48873F",
+  "compiler_invocations_this_task": 1,
+  "compiled_root_count": 1,
+  "official_tool_factory_identity_matches": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "source_pins": {
+    "adk_submission/compiler.py": "39CC4884699FAF147CA1B326664E888C1861F750FE36525B840B5F812D593EED",
+    "adk_submission/builders/llm.py": "97C27324CE60AC6DC466941BCC19F5482F7693AF9FC02FB760A40526C84C10B5",
+    "adk_submission/resolvers/tools.py": "AE44A5CA815A05EDFD763B92283D0444C77755AFBD827FC35BCB87EB2633259E",
+    "swegemma/context.py": "97F06280C50DF3132D1AF7EF6126884B66B48887A1CF94B293AF01E5907DC2A7",
+    "swegemma/config.py": "F035916218F895796C4D39F1F9EC25284152A6DF57CF6DE1FEA4931165D2349F",
+    "swegemma/tools/__init__.py": "E19D1E81D90976FDA93F346104D7F34F74018747AC81838A363DE2E357358C31",
+    "swegemma/tools/execution.py": "FF4DF981AE1070334665CE8AB726C231E139AC5CF34BB5EBC4660EADA28A7B2D",
+    "swegemma/tools/workspace.py": "D38BA2F68636C5E33C9F607BD9E5401DBF81D77125B966EF87C799A1615B05C6",
+    "swegemma/tools/graph.py": "74B74D151925F99FFA37FD68513C234E25B74136369C3A3B072519D36AF577CD"
+  },
+  "environment_versions": {
+    "adk-submission": "0.2.13",
+    "google-adk": "1.36.1",
+    "swegemma": "0.2.11",
+    "pydantic": "2.14.0",
+    "PyYAML": "6.0.3"
+  },
+  "python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+  "runtime_model_calls": 0,
+  "tool_invocations": 0,
+  "agent_sessions": 0,
+  "known_import_IPv6_probe": "One urllib3 socket.bind capability probe denied during import; no network connection permitted; full evidence retained",
+  "draft_archive": {
+    "path": "evidence/local-validation/draft_contract.zip",
+    "bytes": 5921,
+    "sha256": "9A314972D3DC5362C5E5E16E61F16233A12BAD734AB362FC273246B1A88A2CCF",
+    "scope": "Compiler input snapshot, not a frozen release"
+  },
+  "hidden_scorer_compatibility": "NOT_VERIFIED"
+}

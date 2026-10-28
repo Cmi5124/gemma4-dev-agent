@@ -1,0 +1,99 @@
+{
+  "baseline_C3_commit": "f8e670794bdafbb617c2a6cd261ee99d08762a74",
+  "C3_prompt_sha256": "BEDE99E0AA5D594C27580D509C87B5513DBBC0C567085AB894394C599651E834",
+  "C4_review_bundle_sha256": "38757ADF6D15E95CBFB0AD31C7E5F451834207B2C4C5A363FF8C37F38B869190",
+  "C4_actual_source_manifest_sha256": "952662C826DC01F4EA31C218D0D68E6F732C959A1BB8A343CE56DEB2C435C090",
+  "C4_actual_source_files": {
+    "ISSUE_LEDGER.jsonl": {
+      "bytes": 2252,
+      "sha256": "E762D787AE805EAE20AAABA3B6540E4C33D2E77155B973989064078AECBA7BCA"
+    },
+    "README.md": {
+      "bytes": 4838,
+      "sha256": "0DC5F791E74B6802653F414774A92F48C5AB567E70E789BDF8FDB61E3139D147"
+    },
+    "REVIEW_CONTEXT.json": {
+      "bytes": 4347,
+      "sha256": "BFE21C36E27B0E70FCDF9EB873AF64622896BB292A5A2A693981D64C24B23D84"
+    },
+    "submission/agent.yaml": {
+      "bytes": 198,
+      "sha256": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF"
+    },
+    "submission/eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "submission/prompts/system.md": {
+      "bytes": 13884,
+      "sha256": "DA54D4FAF1CE50F3E9838D46E0307612A2D053DB0EDDA49ED267F6BAF422C52E"
+    },
+    "tests/c3_policy_reference.py": {
+      "bytes": 6610,
+      "sha256": "BAA911FEFDF10039786F002125A204894FE2903CC38224381AF8832A8690C9B4"
+    },
+    "tests/conditional_policy_oracle.py": {
+      "bytes": 6663,
+      "sha256": "51727CFE052BA46030512A5A020F90F328C331E91468C73E8D3F47CB5032AC76"
+    },
+    "tests/fixtures/c3_checkpoint_reference/agent.yaml": {
+      "bytes": 198,
+      "sha256": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF"
+    },
+    "tests/fixtures/c3_checkpoint_reference/eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "tests/fixtures/c3_checkpoint_reference/prompts/system.md": {
+      "bytes": 11209,
+      "sha256": "BEDE99E0AA5D594C27580D509C87B5513DBBC0C567085AB894394C599651E834"
+    },
+    "tests/fixtures/integrated_finalization_cases.json": {
+      "bytes": 13144,
+      "sha256": "21E856A1F62EE30B4FC80356FC8429EC10A9FFA1CD7643D48CA67E247445F48A"
+    },
+    "tests/fixtures/navigation_cases.json": {
+      "bytes": 13305,
+      "sha256": "F6872471B40D0DB50DFF79BA57FBCF5F61301B48A0BA5618FCF09D604F8B8BDA"
+    },
+    "tests/fixtures/reference_provenance.json": {
+      "bytes": 1545,
+      "sha256": "A59BE011F02EDA8180105034E46E7237E3FBA95A4DB9A66F1A2453F0373BCBE2"
+    },
+    "tests/fixtures/synthetic_sources.json": {
+      "bytes": 1255,
+      "sha256": "A3DEB79AE96E25F65842F21DC1A7491477688C56A10132487F62D626DBF07014"
+    },
+    "tests/integrated_policy_oracle.py": {
+      "bytes": 1345,
+      "sha256": "11543E4FF0FB68153C858AB2782B491EF4447F50E890EED723533338F920B31D"
+    },
+    "tests/test_c4_contract.py": {
+      "bytes": 22453,
+      "sha256": "2C46244300DF69B062AE3E3BC7237B4B132DAC3BD533193723105F240638B936"
+    },
+    "tests/test_c4_integrated_policy.py": {
+      "bytes": 10187,
+      "sha256": "730C8F3A4BE3D08ACF6F19D2DD7C1A62315804A1FE51A66659C71259F1B67979"
+    }
+  },
+  "C4_source_identity": "18/18_LOCAL_AND_BUNDLE_BYTES_VERIFIED",
+  "C4_independent_review": "PENDING",
+  "C5_parent_kind": "PROVISIONAL_LOCAL_C4_SNAPSHOT_NOT_A_REVIEWED_COMMIT",
+  "chain": [
+    "B1",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "C3_review": "Owner-confirmed Review1 PASS at pinned checkpoint",
+  "C4_to_C5_agent_delta": "ZERO_BYTES_NO_DEMONSTRATED_DEFECT_REQUIRES_CHANGE",
+  "runtime_verification": "NOT_VERIFIED",
+  "scored_incumbent": {
+    "candidate": "C1",
+    "public_score": "0.17",
+    "provenance": "OWNER_REPORTED_NO_NEW_KAGGLE_QUERY"
+  }
+}

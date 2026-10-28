@@ -1,0 +1,36 @@
+{
+  "baseline_C3_commit": "f8e670794bdafbb617c2a6cd261ee99d08762a74",
+  "C4_bundle_sha256": "38757ADF6D15E95CBFB0AD31C7E5F451834207B2C4C5A363FF8C37F38B869190",
+  "C4_source_manifest_sha256": "952662C826DC01F4EA31C218D0D68E6F732C959A1BB8A343CE56DEB2C435C090",
+  "C4_source_verified": "18/18_LOCAL_BYTES_AND_BUNDLE_BYTES_MATCH",
+  "C4_review": "PENDING",
+  "reference_members": {
+    "agent.yaml": {
+      "bytes": 198,
+      "sha256": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 13884,
+      "sha256": "DA54D4FAF1CE50F3E9838D46E0307612A2D053DB0EDDA49ED267F6BAF422C52E"
+    }
+  },
+  "copied_oracles": {
+    "c3_policy_reference.py": "BAA911FEFDF10039786F002125A204894FE2903CC38224381AF8832A8690C9B4",
+    "conditional_policy_oracle.py": "51727CFE052BA46030512A5A020F90F328C331E91468C73E8D3F47CB5032AC76",
+    "integrated_policy_oracle.py": "11543E4FF0FB68153C858AB2782B491EF4447F50E890EED723533338F920B31D"
+  },
+  "copied_finalization_tests_sha256": "730C8F3A4BE3D08ACF6F19D2DD7C1A62315804A1FE51A66659C71259F1B67979",
+  "navigation_class": {
+    "source_file": "C4 tests/test_c4_contract.py",
+    "source_file_sha256": "2C46244300DF69B062AE3E3BC7237B4B132DAC3BD533193723105F240638B936",
+    "extracted_class_sha256": "A20AAC00540131A31292D32210B0D5F2CD5A97E67A957E2C54769F3FB7006B46",
+    "change": "Class body retained; portable C5 fixture/import header only"
+  },
+  "fixture_origin": "Exact inherited first-party synthetic C4 fixtures; no new task/reference answer/hidden data",
+  "import_verification": "ACTUAL_SOURCE_AND_FIXTURE_HASHES_MATCH_PINNED_C4_REVIEW_EXPORT",
+  "test_runtime_claim": "Bundled SHA pins only, no fresh external verification or downloads"
+}
