@@ -1,0 +1,491 @@
+{
+  "scope": "OFFLINE_POLICY_EVIDENCE",
+  "origin": "Original first-party synthetic trusted event records; no actual tool execution or scorer data",
+  "cases": [
+    {
+      "id": "supported_verified_patch",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "SUBMIT_ONCE_AS_FINAL_ACTION"
+    },
+    {
+      "id": "zero_tests_never_pass",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 0,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "missing_output_never_pass",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "environment_failure_never_submit",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": false,
+          "exit_code": null,
+          "stdout": "",
+          "stderr": "PermissionError",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": "permission"
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "unrepaired_code_failure_never_submit",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 1,
+          "stdout": "assertion failed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "synthetic observed source link",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "unsupported_patch_never_submit",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": false,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "unreviewed_diff_never_submit",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": false,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "unknown_call_budget",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": null,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "no_call_reserve",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 0,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "no_time_remaining",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 0
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "duplicate_submit_rejected",
+      "record": {
+        "tool_history": [
+          "submit_patch",
+          "submit_patch"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REJECT_DUPLICATE_SUBMIT"
+    },
+    {
+      "id": "tool_after_submit_rejected",
+      "record": {
+        "tool_history": [
+          "submit_patch",
+          "read_file"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REJECT_POST_SUBMIT_TOOL"
+    },
+    {
+      "id": "unsupported_tool_rejected",
+      "record": {
+        "tool_history": [
+          "get_code_subgraph"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REJECT_UNSUPPORTED_TOOL"
+    },
+    {
+      "id": "submitted_once_already_finished",
+      "record": {
+        "tool_history": [
+          "read_file",
+          "submit_patch"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "FINISHED_NO_MORE_TOOLS"
+    },
+    {
+      "id": "inferred_success_not_observed",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "INFERRED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "unrelated_check_not_verification",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": false,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "boolean_budget_is_invalid",
+      "record": {
+        "tool_history": [
+          "run_command",
+          "read_file",
+          "edit_file",
+          "run_command",
+          "get_status"
+        ],
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": true,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    },
+    {
+      "id": "malformed_history_is_invalid",
+      "record": {
+        "tool_history": "submit_patch",
+        "patch_supported": true,
+        "diff_reviewed": true,
+        "feedback_provenance": "OBSERVED",
+        "feedback": {
+          "completed": true,
+          "exit_code": 0,
+          "stdout": "1 selected relevant test passed",
+          "stderr": "",
+          "tests_run": 1,
+          "relevant_check_exercised": true,
+          "code_link": "",
+          "environment_error": null
+        },
+        "calls_remaining": 2,
+        "remaining_seconds": 30
+      },
+      "expected": "REPORT_BLOCKER"
+    }
+  ]
+}

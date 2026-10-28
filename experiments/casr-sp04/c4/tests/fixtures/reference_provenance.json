@@ -1,0 +1,33 @@
+{
+  "source_commit": "f8e670794bdafbb617c2a6cd261ee99d08762a74",
+  "source_members": {
+    "agent.yaml": {
+      "file": "c3_checkpoint_reference/agent.yaml",
+      "bytes": 198,
+      "sha256": "2264E94448068B89877117C3DA6934C14DAD22AB27656E38BFDFBB9FD6F964EF",
+      "Git_blob_id": "81b3145b3541459f68740fdf2c6660526b35d4e8"
+    },
+    "eval_config.yaml": {
+      "file": "c3_checkpoint_reference/eval_config.yaml",
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "Git_blob_id": "06a68e1c06892dc826693d7bbfef136f777936df"
+    },
+    "prompts/system.md": {
+      "file": "c3_checkpoint_reference/prompts/system.md",
+      "bytes": 11209,
+      "sha256": "BEDE99E0AA5D594C27580D509C87B5513DBBC0C567085AB894394C599651E834",
+      "Git_blob_id": "5b1d5d356c2f0f3ef035ad61ffdc8ee1db3cc28b"
+    }
+  },
+  "c3_policy_reference": {
+    "file": "../c3_policy_reference.py",
+    "sha256": "BAA911FEFDF10039786F002125A204894FE2903CC38224381AF8832A8690C9B4",
+    "source": "Pinned C3 tests/recovery_policy_oracle.py byte-identical copy; test-only"
+  },
+  "import_verification": "VERIFIED_PINNED_GIT_BLOB_BYTES",
+  "baseline_review_receipt_sha256": "10B2A20DB3DB9BACDAC1C5BF6E0F1B7B2DF46BE49D5B5C4445DE4692242DB3F8",
+  "baseline_is_frozen_submission": false,
+  "runtime_provenance_claim": "Tests verify bundled hash pins only; no external lookup or regeneration",
+  "synthetic_origin": "Original first-party synthetic fixtures; no hidden tasks/reference patches/test_patch or benchmark labels"
+}
