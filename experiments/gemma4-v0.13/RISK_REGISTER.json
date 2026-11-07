@@ -1,0 +1,37 @@
+{
+  "risks": [
+    {
+      "id": "V013-RUNTIME",
+      "confidence": "NOT_VERIFIED",
+      "state": "OPEN",
+      "description": "Actual Gemma stage allocation, budget efficiency, patch quality and SWE/leaderboard performance require separate matched execution. No model inference or Kaggle is authorized."
+    },
+    {
+      "id": "V013-ORACLE-SCOPE",
+      "confidence": "VERIFIED",
+      "state": "KNOWN_LIMITATION",
+      "description": "The pure test oracle plans one step and never executes/charges tools or advances counters. Costs, source sufficiency, patch/review state, missing-source accessibility and observed-record metadata are synthetic trusted premises. Hashes bind fixture identity, not arbitrary external truth or authentication. Hardcoded toy caller paths and bounded AST support are not a production controller or proof of dynamic reachability. Unknown unsupported decisions may conservatively stop."
+    },
+    {
+      "id": "V013-RESERVE",
+      "confidence": "VERIFIED",
+      "state": "DESIGN_BOUNDARY",
+      "description": "Six calls form the inherited aggregate reserve for designated verification/correction/finalization; optional work may not spend it. Synthetic finalization cost two calls/ten seconds/two turns and planned costs are test assumptions, not new harness limits. No actual counter is reset or reserve replenished."
+    },
+    {
+      "id": "V013-CONTEXT-COST",
+      "confidence": "NOT_VERIFIED",
+      "state": "OPEN",
+      "description": "The prompt grows by 2935 bytes. Extra instruction cost and adherence tradeoffs have not been measured; local compiler PASS is not a performance gain."
+    },
+    {
+      "id": "V013-PARITY",
+      "confidence": "NOT_VERIFIED",
+      "state": "OPEN",
+      "description": "Existing Linux compiler versions/source hashes and actual factories are checked. Target Kaggle version parity, graph artifacts, sandbox/model execution and full hidden-scorer compatibility remain unverified."
+    }
+  ],
+  "release_ready": false,
+  "r2_original_exit_gate": "NOT_MET",
+  "r3_full_kickoff_authorized": false
+}

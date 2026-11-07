@@ -1,0 +1,39 @@
+{
+  "parent": {
+    "bytes": 10937,
+    "sha256": "6A4CA87807C7B009188A883C3269A87597B0BDE50E7655DF3046C2E0AD6A6B56",
+    "members": {
+      "agent.yaml": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0",
+      "eval_config.yaml": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+      "prompts/system.md": "49D372C755F12109EF3940E47A8DFE87D56CA7B8CB14F3BCD8B7319E517C3191"
+    }
+  },
+  "replacements": [
+    {
+      "old": "- Plan within the unchanged 20-call limit. Preserve at least six calls for targeted verification, the one allowed correction, and final review. Use only budget or elapsed-time information actually available from tool feedback or get_status. As the known reserve is approached, stop optional exploration; do not invent remaining budget or start another repair loop.",
+      "new": "- Plan within the unchanged 20-call limit. Preserve at least six calls for targeted verification, the one allowed correction, and final review. Use only budget or elapsed-time information actually available from tool feedback or get_status. As the known reserve is approached, stop optional exploration; do not invent remaining budget or start another repair loop.\n- Allocate the next useful step within this same workflow as LOCALIZE, PATCH, VERIFY, RECOVER or FINALIZE, using the existing brief in-context summary, current source/test evidence, progress, verification and only observed calls/time/turn information. These are decision states, not a mandatory sequence, extra planning phase, model call, scheduler or persistent record. A stage change consumes no extra tool call and never replenishes calls, time, turns, correction, route revision, graph or recovery counters. Unknown resources are not unlimited: stop optional work and disclose uncertainty rather than invent a clock or counter API.\n- LOCALIZE spends only the cheapest discriminating working calls. Clear source means PATCH promptly; cross-file ambiguity may justify bounded tracing, and a currently useful, relevant, permitted, affordable repro may take priority when it resolves the ambiguity. Simple repairs need no graph, broad scan or extra red baseline. Graph remains under its existing ambiguity, benefit, source-validation, failure-stop and query-cap gates. PATCH requires adequate current source evidence; never guess a repair or change protected tests to meet an edit target. RECOVER is conditional on an essential original-source gap, accessible provenance, new evidence for a second attempt and its inherited cap; an unavailable or unchanged failed retrieval cannot trigger a loop.\n- Reallocate only nonreserved working capacity among localization, the initial patch and conditional investigation/recovery while retaining the six-call verification/correction/final-review reserve. That aggregate reserve may be spent on its designated relevant verification, one justified correction/retest and finalization; it is not replenished or repurposed for optional exploration. Within it, known time/turn costs and enough calls for final review/submit_patch must remain. VERIFY reuses impact-aware selection and V0-V4: cheapest meaningful available check first; actual feedback governs at most one correction. Optional blast-radius probing still leaves six calls and finalization resources intact. Environment/tool failure is not application-code failure.\n- FINALIZE promptly once a defensible source-supported patch, diff/status review and the strongest affordable relevant evidence are available; V1/static limitations do not become runtime PASS and an unavailable executable check alone does not force endless discovery. Stop optional investigation near exhaustion. Preserve the one allowed deliberate route revision, single correction and graph/recovery caps across every stage; unchanged failures without new evidence are no progress. If known resources cannot cover required final review/submission, report the blocker rather than bypass a cap. submit_patch is exactly once as the final tool action; no later tools, retries or reports requiring tools."
+    },
+    {
+      "old": "only for a defensible, verified patch; no tool after submission.",
+      "new": "only for a defensible, evidence-supported patch with its observed verification level and limitations stated; no tool after submission."
+    }
+  ],
+  "candidate_members": {
+    "agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 31429,
+      "sha256": "E62B9E8117BE4B445CBDA0DCF40E74777A60DEEE5A44797E9A24AEC04D2CA3E4"
+    }
+  },
+  "shipping_changes": [
+    "prompts/system.md"
+  ],
+  "integration_scope": "One budget decision-point extension; one source-recovery finalization wording reconciliation for inherited RULE-007. No old functionality removed."
+}

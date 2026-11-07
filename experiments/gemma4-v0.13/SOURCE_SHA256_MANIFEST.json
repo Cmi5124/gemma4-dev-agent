@@ -1,0 +1,121 @@
+{
+  "scope": "Current Fix1 source except this self-referential manifest; prior bytes retained in before/ and Review1 ZIP",
+  "issue_id": "GEMMA4-v0.13-R1-001",
+  "files": [
+    {
+      "path": "ACCEPTANCE_CRITERIA_MATRIX.json",
+      "bytes": 11183,
+      "sha256": "9BCDB4D9BB652A25ADCD4786A875B9A1578D85449E8F4EC25483FAE98D60563A"
+    },
+    {
+      "path": "ACCEPTANCE_CRITERIA_MATRIX.md",
+      "bytes": 2075,
+      "sha256": "6CCCE769C6397DFA2300F4DCAF107A47AADF85352EE8B9CF56FA285AF3E23CE7"
+    },
+    {
+      "path": "INDEPENDENT_REVIEW_1_HANDOFF.md",
+      "bytes": 3204,
+      "sha256": "C7C026F200290F0D92600EB8AE3A256969146CE53C4F020742ACC308E4B96628"
+    },
+    {
+      "path": "INTEGRATION_CONSISTENCY_AUDIT.json",
+      "bytes": 4537,
+      "sha256": "65B8E5F6C332E3AF2B733052ACF10629F8F4E08BFC85C1CF2D2E7F5791EA3B76"
+    },
+    {
+      "path": "INTEGRATION_CONSISTENCY_AUDIT.md",
+      "bytes": 3032,
+      "sha256": "37D97D01B7B99FECDB68B8F47DA3958B1DD42FDE26D2EC0DACFD0F955557A7ED"
+    },
+    {
+      "path": "ISSUE_LEDGER.jsonl",
+      "bytes": 1682,
+      "sha256": "3046088DA6822D84E63FAAF04DEF3B04769134DC6350E5DFE6D72EF61D943BEE"
+    },
+    {
+      "path": "PROMPT_CHANGE_CONTRACT.json",
+      "bytes": 4993,
+      "sha256": "43CC48138D282446AFA516CA36F4E9B41D5099B74E9F53FF7E202439D22B0DDC"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5640,
+      "sha256": "CE8DF19E1BDFB56CA08E3D946FE573319B40400E5157A46354CDBD9DEDF600D1"
+    },
+    {
+      "path": "RISK_REGISTER.json",
+      "bytes": 2081,
+      "sha256": "B30C39B6B2C1ABBED614CB63721DF2880C4D7989AD7CAF2DDA34E182F71C876A"
+    },
+    {
+      "path": "submission/agent.yaml",
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    {
+      "path": "submission/eval_config.yaml",
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    {
+      "path": "submission/prompts/system.md",
+      "bytes": 31429,
+      "sha256": "E62B9E8117BE4B445CBDA0DCF40E74777A60DEEE5A44797E9A24AEC04D2CA3E4"
+    },
+    {
+      "path": "tests/budget_case_runner.py",
+      "bytes": 2838,
+      "sha256": "815F9F88487EBE80DE6ADCADC898E1767D613E304E2D48096A0E88787CDC6486"
+    },
+    {
+      "path": "tests/budget_policy_oracle.py",
+      "bytes": 13257,
+      "sha256": "FB7FE88199A2F1479F47A77DA40B80DE7DDBAAEC84EA2D36A45A22B9062C06ED"
+    },
+    {
+      "path": "tests/fixtures/budget_cases.json",
+      "bytes": 170818,
+      "sha256": "F0459B8CDA249E3155CAC07ECAB5E3D0D85A8C801B293160F8C0FC483EEBBE5C"
+    },
+    {
+      "path": "tests/fixtures/provenance.json",
+      "bytes": 933,
+      "sha256": "841A92CED764690E5CB74E8AB3B63CF4EB7C4830DAF8A78AD97C90DBED2D31B6"
+    },
+    {
+      "path": "tests/fixtures/reconciliation_cases.json",
+      "bytes": 28769,
+      "sha256": "0878BC8DF6B8D0DD36126163E3207B9CD2621067725AD7C2F9DB0B176FE61AB9"
+    },
+    {
+      "path": "tests/fixtures/reconciliation_provenance.json",
+      "bytes": 1493,
+      "sha256": "8EA2E35AF4CE56B355EF76B56536D90102DE4BEF79FD296B4A7180CFA7756C16"
+    },
+    {
+      "path": "tests/fixtures/v012_frozen_reference.zip",
+      "bytes": 10937,
+      "sha256": "6A4CA87807C7B009188A883C3269A87597B0BDE50E7655DF3046C2E0AD6A6B56"
+    },
+    {
+      "path": "tests/test_evidence_reconciliation.py",
+      "bytes": 2523,
+      "sha256": "E3A8B4DC44ED6D2FDC8986A86DF007C4502E4E6371E3293DEFF484B556086F71"
+    },
+    {
+      "path": "tests/test_reconciliation_contract.py",
+      "bytes": 2209,
+      "sha256": "AFCB64E949ED6EA8B9FDBCFC66E34B10F2B996EE3B668DD9E3F39E08905305A1"
+    },
+    {
+      "path": "tests/test_v013_contract.py",
+      "bytes": 9119,
+      "sha256": "B65F683AD5E0765ADB486D01EA806CD9B48EB43478E110330F9FA4287EBFC5C5"
+    },
+    {
+      "path": "V012_TO_V013_EXACT_DIFF.patch",
+      "bytes": 7481,
+      "sha256": "5AA990B73EC83DD33A5D67CE641CDCFE4C862FF9C671C6E37B2A04B4EE6E17E2"
+    }
+  ]
+}

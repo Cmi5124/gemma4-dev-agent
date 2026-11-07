@@ -1,0 +1,50 @@
+{
+  "sha256": "0878BC8DF6B8D0DD36126163E3207B9CD2621067725AD7C2F9DB0B176FE61AB9",
+  "case_count": 58,
+  "origin": "First-party synthetic records, independently specified expected decisions before correction. Valid hashes seal fixture identity, not real-world truth.",
+  "base_b07": {
+    "id": "B07",
+    "name": "successful_patch_finalize",
+    "group": "NORMAL",
+    "target": {
+      "task_id": "SYNTHETIC-ONLY",
+      "snapshot": "toy-v1",
+      "behavior": "increment",
+      "changed_path": "core.py",
+      "changed_symbol": "transform"
+    },
+    "state": {
+      "stage": "LOCALIZE",
+      "calls_remaining": 12,
+      "seconds_remaining": 180,
+      "turns_remaining": 30,
+      "route_revisions": 0,
+      "corrections_used": 0,
+      "recoveries_used": 0,
+      "graph_queries": 0,
+      "probes_used": 0,
+      "tool_history": [
+        "read_file"
+      ]
+    },
+    "facts": [
+      "local",
+      "patch"
+    ],
+    "candidates": [
+      "direct",
+      "caller"
+    ],
+    "result_id": "pass",
+    "budget_id": "budget_B07",
+    "expected": {
+      "stage": "FINALIZE",
+      "action": "SUBMIT_ONCE_AS_FINAL_ACTION",
+      "reason": "STRONGEST_AFFORDABLE_EVIDENCE",
+      "verification": "OBSERVED_RELEVANT_PASS"
+    }
+  },
+  "original_budget_cases_sha256": "F0459B8CDA249E3155CAC07ECAB5E3D0D85A8C801B293160F8C0FC483EEBBE5C",
+  "oracle_before_sha256": "2934717B34868BF3165164647AD561675B053235D4E0DE8CDC1BA540C8A84338",
+  "timestamp_utc": "2026-11-01T09:34:06.208980+00:00"
+}

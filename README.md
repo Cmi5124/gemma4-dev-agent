@@ -19,3 +19,7 @@ Author locally; use Kaggle for the official Gemma 4 runtime and evaluation. The 
 ## Planning documents
 
 See the [five-phase roadmap](docs/planning/GEMMA4_ROADMAP_V2_0_FUNCTIONAL_FIRST_2026-10-15.md), [Git checkpoint policy](docs/governance/GIT_CHECKPOINT_POLICY.md) and [`docs/sprint0/`](docs/sprint0/) for the unchanged imported baseline.
+
+## Agent_v0.13 version record
+
+The [Agent_v0.13 version metadata](docs/versions/Agent_v0.13/README.md) records the canonical local freeze and the Owner screenshot public score of 0.13. `SCORE_PROVENANCE=OWNER_SCREENSHOT` and `ARTIFACT_MAPPING=NOT_VERIFIED`. Independent review verdicts remain `NOT_VERIFIED` and `RELEASE_READY=NO`.

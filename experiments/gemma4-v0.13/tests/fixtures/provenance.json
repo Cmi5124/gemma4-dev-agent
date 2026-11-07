@@ -1,0 +1,16 @@
+{
+  "confidence": "VERIFIED",
+  "origin": "First-party toy source and synthetic observed-record premises; not authenticated real runtime measurements. Cost estimates and metadata are synthetic assumptions, not official API fields.",
+  "cases_sha256": "F0459B8CDA249E3155CAC07ECAB5E3D0D85A8C801B293160F8C0FC483EEBBE5C",
+  "case_count": 71,
+  "parent_sha256": "6A4CA87807C7B009188A883C3269A87597B0BDE50E7655DF3046C2E0AD6A6B56",
+  "parent_members": {
+    "agent.yaml": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0",
+    "eval_config.yaml": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9",
+    "prompts/system.md": "49D372C755F12109EF3940E47A8DFE87D56CA7B8CB14F3BCD8B7319E517C3191"
+  },
+  "reference_sources": {
+    "v012_impact": "F76CE2C4D5EC45EBC7D65DC0D542BBFBCF3A2549AA58D50A0ACA57C19114D0C0",
+    "v010_verification": "E863A2C4EDBB166AC15DB74D22193C2DD45BE92B958CD4524AC15A3CD428B790"
+  }
+}

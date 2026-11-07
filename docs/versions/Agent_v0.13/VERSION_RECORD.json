@@ -1,0 +1,300 @@
+{
+  "acceptance": {
+    "authority": "OWNER_SCOPED_TECHNICAL_ACCEPTANCE_WITH_EXPLICIT_TASK_SPECIFIC_INDEPENDENCE_EXCEPTION",
+    "closure_packet_sha256": "68A84F0DB99B2251274644A11382D57F9EAA94B31FB52E59138AEED6A85FF5F6",
+    "independent_acceptance": false,
+    "independent_review_verdicts": "NOT_VERIFIED",
+    "new_technical_reviews": 0,
+    "owner_decisions": "V013-OC-01 through V013-OC-14",
+    "review_cycle_cap": 4,
+    "risk_disposition": "CONDITIONAL_OWNER_ACCEPTANCE_OC04_TO_OC07_WITH_EXISTING_STOP_CONDITIONS"
+  },
+  "checkpoint": {
+    "base_head": "88c575fdc78d62da31dba8d3d782ddbed4f854fb",
+    "commit_allowed_now": false,
+    "commit_convention": "CONVENTIONAL_COMMITS",
+    "commit_sha": null,
+    "configured_remote": "https://github.com/Cmi5124/gemma4-dev-agent.git",
+    "existing_branch": "checkpoint/r2-s4-gate-review-20261019",
+    "existing_upstream": "origin/checkpoint/r2-s4-gate-review-20261019",
+    "no_auto_resume_or_polling": true,
+    "proposed_message": "chore(casr): record Agent_v0.13 source checkpoint preparation",
+    "push_allowed_now": false,
+    "push_status": "NOT_ATTEMPTED",
+    "remote_live_ownership_and_tip": "NOT_VERIFIED_NO_REMOTE_QUERY_THIS_TASK",
+    "staging_allowed_now": false,
+    "status": "PREPARED_UNSTAGED"
+  },
+  "contract": {
+    "budgets": {
+      "command_seconds": 120,
+      "issue_minutes": 10,
+      "tool_calls": 20,
+      "turns": 100
+    },
+    "changed_shipping_member": "prompts/system.md",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "tools": [
+      "run_command",
+      "read_file",
+      "edit_file",
+      "write_file",
+      "get_status",
+      "submit_patch",
+      "get_code_neighbors",
+      "search_similar_code",
+      "get_code_subgraph"
+    ]
+  },
+  "engineering_evidence": {
+    "compiler": "EXISTING_APPLICABLE_RECEIPT_NO_RERUN",
+    "confidence": "VERIFIED",
+    "fix1_contract_tests": 4,
+    "fix1_reproduction_tests": 58,
+    "inherited_counts": [
+      81,
+      36,
+      85,
+      119,
+      101
+    ],
+    "model_performance": "NOT_VERIFIED",
+    "option_a_qualification": {
+      "evidence_zip_sha256": "1F5442D687BFD2C9D0C5C96796144A798E9B41FD5174252CCF84A4ADFF89DE00",
+      "git_tree": "7adcc919341f8e620ac2275e0dec4969f00c0ece",
+      "provenance": "V0.13_OPTION_A_QUALIFIED_FOR_OWNER",
+      "windows_unittest_passed": 145
+    },
+    "scope": "EXISTING_STATIC_AND_SYNTHETIC_RECEIPTS_NOT_NEW_EXECUTION",
+    "source_manifest_note": "Historical Fix1 manifest is preserved unchanged; later authorized Owner ledger append is separately bound by its append receipt.",
+    "tests_this_preparation": {
+      "evidence_session": "gemma4-v013-precommit-a5f66055",
+      "fresh_checkout_windows": {
+        "failed": 0,
+        "passed": 145,
+        "skipped": 0,
+        "status": "PASS"
+      },
+      "provenance": "OWNER_GO_OPTION_A_PRECOMMIT"
+    },
+    "v013_clean_tests_windows": 145,
+    "v013_clean_tests_wsl": 145
+  },
+  "fixture_exception": {
+    "authority": "OWNER_GO_AGENT_V0_13_OPTION_A",
+    "bytes": 10937,
+    "path": "experiments/gemma4-v0.13/tests/fixtures/v012_frozen_reference.zip",
+    "scope": "SINGLE_GIT_TEST_FIXTURE",
+    "sha256": "6A4CA87807C7B009188A883C3269A87597B0BDE50E7655DF3046C2E0AD6A6B56",
+    "source_archive_sha256": "F0C2904318F411C13077475CCE18EC8AFBB3452A98DC6FB9D7880D860C0C22A3",
+    "staging_authorized": false
+  },
+  "freeze": {
+    "attempts": 1,
+    "bytes": 11840,
+    "canonical_zip": ".local/artifacts/gemma4-v0.13/frozen/Agent_v0.13/submission.zip",
+    "confidence": "VERIFIED",
+    "members": {
+      "agent.yaml": {
+        "bytes": 267,
+        "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+      },
+      "eval_config.yaml": {
+        "bytes": 96,
+        "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+      },
+      "prompts/system.md": {
+        "bytes": 31429,
+        "sha256": "E62B9E8117BE4B445CBDA0DCF40E74777A60DEEE5A44797E9A24AEC04D2CA3E4"
+      }
+    },
+    "receipt_id": "AGENT_V013_CANONICAL_FREEZE_20261103T044516Z",
+    "recorded_utc": "2026-11-03T04:45:16.059366+00:00",
+    "recorded_utc7": "2026-11-03T11:45:16.059366+07:00",
+    "retention": "PRESERVE_ALL_NO_AUTOMATIC_DELETE",
+    "sha256": "5E5C36DDC73ABD8630008B4774C6DBC085D9AE2FCF94BC0B394E017D95ABDD34",
+    "status": "FROZEN"
+  },
+  "historical_comparison": {
+    "causality": "NOT_VERIFIED",
+    "comparison_status": "OWNER_SCREENSHOT_DISPLAYED_SCORE_COMPARISON",
+    "official_reverification": "NOT_VERIFIED",
+    "provenance": "OWNER_REPORT_OF_PREVIOUS_SCREENSHOTS_IN_CURRENT_TASK",
+    "references": [
+      {
+        "reported_public_score": "0.17",
+        "version": "C5"
+      },
+      {
+        "reported_public_score": "0.06",
+        "version": "Agent_v0.10"
+      }
+    ],
+    "screenshot_bytes_available": false,
+    "v013_relative_delta_percent": {
+      "Agent_v0.10": 116.67,
+      "C5": -23.53
+    },
+    "v013_signed_delta": {
+      "Agent_v0.10": 0.07,
+      "C5": -0.04
+    }
+  },
+  "kaggle": {
+    "artifact_mapping": "NOT_VERIFIED",
+    "artifact_sha256": null,
+    "competition": "gemma-4-developer-agent",
+    "competition_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent",
+    "fresh_remote_queries": 0,
+    "metric": {
+      "confidence": "VERIFIED",
+      "direction": "HIGHER_IS_BETTER",
+      "name": "Resolution Rate",
+      "provenance": "EXISTING_CAPTURED_OFFICIAL_HARNESS_README_SECTION_8_2_NOT_FRESH_KAGGLE_QUERY"
+    },
+    "no_new_submission_authority": true,
+    "notebook_id": null,
+    "notebook_version": null,
+    "official_acknowledgment": "NOT_VERIFIED",
+    "official_outcome_confidence": "NOT_VERIFIED",
+    "output_byte_association": "NOT_VERIFIED",
+    "owner_report_confidence": "VERIFIED",
+    "previous_owner_report": {
+      "provenance": "OWNER_REPORT_IN_CURRENT_CLEANUP_TASK",
+      "recorded_date_asia_bangkok": "2026-11-03",
+      "reported_status": "Notebook Running",
+      "score_status": "AWAITING_SCORE"
+    },
+    "private_score": null,
+    "provenance": "OWNER_SCREENSHOT",
+    "public_score": 0.13,
+    "quota": "NOT_VERIFIED",
+    "reported_status": "NOT_VERIFIED",
+    "score_status": "OWNER_SCREENSHOT_SCORE_RECORDED",
+    "script_version_id": null,
+    "sdk_oauth_used": false,
+    "submission_id": null,
+    "submission_timestamp_utc": null,
+    "track": "MAIN_COMPETITION",
+    "version": "Agent_v0.13"
+  },
+  "r2_original_exit_gate": "NOT_MET",
+  "record_type": "VERSION_CHECKPOINT_PREPARATION_NOT_RELEASE",
+  "recorded_date_asia_bangkok": "2026-11-06",
+  "references": {
+    "authorized_issue_ledger_append": {
+      "bytes": 591,
+      "confidence": "VERIFIED",
+      "path": ".local/artifacts/gemma4-v0.13/helper-freeze-20261103T043946Z/AUTHORIZED_LEDGER_APPEND.json",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "8C61737F94FAB30603C72069BE0F11DAABB7ACD134CBCD540C45543D82F7307C"
+    },
+    "canonical_manifest": {
+      "bytes": 10956,
+      "confidence": "VERIFIED",
+      "path": ".local/artifacts/gemma4-v0.13/frozen/Agent_v0.13/FREEZE_MANIFEST.json",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "FAF585576263795E18DE8CA81744B05CC8B4F65773F5504A50015804D78B7ED4"
+    },
+    "canonical_validation_receipt": {
+      "bytes": 638,
+      "confidence": "VERIFIED",
+      "path": ".local/artifacts/gemma4-v0.13/frozen/Agent_v0.13/VALIDATION_RECEIPT.json",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "602161FE8BCFC5494AD92894154684486E8C0EE7F441C00753FB08879B8051A9"
+    },
+    "compiler_applicability": {
+      "bytes": 1000,
+      "confidence": "VERIFIED",
+      "path": "experiments/gemma4-v0.13/evidence/fix1-review2/COMPILER_APPLICABILITY.json",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "BCED2EC38BAC678FD97959C1C55F0B235A6386639C105EFD9C3CF9A0D6A0B80A"
+    },
+    "compiler_result": {
+      "bytes": 5787,
+      "confidence": "VERIFIED",
+      "path": "experiments/gemma4-v0.13/evidence/local-validation-v1/official-compiler/COMPILER_RESULT.json",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "2AEB30426C7DAA5C8B562240B8E93F8DCAD3A594CA9198CD5852952CD46D6053"
+    },
+    "fix1_validation_summary": {
+      "bytes": 27686,
+      "confidence": "VERIFIED",
+      "path": "experiments/gemma4-v0.13/evidence/fix1-review2/VALIDATION_SUMMARY.json",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "8B0E35E660209739C3A40F68756EDDF6322A96D6A7B9DEC6F73D57B013B07B7F"
+    },
+    "historical_source_manifest": {
+      "bytes": 3964,
+      "confidence": "VERIFIED",
+      "path": "experiments/gemma4-v0.13/SOURCE_SHA256_MANIFEST.json",
+      "retention": "PRESERVED_REPOSITORY_INPUT",
+      "sha256": "60F40B258E0EFDAA3F211EDB23710640B8374786CCC31DF71FE2EA0B26FC18E2"
+    },
+    "issue_ledger": {
+      "bytes": 6931,
+      "confidence": "VERIFIED",
+      "path": "experiments/gemma4-v0.13/ISSUE_LEDGER.jsonl",
+      "retention": "PRESERVED_REPOSITORY_INPUT",
+      "sha256": "DE4C8D92564E2362C63FC66C1E3EDB80675CFDDF575F36FDA65F65B7CCAF6665"
+    },
+    "metric_contract": {
+      "bytes": 49356,
+      "confidence": "VERIFIED",
+      "path": "docs/sprint0/HARNESS_README.md",
+      "retention": "PRESERVED_REPOSITORY_INPUT",
+      "sha256": "3D6E57A13234CB4E783BA24EAAB486459AF76E0923EA4C6607CD41CC8961BBBB"
+    },
+    "operational_freeze_receipt": {
+      "bytes": 2780,
+      "confidence": "VERIFIED",
+      "path": ".local/artifacts/gemma4-v0.13/helper-freeze-20261103T043946Z/FREEZE_RECEIPT.json",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "DF958B47250DC9C34AFC491B483F920B8D4B872FE4F8BEE7197C4BF7E98E62EE"
+    },
+    "owner_decision_provenance": {
+      "bytes": 831,
+      "confidence": "VERIFIED",
+      "path": ".local/artifacts/gemma4-v0.13/helper-freeze-20261103T043946Z/OWNER_DECISION_PROVENANCE.json",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "6CEAD62F0C307AB4D1FC5B079B8A346E3EC494546A4A753BCDFAC7BA21BEC0F8"
+    },
+    "owner_risk_dispositions": {
+      "bytes": 5754,
+      "confidence": "VERIFIED",
+      "path": ".local/artifacts/gemma4-v0.13/helper-freeze-20261103T043946Z/OWNER_RISK_DISPOSITIONS.jsonl",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "BCBE18DC30BF4450287004BC15C96E68DE80EE22E147F8780BAEBAD98C2609FC"
+    },
+    "post_freeze_preservation": {
+      "bytes": 1543,
+      "confidence": "VERIFIED",
+      "path": ".local/artifacts/gemma4-v0.13/helper-freeze-20261103T043946Z/PRESERVATION_AFTER.json",
+      "retention": "LOCAL_EXTERNAL_TO_GIT",
+      "sha256": "AD1A5923485C2887F4F0CA3E7B6A4450BFF4351261995D114D6E9A1715845935"
+    },
+    "risk_register": {
+      "bytes": 2081,
+      "confidence": "VERIFIED",
+      "path": "experiments/gemma4-v0.13/RISK_REGISTER.json",
+      "retention": "PRESERVED_REPOSITORY_INPUT",
+      "sha256": "B30C39B6B2C1ABBED614CB63721DF2880C4D7989AD7CAF2DDA34E182F71C876A"
+    }
+  },
+  "release_ready": false,
+  "source": {
+    "implementation": "POST_IR001",
+    "parent": "Agent_v0.12",
+    "parent_zip_sha256": "6A4CA87807C7B009188A883C3269A87597B0BDE50E7655DF3046C2E0AD6A6B56",
+    "reviewed_zip_sha256": "F0C2904318F411C13077475CCE18EC8AFBB3452A98DC6FB9D7880D860C0C22A3",
+    "shipping_prefix": "experiments/gemma4-v0.13/submission/",
+    "source_commit_confidence": "NOT_VERIFIED",
+    "source_commit_sha": null,
+    "source_sha256_manifest": {
+      "path": "experiments/gemma4-v0.13/SOURCE_SHA256_MANIFEST.json",
+      "sha256": "60F40B258E0EFDAA3F211EDB23710640B8374786CCC31DF71FE2EA0B26FC18E2"
+    }
+  },
+  "v014_implementation": "NOT_AUTHORIZED",
+  "version": "Agent_v0.13"
+}

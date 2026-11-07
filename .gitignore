@@ -32,3 +32,5 @@ venv/
 !.env.example
 .DS_Store
 Thumbs.db
+
+/experiments/gemma4-v0.13/evidence/
