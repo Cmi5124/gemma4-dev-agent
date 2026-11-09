@@ -1,0 +1,46 @@
+{
+  "version": "Agent_v0.14",
+  "scope": "SOURCE_CHECKPOINT_PROPOSAL_NOT_GIT_AUTHORIZATION",
+  "expected_parent": "d5d6ba061be653e23665ffd26735bb178860f42e",
+  "proposed_branch": "codex/agent-v0.14-source-checkpoint",
+  "path_count": 16,
+  "paths": [
+    ".gitattributes",
+    "docs/versions/Agent_v0.14/CHECKPOINT_ALLOWLIST.json",
+    "docs/versions/Agent_v0.14/CHECKPOINT_PLAN.md",
+    "docs/versions/Agent_v0.14/VERSION_RECORD.json",
+    "experiments/gemma4-v0.14/ISSUE_LEDGER.jsonl",
+    "experiments/gemma4-v0.14/PROMPT_CHANGE_CONTRACT.json",
+    "experiments/gemma4-v0.14/README.md",
+    "experiments/gemma4-v0.14/SOURCE_SHA256_MANIFEST.json",
+    "experiments/gemma4-v0.14/TECHNICAL_REPORT.md",
+    "experiments/gemma4-v0.14/submission/agent.yaml",
+    "experiments/gemma4-v0.14/submission/eval_config.yaml",
+    "experiments/gemma4-v0.14/submission/prompts/system.md",
+    "experiments/gemma4-v0.14/tests/fixtures/v013_reference/agent.yaml",
+    "experiments/gemma4-v0.14/tests/fixtures/v013_reference/eval_config.yaml",
+    "experiments/gemma4-v0.14/tests/fixtures/v013_reference/prompts/system.md",
+    "experiments/gemma4-v0.14/tests/test_v014_contract.py"
+  ],
+  "existing_tracked_hunk": {
+    "path": ".gitattributes",
+    "only_append": "experiments/gemma4-v0.14/** -text"
+  },
+  "new_binary_exceptions": [],
+  "excluded": [
+    ".local/**",
+    "**/evidence/**",
+    "*.zip",
+    "models/weights/datasets",
+    "credentials/secrets",
+    "unrelated Owner changes"
+  ],
+  "expected_changes": {
+    "additions": 15,
+    "modifications": 1,
+    "deletions": 0
+  },
+  "staging_authorized": false,
+  "commit_authorized": false,
+  "push_authorized": false
+}

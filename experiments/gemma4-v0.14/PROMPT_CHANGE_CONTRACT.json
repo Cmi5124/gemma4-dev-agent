@@ -1,0 +1,217 @@
+{
+  "version": "Agent_v0.14",
+  "status": "LOCAL_DEVELOPMENT_NOT_FROZEN",
+  "parent_commit": "d5d6ba061be653e23665ffd26735bb178860f42e",
+  "parent_frozen_zip_sha256": "5E5C36DDC73ABD8630008B4774C6DBC085D9AE2FCF94BC0B394E017D95ABDD34",
+  "confidence": "VERIFIED",
+  "baseline_members": {
+    "agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 31429,
+      "sha256": "E62B9E8117BE4B445CBDA0DCF40E74777A60DEEE5A44797E9A24AEC04D2CA3E4"
+    }
+  },
+  "single_delta": "Compact only the four v0.13 stage-allocation bullets, original lines 22-25; no other shipping edits",
+  "old_block": "- Allocate the next useful step within this same workflow as LOCALIZE, PATCH, VERIFY, RECOVER or FINALIZE, using the existing brief in-context summary, current source/test evidence, progress, verification and only observed calls/time/turn information. These are decision states, not a mandatory sequence, extra planning phase, model call, scheduler or persistent record. A stage change consumes no extra tool call and never replenishes calls, time, turns, correction, route revision, graph or recovery counters. Unknown resources are not unlimited: stop optional work and disclose uncertainty rather than invent a clock or counter API.\n- LOCALIZE spends only the cheapest discriminating working calls. Clear source means PATCH promptly; cross-file ambiguity may justify bounded tracing, and a currently useful, relevant, permitted, affordable repro may take priority when it resolves the ambiguity. Simple repairs need no graph, broad scan or extra red baseline. Graph remains under its existing ambiguity, benefit, source-validation, failure-stop and query-cap gates. PATCH requires adequate current source evidence; never guess a repair or change protected tests to meet an edit target. RECOVER is conditional on an essential original-source gap, accessible provenance, new evidence for a second attempt and its inherited cap; an unavailable or unchanged failed retrieval cannot trigger a loop.\n- Reallocate only nonreserved working capacity among localization, the initial patch and conditional investigation/recovery while retaining the six-call verification/correction/final-review reserve. That aggregate reserve may be spent on its designated relevant verification, one justified correction/retest and finalization; it is not replenished or repurposed for optional exploration. Within it, known time/turn costs and enough calls for final review/submit_patch must remain. VERIFY reuses impact-aware selection and V0-V4: cheapest meaningful available check first; actual feedback governs at most one correction. Optional blast-radius probing still leaves six calls and finalization resources intact. Environment/tool failure is not application-code failure.\n- FINALIZE promptly once a defensible source-supported patch, diff/status review and the strongest affordable relevant evidence are available; V1/static limitations do not become runtime PASS and an unavailable executable check alone does not force endless discovery. Stop optional investigation near exhaustion. Preserve the one allowed deliberate route revision, single correction and graph/recovery caps across every stage; unchanged failures without new evidence are no progress. If known resources cannot cover required final review/submission, report the blocker rather than bypass a cap. submit_patch is exactly once as the final tool action; no later tools, retries or reports requiring tools.\n",
+  "new_block": "- Choose the next useful LOCALIZE, PATCH, VERIFY, RECOVER or FINALIZE action from current source/test evidence, progress, verification and observed calls/time/turns, using the existing brief in-context summary. These decision states require no sequence, extra planning phase, model/tool call, scheduler or persistent record. Stage changes never replenish calls, time, turns, correction, route-revision, graph or recovery counters. Unknown resources are not unlimited: stop optional work, disclose uncertainty and invent no clock/counter API.\n- LOCALIZE uses the cheapest discriminating evidence, then PATCH promptly when adequate current source supports it. Cross-file ambiguity may justify bounded tracing or a currently useful, relevant, permitted, affordable repro that resolves it. Simple repairs need no graph, broad scan or extra red baseline. Keep existing graph ambiguity, benefit, source-validation, failure-stop and query-cap gates. Never guess a repair or change protected tests. RECOVER requires an essential original-source gap, accessible provenance, its inherited cap and new evidence for a second attempt. Unavailable or unchanged failed retrieval stops the loop.\n- Reallocate only nonreserved working capacity. Retain the six-call verification/correction/final-review reserve for relevant verification, one justified correction/retest and finalization, never replenished or spent on optional exploration. Keep enough observed time/turns and calls for final review/submit_patch. VERIFY follows impact-aware V0-V4, the cheapest meaningful available check and actual feedback, with at most one correction. Optional blast-radius probes still leave six calls and finalization resources. Environment/tool failure is not application-code failure.\n- FINALIZE promptly when a defensible source-supported patch, diff/status review and the strongest affordable relevant evidence are available. V1/static limitations never become runtime PASS; unavailable executable checks alone do not force endless discovery. Stop optional investigation near exhaustion. Preserve the single deliberate route revision, correction and graph/recovery caps across stages. Unchanged failures without new evidence are no progress. If known resources cannot cover required final review/submission, report the blocker rather than bypass a cap. Call submit_patch exactly once as the final tool action, with no later tools, retries or reports requiring tools.\n",
+  "clause_coverage": [
+    {
+      "obligation": "Current evidence and observed resources only",
+      "old_witness": "current source/test evidence",
+      "new_witness": "source/test evidence",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "No mandatory stages or additional runtime machinery",
+      "old_witness": "mandatory sequence",
+      "new_witness": "require no sequence",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "No replenishment of any counter",
+      "old_witness": "never replenishes calls",
+      "new_witness": "never replenish calls",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Unknown resources stop optional work",
+      "old_witness": "Unknown resources are not unlimited",
+      "new_witness": "Unknown resources are not unlimited",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Cheapest localization and timely edit",
+      "old_witness": "Clear source means PATCH promptly",
+      "new_witness": "PATCH promptly",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Conditional affordable ambiguity resolution",
+      "old_witness": "currently useful, relevant, permitted, affordable repro",
+      "new_witness": "currently useful, relevant, permitted, affordable repro",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Simple fix bypasses graph/broad scan/red baseline",
+      "old_witness": "Simple repairs need no graph",
+      "new_witness": "Simple repairs need no graph",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Existing graph gates",
+      "old_witness": "ambiguity, benefit, source-validation, failure-stop and query-cap gates",
+      "new_witness": "ambiguity, benefit, source-validation, failure-stop and query-cap gates",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Adequate source and protected tests",
+      "old_witness": "never guess a repair or change protected tests",
+      "new_witness": "Never guess a repair or change protected tests",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Evidence-backed bounded recovery",
+      "old_witness": "new evidence for a second attempt",
+      "new_witness": "new evidence for a second attempt",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Failed recovery no loop",
+      "old_witness": "unchanged failed retrieval",
+      "new_witness": "unchanged failed retrieval",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Nonreserved reallocation only",
+      "old_witness": "Reallocate only nonreserved working capacity",
+      "new_witness": "Reallocate only nonreserved working capacity",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Six-call designated reserve",
+      "old_witness": "six-call verification/correction/final-review reserve",
+      "new_witness": "six-call verification/correction/final-review reserve",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "No replenishment or optional use of reserve",
+      "old_witness": "not replenished or repurposed for optional exploration",
+      "new_witness": "never replenished or spent on optional exploration",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Finalization calls/time/turn capacity",
+      "old_witness": "enough calls for final review/submit_patch",
+      "new_witness": "calls for final review/submit_patch",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Impact/V0-V4 and meaningful available checks",
+      "old_witness": "V0-V4",
+      "new_witness": "V0-V4",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Feedback and one correction",
+      "old_witness": "actual feedback governs at most one correction",
+      "new_witness": "actual feedback, with at most one correction",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Blast-radius probe reserve",
+      "old_witness": "Optional blast-radius probing still leaves six calls",
+      "new_witness": "Optional blast-radius probes still leave six calls",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Environment is not code failure",
+      "old_witness": "Environment/tool failure is not application-code failure",
+      "new_witness": "Environment/tool failure is not application-code failure",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Defensible source/diff/status/evidence finalization",
+      "old_witness": "defensible source-supported patch, diff/status review",
+      "new_witness": "defensible source-supported patch, diff/status review",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Static not runtime",
+      "old_witness": "V1/static limitations do not become runtime PASS",
+      "new_witness": "V1/static limitations never become runtime PASS",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Unavailable check does not force endless discovery",
+      "old_witness": "unavailable executable check alone does not force endless discovery",
+      "new_witness": "unavailable executable checks alone do not force endless discovery",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Near exhaustion stop",
+      "old_witness": "Stop optional investigation near exhaustion",
+      "new_witness": "Stop optional investigation near exhaustion",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Route/correction/graph/recovery caps across stages",
+      "old_witness": "single correction and graph/recovery caps across every stage",
+      "new_witness": "correction and graph/recovery caps across stages",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Unchanged failures not progress",
+      "old_witness": "unchanged failures without new evidence are no progress",
+      "new_witness": "Unchanged failures without new evidence are no progress",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Insufficient finalization resources report blocker",
+      "old_witness": "report the blocker rather than bypass a cap",
+      "new_witness": "report the blocker rather than bypass a cap",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "Exactly once final tool action",
+      "old_witness": "exactly once as the final tool action",
+      "new_witness": "exactly once as the final tool action",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    },
+    {
+      "obligation": "No post-submit tools/retries/tool-dependent reports",
+      "old_witness": "no later tools, retries or reports requiring tools",
+      "new_witness": "no later tools, retries or reports requiring tools",
+      "scope": "TEXTUAL_COVERAGE_ONLY_NOT_MODEL_ADHERENCE"
+    }
+  ],
+  "candidate_members": {
+    "agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 31005,
+      "sha256": "889077727E9E2D826FA31AAC77C5B8E1CB08764380BA4DEC619580173151E238"
+    }
+  },
+  "expected_evaluation": {
+    "timeout_seconds": 120,
+    "max_tool_calls": 20,
+    "max_time_minutes": 10,
+    "max_turns": 100
+  },
+  "independent_review": "NOT_VERIFIED",
+  "performance": "NOT_VERIFIED",
+  "parent_performance_suite_rerun": false
+}

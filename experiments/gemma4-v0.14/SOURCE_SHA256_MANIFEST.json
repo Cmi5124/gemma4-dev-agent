@@ -1,0 +1,53 @@
+{
+  "scope": "All current candidate source/docs/plain-text fixtures excluding evidence and this manifest",
+  "parent_commit": "d5d6ba061be653e23665ffd26735bb178860f42e",
+  "confidence": "VERIFIED",
+  "files": {
+    "ISSUE_LEDGER.jsonl": {
+      "bytes": 415,
+      "sha256": "637E877D6347D2FFC295EBC06CBB96490CA0DAEB6BB7176BC99E02320FB1C3A5"
+    },
+    "PROMPT_CHANGE_CONTRACT.json": {
+      "bytes": 14552,
+      "sha256": "9C383F523716A9769CAA0294ED89678AE0B0E61686605F485AC7C45348B14CD6"
+    },
+    "README.md": {
+      "bytes": 2441,
+      "sha256": "38AB84DFF8CBC1FFB582E35C30472C75EE649DEFAB255659619C45ED6FB30BFC"
+    },
+    "submission/agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "submission/eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "submission/prompts/system.md": {
+      "bytes": 31005,
+      "sha256": "889077727E9E2D826FA31AAC77C5B8E1CB08764380BA4DEC619580173151E238"
+    },
+    "TECHNICAL_REPORT.md": {
+      "bytes": 12577,
+      "sha256": "3F28D4F85104AC296FA71726038B459A29BF2A1EA761A3153C7C1D86C5C67DF8"
+    },
+    "tests/fixtures/v013_reference/agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "tests/fixtures/v013_reference/eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "tests/fixtures/v013_reference/prompts/system.md": {
+      "bytes": 31429,
+      "sha256": "E62B9E8117BE4B445CBDA0DCF40E74777A60DEEE5A44797E9A24AEC04D2CA3E4"
+    },
+    "tests/test_v014_contract.py": {
+      "bytes": 9924,
+      "sha256": "FBD7078044D5049A4DACA797243E90524C0A4DD9389BFD653895D49E98C9F3C5"
+    }
+  },
+  "freeze_status": "NOT_FROZEN",
+  "performance": "NOT_VERIFIED"
+}

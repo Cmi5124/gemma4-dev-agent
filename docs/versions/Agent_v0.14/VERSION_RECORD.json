@@ -1,0 +1,259 @@
+{
+  "version": "Agent_v0.14",
+  "recorded_date": "2026-11-09",
+  "timezone": "Asia/Bangkok",
+  "record_type": "BOUNDED_ENGINEERING_SOURCE_CHECKPOINT_PREPARATION",
+  "authority": {
+    "current_task": "OWNER_AGENT_V014_BOUNDED_CHECKPOINT_CLOSURE",
+    "accepted_scope": "424-byte stage-budget prompt compaction with existing engineering evidence",
+    "current_rights": "SCOPED_DOCUMENTATION_METADATA_AND_VALIDATION_ONLY",
+    "git_staging_authorized": false,
+    "git_commit_authorized": false,
+    "git_push_authorized": false
+  },
+  "parent": {
+    "version": "Agent_v0.13",
+    "git_commit": "d5d6ba061be653e23665ffd26735bb178860f42e",
+    "canonical_zip_sha256": "5E5C36DDC73ABD8630008B4774C6DBC085D9AE2FCF94BC0B394E017D95ABDD34",
+    "confidence": "VERIFIED",
+    "canonical_artifact_unchanged": true
+  },
+  "source": {
+    "root": "experiments/gemma4-v0.14",
+    "development_bundle_sha256": "1BDFAF1497FFC39CBBBC9F36F69B553C0019BFCD2731DB6B077C6645B4EA90C8",
+    "historical_manifest": {
+      "path": "experiments/gemma4-v0.14/SOURCE_SHA256_MANIFEST.json",
+      "sha256": "8FCFC63BBF6A2A64F4E3CC1D75D8AB1B400065302BE3E4F88BE1668E5898982B"
+    },
+    "checkpoint_source_files": {
+      "experiments/gemma4-v0.14/ISSUE_LEDGER.jsonl": {
+        "bytes": 415,
+        "sha256": "637E877D6347D2FFC295EBC06CBB96490CA0DAEB6BB7176BC99E02320FB1C3A5"
+      },
+      "experiments/gemma4-v0.14/PROMPT_CHANGE_CONTRACT.json": {
+        "bytes": 14552,
+        "sha256": "9C383F523716A9769CAA0294ED89678AE0B0E61686605F485AC7C45348B14CD6"
+      },
+      "experiments/gemma4-v0.14/README.md": {
+        "bytes": 2441,
+        "sha256": "38AB84DFF8CBC1FFB582E35C30472C75EE649DEFAB255659619C45ED6FB30BFC"
+      },
+      "experiments/gemma4-v0.14/SOURCE_SHA256_MANIFEST.json": {
+        "bytes": 1972,
+        "sha256": "8FCFC63BBF6A2A64F4E3CC1D75D8AB1B400065302BE3E4F88BE1668E5898982B"
+      },
+      "experiments/gemma4-v0.14/TECHNICAL_REPORT.md": {
+        "bytes": 12577,
+        "sha256": "3F28D4F85104AC296FA71726038B459A29BF2A1EA761A3153C7C1D86C5C67DF8"
+      },
+      "experiments/gemma4-v0.14/submission/agent.yaml": {
+        "bytes": 267,
+        "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+      },
+      "experiments/gemma4-v0.14/submission/eval_config.yaml": {
+        "bytes": 96,
+        "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+      },
+      "experiments/gemma4-v0.14/submission/prompts/system.md": {
+        "bytes": 31005,
+        "sha256": "889077727E9E2D826FA31AAC77C5B8E1CB08764380BA4DEC619580173151E238"
+      },
+      "experiments/gemma4-v0.14/tests/fixtures/v013_reference/agent.yaml": {
+        "bytes": 267,
+        "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+      },
+      "experiments/gemma4-v0.14/tests/fixtures/v013_reference/eval_config.yaml": {
+        "bytes": 96,
+        "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+      },
+      "experiments/gemma4-v0.14/tests/fixtures/v013_reference/prompts/system.md": {
+        "bytes": 31429,
+        "sha256": "E62B9E8117BE4B445CBDA0DCF40E74777A60DEEE5A44797E9A24AEC04D2CA3E4"
+      },
+      "experiments/gemma4-v0.14/tests/test_v014_contract.py": {
+        "bytes": 9924,
+        "sha256": "FBD7078044D5049A4DACA797243E90524C0A4DD9389BFD653895D49E98C9F3C5"
+      }
+    },
+    "source_edits_this_task": 0,
+    "freeze_status": "NOT_FROZEN"
+  },
+  "contract": {
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "tools": [
+      "run_command",
+      "read_file",
+      "edit_file",
+      "write_file",
+      "get_status",
+      "submit_patch",
+      "get_code_neighbors",
+      "search_similar_code",
+      "get_code_subgraph"
+    ],
+    "budgets": {
+      "tool_calls": 20,
+      "issue_minutes": 10,
+      "turns": 100,
+      "command_seconds": 120
+    },
+    "yaml_byte_parity_with_v013": true,
+    "only_shipping_delta": "Compact system prompt stage-budget block, lines 22-25"
+  },
+  "engineering_scope": {
+    "prompt_bytes_parent": 31429,
+    "prompt_bytes_candidate": 31005,
+    "prompt_byte_delta": -424,
+    "prompt_byte_reduction_percent": 1.3490725126475547,
+    "confidence": "VERIFIED",
+    "actual_token_reduction": "NOT_VERIFIED",
+    "technical_review": "PASS_WITH_RISKS",
+    "technical_review_scope": "AUTHOR_PERFORMED_STATIC_AND_DOCUMENT_VERIFICATION",
+    "existing_regression": {
+      "status": "PASS",
+      "tests": 16,
+      "windows": 16,
+      "clean_windows": 16,
+      "clean_wsl": 16,
+      "unique_cases": 16,
+      "scope": "STATIC_CONTRACT_ONLY",
+      "rerun_this_task": false
+    },
+    "official_compiler": {
+      "status": "PASS",
+      "scope": "STRUCTURAL_ONLY_NO_SANDBOX_OR_INFERENCE",
+      "receipt_applicable": true,
+      "rerun_this_task": false
+    }
+  },
+  "independent_formal_acceptance": {
+    "status": "NOT_VERIFIED",
+    "existing_verdict": "V0.14_REVIEW1_NOT_VERIFIED",
+    "reviewer_provenance": "SAME_PRIMARY_AGENT_AS_V014_IMPLEMENTER",
+    "not_upgraded_by_owner_engineering_scope_acceptance": true,
+    "new_review_opened": false
+  },
+  "benchmark": {
+    "status": "BLOCKED",
+    "verdict": "V0.14_BEHAVIORAL_PILOT_BLOCKED",
+    "disposition": "DEFERRED_DEPENDENCY_NOT_PASS",
+    "inference_executions": 0,
+    "model_loads": 0,
+    "new_preflight_or_benchmark_this_task": false,
+    "required_dependencies": [
+      "Exact Gemma 4 31B W4A16 checkpoint/revision/integrity and qualified host",
+      "Compatible inference + official ADK/nine tools + sandbox + independent verifier route",
+      "Two prospectively locked eligible issue snapshots and independent verification inputs/procedure"
+    ],
+    "protocol_change": false,
+    "synthetic_score": false
+  },
+  "performance_improvement": "NOT_VERIFIED",
+  "kaggle": {
+    "version": "Agent_v0.14",
+    "public_score": null,
+    "score_status": "NOT_AVAILABLE",
+    "score_confidence": "NOT_VERIFIED",
+    "submission": "NOT_SUBMITTED",
+    "remote_reverification_this_task": false
+  },
+  "release_ready": false,
+  "risks": [
+    {
+      "name": "Prompt interpretation/salience",
+      "status": "OPEN",
+      "description": "Static textual coverage does not prove identical model behavior or task resolution."
+    },
+    {
+      "name": "Independent formal acceptance",
+      "status": "NOT_VERIFIED",
+      "description": "No independent PASS is invented or waived by a source checkpoint."
+    },
+    {
+      "name": "Behavioral performance",
+      "status": "DEFERRED_DEPENDENCY",
+      "description": "No valid paired executions or performance metrics; byte savings are not a Resolution Rate claim."
+    },
+    {
+      "name": "R2S4-008",
+      "status": "P1 OPEN_NOT_VERIFIED",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "name": "INFRA-WSL-001",
+      "status": "P1 ROOT_CAUSE_UNRESOLVED",
+      "disposition": "UNCHANGED_WITH_ALL_SEVEN_ACCEPTED_OPERATING_CONDITIONS"
+    }
+  ],
+  "evidence": {
+    "windows_contract": {
+      "path": "experiments/gemma4-v0.14/evidence/local-validation-v1/WINDOWS_TESTS_RECEIPT.json",
+      "bytes": 705,
+      "sha256": "D85C4766AE5F4E09B2385E1332EEED472D915731BCD9C7088F397D34EFDB0141",
+      "retention": "EXISTING_LOCAL_EVIDENCE_NOT_CHECKPOINTED"
+    },
+    "clean_windows": {
+      "path": "experiments/gemma4-v0.14/evidence/local-validation-v1/CLEAN_WINDOWS.json",
+      "bytes": 1536,
+      "sha256": "A678EDCCF3E726BB2C653F3A7FAE56B6CFDE4741EB4998580089B2A3EE4E7552",
+      "retention": "EXISTING_LOCAL_EVIDENCE_NOT_CHECKPOINTED"
+    },
+    "clean_wsl": {
+      "path": "experiments/gemma4-v0.14/evidence/local-validation-v1/CLEAN_WSL.json",
+      "bytes": 1622,
+      "sha256": "3E715EA4ABCC134638D687E33934AFA4719C96A8C393D66F18A125E6BA15601C",
+      "retention": "EXISTING_LOCAL_EVIDENCE_NOT_CHECKPOINTED"
+    },
+    "compiler": {
+      "path": "experiments/gemma4-v0.14/evidence/local-validation-v1/official-compiler/COMPILER_RESULT.json",
+      "bytes": 5781,
+      "sha256": "CE11BFD4DA7382AA752BBFE03E146088E7A6AE7E89D693330A0B9C9270FD2238",
+      "retention": "EXISTING_LOCAL_EVIDENCE_NOT_CHECKPOINTED"
+    },
+    "technical_review": {
+      "path": ".local/artifacts/gemma4-v0.14/review1-2026-11-08-9f3f6a49/FINAL_VERDICT.json",
+      "bytes": 687,
+      "sha256": "FF6D78418CD47A55165D1464C1F57FAAC216D643616012C178B5F883EF6866D3",
+      "retention": "EXISTING_LOCAL_EVIDENCE_NOT_CHECKPOINTED"
+    },
+    "blocked_benchmark": {
+      "path": ".local/artifacts/gemma4-v0.14/behavioral-pilot-2026-11-09-2afaf089/FINAL_VERDICT.json",
+      "bytes": 1425,
+      "sha256": "C3E64F95D3A14BC299B2B5D8C892708AEC611E740D335D0EF2F43BBCDEEA543A",
+      "retention": "EXISTING_LOCAL_EVIDENCE_NOT_CHECKPOINTED"
+    }
+  },
+  "checkpoint": {
+    "status": "PREPARED_FOR_OWNER_DECISION",
+    "proposed_branch": "codex/agent-v0.14-source-checkpoint",
+    "expected_parent": "d5d6ba061be653e23665ffd26735bb178860f42e",
+    "proposed_commit_subject": "chore(casr): record Agent_v0.14 engineering source checkpoint",
+    "commit_sha": null,
+    "proposed_remote": "origin",
+    "target_repository": "Cmi5124/gemma4-dev-agent",
+    "branch_created": false,
+    "staged": false,
+    "committed": false,
+    "pushed": false,
+    "allowlist": "docs/versions/Agent_v0.14/CHECKPOINT_ALLOWLIST.json",
+    "path_count": 16,
+    "expected_diff_summary": {
+      "additions": 15,
+      "modifications": 1,
+      "deletions": 0
+    },
+    "line_endings": {
+      "existing_core_autocrlf": "true",
+      "scoped_rule": "experiments/gemma4-v0.14/** -text",
+      "existing_rules_preserved": true
+    },
+    "required_next_owner_authorization": "Explicit checkpoint-only policy and scoped isolated branch/worktree, exact-path staging, one commit and optional one non-force push; retain independent NOT_VERIFIED and RELEASE_READY=NO. No Git action authorized now."
+  },
+  "retention": "PRESERVE_ALL_NO_AUTOMATIC_DELETE",
+  "prohibited_promotions": [
+    "No baseline replacement",
+    "No independent sign-off",
+    "No performance/score claim",
+    "No release/freeze/submission"
+  ]
+}
