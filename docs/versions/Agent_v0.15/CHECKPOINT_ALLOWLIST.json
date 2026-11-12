@@ -1,0 +1,66 @@
+{
+  "version": "Agent_v0.15",
+  "scope": "SOURCE_CHECKPOINT_PROPOSAL_NOT_GIT_AUTHORIZATION",
+  "expected_parent": "5bbdc51175ca4ee414f6aabc9d5aa3ca67a0ec59",
+  "expected_parent_tree": "9d1430abdfdbd35398e7d1e2c5cb27e2272f6612",
+  "proposed_branch": "codex/agent-v0.15-evidence-gated-policy",
+  "path_count": 20,
+  "paths": [
+    ".gitattributes",
+    "docs/versions/Agent_v0.15/CHECKPOINT_ALLOWLIST.json",
+    "docs/versions/Agent_v0.15/CHECKPOINT_PLAN.md",
+    "docs/versions/Agent_v0.15/VERSION_RECORD.json",
+    "experiments/gemma4-v0.15/IMPLEMENTATION_REPORT.md",
+    "experiments/gemma4-v0.15/ISSUE_LEDGER.jsonl",
+    "experiments/gemma4-v0.15/PROMPT_CHANGE_CONTRACT.json",
+    "experiments/gemma4-v0.15/README.md",
+    "experiments/gemma4-v0.15/SOURCE_SHA256_MANIFEST.json",
+    "experiments/gemma4-v0.15/VALIDATION_SUMMARY.json",
+    "experiments/gemma4-v0.15/submission/agent.yaml",
+    "experiments/gemma4-v0.15/submission/eval_config.yaml",
+    "experiments/gemma4-v0.15/submission/prompts/system.md",
+    "experiments/gemma4-v0.15/tests/fixtures/decision_cases.json",
+    "experiments/gemma4-v0.15/tests/fixtures/reference_provenance.json",
+    "experiments/gemma4-v0.15/tests/fixtures/v014_reference/agent.yaml",
+    "experiments/gemma4-v0.15/tests/fixtures/v014_reference/eval_config.yaml",
+    "experiments/gemma4-v0.15/tests/fixtures/v014_reference/prompts/system.md",
+    "experiments/gemma4-v0.15/tests/test_v015_contract.py",
+    "experiments/gemma4-v0.15/tests/trace_contract_checks.py"
+  ],
+  "expected_changes": {
+    "additions": 19,
+    "modifications": 1,
+    "deletions": 0
+  },
+  "current_candidate_files": 16,
+  "new_metadata_files": 3,
+  "future_only_tracked_hunk": {
+    "path": ".gitattributes",
+    "only_append": "experiments/gemma4-v0.15/** -text",
+    "current_identity": {
+      "bytes": 196,
+      "sha256": "D26AC7C4CF44F99726C73468DD99D81FCBC2DACEE8238B278D3BFD84BF758DB6"
+    },
+    "proposed_identity": {
+      "bytes": 230,
+      "sha256": "37D0E63197163CCA943C5612CE52E867C365DD32911ACD35124AC07D91C1E085"
+    },
+    "applied_now": false,
+    "owner_go_required": true
+  },
+  "new_binary_exceptions": [],
+  "excluded": [
+    ".local/**",
+    "**/evidence/**",
+    "*.zip",
+    "credentials/secrets",
+    "model weights/datasets/cache",
+    "hidden evaluation/reference answers",
+    "generated benchmark artifacts",
+    "unrelated Owner changes"
+  ],
+  "current_excluded_owner_changes": [],
+  "staging_authorized": false,
+  "commit_authorized": false,
+  "push_authorized": false
+}

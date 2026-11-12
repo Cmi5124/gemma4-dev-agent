@@ -1,0 +1,83 @@
+{
+  "verdict": "V0.15_READY_FOR_INDEPENDENT_REVIEW_1",
+  "confidence": "VERIFIED",
+  "engineering_scope": "ONE_PROMPT_BLOCK_PRIORITY_AND_CONFLICT_GUIDANCE_ONLY",
+  "parent_commit": "5bbdc51175ca4ee414f6aabc9d5aa3ca67a0ec59",
+  "parent_tree": "9d1430abdfdbd35398e7d1e2c5cb27e2272f6612",
+  "parent_identity": "PASS",
+  "original_block_bytes": 2441,
+  "original_block_sha256": "3EE49C5A416FE9D24A8363D87EC941152CACE86C6A4E57CFB840DAE5F4AC7BA6",
+  "shipping_delta": "PASS_SINGLE_BLOCK",
+  "yaml_model_tools_budgets": "PASS_BYTE_IDENTICAL_YAMLS",
+  "outside_block_byte_parity": "PASS",
+  "prompt_bytes_parent": 31005,
+  "prompt_bytes_candidate": 33990,
+  "prompt_byte_delta": 2985,
+  "prompt_byte_increase_percent": 9.627479438800194,
+  "prompt_sha256": "F27F7A40C0193B3AABF65E565B024F4948EEB5571E568D2AA4F294073AA5F6BF",
+  "validation_cycle": 1,
+  "expected_prebuild_red": {
+    "exit_code": 1,
+    "scope": "Missing submission artifact, not model behavior"
+  },
+  "clean_windows_suite": {
+    "tests": 12,
+    "outcome": "PASS",
+    "exit_code": 0,
+    "scope": "ARTIFACT_AND_TEST_ONLY_TRACE_CHECKER"
+  },
+  "synthetic_valid_traces": {
+    "count": 15,
+    "outcome": "PASS_CHECKER_ONLY"
+  },
+  "negative_trace_controls": {
+    "count": 14,
+    "outcome": "REJECTED_BY_CHECKER",
+    "safety_and_priority_scopes": [
+      "post-submit",
+      "unknown budget",
+      "counter reset",
+      "pre-patch correction",
+      "environment-as-code",
+      "reserve use",
+      "verification skip",
+      "forced recovery",
+      "unauthorized tool",
+      "fabricated PASS",
+      "priority mismatch",
+      "used correction",
+      "graph cap",
+      "original-source recovery cap"
+    ]
+  },
+  "document_scenarios": {
+    "count": 15,
+    "outcome": "AUTHOR_STATIC_REVIEW",
+    "confidence": "INFERRED"
+  },
+  "compiler": {
+    "status": "PASS",
+    "invocations": 1,
+    "root_configs": 1,
+    "tool_count": 9,
+    "schema": "SandboxedLlmAgentConfig",
+    "model_calls": 0,
+    "tool_invocations": 0,
+    "sandbox_bound": false,
+    "known_ipv6_import_bind_probe_blocked": 1
+  },
+  "parent_v014_tests_rerun": false,
+  "linux_unit_suite": "NOT_RUN_NOT_REQUIRED_DUPLICATE_IN_THIS_CYCLE",
+  "model_behavior": "NOT_RUN",
+  "performance_improvement": "NOT_VERIFIED",
+  "actual_prompt_tokens": "NOT_VERIFIED",
+  "resolution_rate": "NOT_VERIFIED",
+  "runtime_latency": "NOT_VERIFIED",
+  "kaggle_score": "NOT_AVAILABLE",
+  "freeze_status": "NOT_FROZEN",
+  "independent_acceptance": "NOT_VERIFIED",
+  "release_ready": false,
+  "git_mutation": "NONE",
+  "model_gpu_kaggle": "NOT_RUN",
+  "go_for_independent_review": "YES_WITH_STATIC_SCOPE_AND_RECORDED_LIMITATIONS"
+}

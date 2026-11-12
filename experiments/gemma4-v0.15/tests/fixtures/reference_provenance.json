@@ -1,0 +1,23 @@
+{
+  "parent_commit": "5bbdc51175ca4ee414f6aabc9d5aa3ca67a0ec59",
+  "parent_tree": "9d1430abdfdbd35398e7d1e2c5cb27e2272f6612",
+  "parent_members": {
+    "agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 31005,
+      "sha256": "889077727E9E2D826FA31AAC77C5B8E1CB08764380BA4DEC619580173151E238"
+    }
+  },
+  "parent_block_bytes": 2441,
+  "parent_block_sha256": "3EE49C5A416FE9D24A8363D87EC941152CACE86C6A4E57CFB840DAE5F4AC7BA6",
+  "source": "Git commit tree, not Owner dirty main worktree",
+  "confidence": "VERIFIED",
+  "model_behavior": "NOT_RUN"
+}

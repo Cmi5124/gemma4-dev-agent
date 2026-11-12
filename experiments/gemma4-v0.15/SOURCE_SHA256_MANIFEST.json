@@ -1,0 +1,67 @@
+{
+  "scope": "Final candidate source/tests/plaintext fixtures/metadata; this manifest excluded",
+  "parent_commit": "5bbdc51175ca4ee414f6aabc9d5aa3ca67a0ec59",
+  "files": {
+    "IMPLEMENTATION_REPORT.md": {
+      "bytes": 10424,
+      "sha256": "A261C0556C2A3DC9A76ABC55C54DE216979B7EB20A7B835BEADFF7B901E41C06"
+    },
+    "ISSUE_LEDGER.jsonl": {
+      "bytes": 1292,
+      "sha256": "5BB96D9362FC1F669B6FA5FE098EE5A78AA8A048F20348B14A8528DDADDD8B6A"
+    },
+    "PROMPT_CHANGE_CONTRACT.json": {
+      "bytes": 9013,
+      "sha256": "571A2E4F1F1EF28BCA0B9A18315B99AF97B2E6E80B79AF25DB7E1A6EA2EE0136"
+    },
+    "README.md": {
+      "bytes": 2448,
+      "sha256": "CAA9EC455187BB65D123035AF4868DA547E1F1E53FB0AC2289A832601A1FEEAA"
+    },
+    "submission/agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "submission/eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "submission/prompts/system.md": {
+      "bytes": 33990,
+      "sha256": "F27F7A40C0193B3AABF65E565B024F4948EEB5571E568D2AA4F294073AA5F6BF"
+    },
+    "tests/fixtures/decision_cases.json": {
+      "bytes": 25541,
+      "sha256": "3FD7ABC6168B7B01A17E0D207B2B5AF6A7FAE690D6789D3C52FDB7B365BBFB7F"
+    },
+    "tests/fixtures/reference_provenance.json": {
+      "bytes": 801,
+      "sha256": "75DF11AD87B3E381E5253297C564C43CAFB938CC168B765CC8DC4CAC9FF72FE6"
+    },
+    "tests/fixtures/v014_reference/agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "tests/fixtures/v014_reference/eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "tests/fixtures/v014_reference/prompts/system.md": {
+      "bytes": 31005,
+      "sha256": "889077727E9E2D826FA31AAC77C5B8E1CB08764380BA4DEC619580173151E238"
+    },
+    "tests/test_v015_contract.py": {
+      "bytes": 8024,
+      "sha256": "2891A60E65058AD78C9503DD063E96868CFB9BB928C1A9933C1A17C04A3F38E6"
+    },
+    "tests/trace_contract_checks.py": {
+      "bytes": 4207,
+      "sha256": "1C0DC6768C3494A0E9F94E7C263F8AE4D726BD7099E8216306CEE14703B5DFD7"
+    },
+    "VALIDATION_SUMMARY.json": {
+      "bytes": 2649,
+      "sha256": "14ED48A66468FA95809ECF412C55594D4FDB1897571FC5CCA939F855FD0CA726"
+    }
+  },
+  "confidence": "VERIFIED"
+}
