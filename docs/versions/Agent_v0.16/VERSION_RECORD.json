@@ -1,0 +1,119 @@
+{
+  "version": "Agent_v0.16",
+  "candidate": "P0 Budget-Aware Completion",
+  "checkpoint_policy": "CHECKPOINT_ONLY",
+  "checkpoint_scope": "Engineering source checkpoint for the reviewed P0 prompt policy",
+  "parent": {
+    "version": "Agent_v0.15",
+    "commit": "e312e5240da4aa72f54da81de2441ded40518023",
+    "tree": "23388e6633d3dc5f63fccf62c5d738073b7734c1",
+    "branch": "codex/agent-v0.15-evidence-gated-policy"
+  },
+  "source_directory": "experiments/gemma4-v0.16/submission",
+  "shipping_members": {
+    "agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 34661,
+      "sha256": "40763BF6FD38C98592B6C1F7FF922C8565D4890DEB7DD322B9C9347FEA88C2F8"
+    }
+  },
+  "delta": {
+    "file": "experiments/gemma4-v0.16/submission/prompts/system.md",
+    "line": 26,
+    "block": "Priority 2",
+    "utf8_bytes_added_net": 671,
+    "parent_prompt": {
+      "bytes": 33990,
+      "sha256": "F27F7A40C0193B3AABF65E565B024F4948EEB5571E568D2AA4F294073AA5F6BF"
+    },
+    "scope": "Preserve a later model turn for submit_patch by keeping projected counted calls below the cap when finalization needs that turn. Preserve required verification, time and turn limits, and the existing reserve.",
+    "unchanged": [
+      "Both YAML files",
+      "All prompt bytes outside Priority 2",
+      "Model, nine tools and configured budgets",
+      "Six-call reserve",
+      "One-correction limit, recovery and graph caps, and exact-once submit_patch"
+    ],
+    "exact_diff": {
+      "member": "evidence/V015_TO_V016_P0.patch",
+      "bytes": 1463,
+      "sha256": "B42122201674344C4DEC9F94890039B3D50ED379DB0B39BAAA373A3C8926990A"
+    }
+  },
+  "competition_contract": {
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "tool_count": 9,
+    "max_tool_calls": 20,
+    "max_time_minutes": 10,
+    "max_turns": 100,
+    "timeout_seconds": 120
+  },
+  "review": {
+    "verdict": "V0.16_REVIEW1_TECHNICAL_PASS_WITH_RISKS",
+    "verdict_provenance": "Owner confirmation in the checkpoint authorization, 2026-11-16 Asia/Bangkok",
+    "evidence_bundle": {
+      "name": "Agent_v0.16_P0_REVIEW1_EVIDENCE_20261115.zip",
+      "bytes": 50949,
+      "sha256": "48175D8E2AC414099D897B07B516C8A969DAC04D8A01B543197189BCA0840B92"
+    },
+    "export_manifest_review_state": "PENDING",
+    "reviewer_receipt_verification": "NOT_VERIFIED"
+  },
+  "existing_evidence": {
+    "compiler": {
+      "status": "LOCAL_COMPILER_PASS",
+      "invocations": 1,
+      "versions": {
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "swegemma": "0.2.11",
+        "pydantic": "2.14.0",
+        "PyYAML": "6.0.3"
+      },
+      "member": "evidence/official-compiler/COMPILER_RESULT.json",
+      "bytes": 5818,
+      "sha256": "BF9207B1E071A25399773BDC2B59B83A07E6D8F07F0324B429BF5DA86D0AAD8D",
+      "scope": "Local structural validation of the exact shipping hashes"
+    },
+    "synthetic_trace_checker": {
+      "pass": 32,
+      "valid_traces": 6,
+      "rejected_traces": 26,
+      "negative_controls": 16,
+      "member": "evidence/P0_TEST_MATRIX.json",
+      "bytes": 19208,
+      "sha256": "8F3DD0D3B3255AC4B882700D8786CD9C94CE1EACA4CDD9AB191A11CA57A9DBAA",
+      "scope": "Hand-authored scenarios with expected and recorded checker outcomes"
+    },
+    "implementation_summary": {
+      "member": "evidence/VALIDATION_SUMMARY.json",
+      "bytes": 1084,
+      "sha256": "243D8FA1F18D1A7050E1D7ADAA75F2B8634B2BEFCF97BA99FBB62C7603EF19C5"
+    },
+    "tests_and_compiler_during_checkpoint": "NOT_RUN"
+  },
+  "risks": [
+    "P0 may stop a repair earlier when a required check would consume the last counted call.",
+    "Missing or contradictory resource observations can block planned finalization.",
+    "Model adherence, latency, prompt token cost and Resolution Rate impact remain unverified.",
+    "The counted-call behavior is supported by the historical harness capture. Effective hidden scorer behavior remains unverified."
+  ],
+  "rollback": {
+    "version": "Agent_v0.15",
+    "commit": "e312e5240da4aa72f54da81de2441ded40518023",
+    "tree": "23388e6633d3dc5f63fccf62c5d738073b7734c1",
+    "branch": "codex/agent-v0.15-evidence-gated-policy",
+    "procedure": "Select the pinned v0.15 source without changing or deleting the v0.16 checkpoint."
+  },
+  "BEHAVIORAL_VALIDATION": "NOT_RUN",
+  "HIDDEN_SCORER_PARITY": "NOT_VERIFIED",
+  "PERFORMANCE_IMPROVEMENT": "NOT_VERIFIED",
+  "RELEASE_READY": "NO"
+}
