@@ -1,0 +1,113 @@
+{
+  "version": "Agent_v0.18",
+  "candidate": "P2 Adaptive Localization & Graph Routing",
+  "checkpoint_policy": "CHECKPOINT_ONLY",
+  "parent": {
+    "version": "Agent_v0.17",
+    "commit": "aea451a0e3a0c921401f464931c5b6bc91a237cf",
+    "tree": "4173b344996f869067fe7f8e6ed7f09471c2e4c2",
+    "branch": "codex/agent-v0.17-caller-aware-verification"
+  },
+  "source_directory": "experiments/gemma4-v0.18/submission",
+  "shipping_members": {
+    "agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 35272,
+      "sha256": "5F5A0FDB0E04FB4E8AA3CDEC6C8AC2CCECF33355B413F4A90AB0F9E3D824ABDC"
+    }
+  },
+  "delta": {
+    "source_path": "experiments/gemma4-v0.18/submission/prompts/system.md",
+    "lines_changed": [
+      67
+    ],
+    "scope": "Prefer an equally informative focused source-only discriminator when its counted cost is at most the total graph query and required source-validation cost.",
+    "net_utf8_bytes": 181,
+    "exact_diff": {
+      "member": "p2/EXACT_PARENT_TO_CANDIDATE.patch",
+      "bytes": 3996,
+      "sha256": "FBAC292D13EEB60820DF84774E591BFAC7450B6518364CA31A1DFB49B0C98115"
+    },
+    "preserved": [
+      "All other parent prompt bytes",
+      "Both YAML files",
+      "P0 Priority 2",
+      "P1 caller-aware verification",
+      "Nine tools, model and independent evaluation limits",
+      "Correction, graph, recovery and finalization gates"
+    ]
+  },
+  "review": {
+    "source": "Current Owner GO for the two source checkpoints",
+    "separately_signed_reviewer_receipt": "NOT_VERIFIED",
+    "consolidated_review_1": {
+      "checkpoint_result": "PASS_WITH_RISKS",
+      "basis": "Owner-directed checkpoint engineering disposition for P2",
+      "independent_review_verdict_text": "NOT_VERIFIED"
+    }
+  },
+  "evidence": {
+    "rush": {
+      "name": "GEMMA4_RUSH_P2_P3_HARDFIX_EVIDENCE.zip",
+      "bytes": 90907,
+      "sha256": "B6EEC76AA754AAC99FDC352BAFB9F2CA721FE39DE771E8E8FA94344A5C8CD864",
+      "members": 49,
+      "crc": "VERIFIED"
+    },
+    "source_identity": {
+      "member": "p2/SOURCE_IDENTITY.json",
+      "bytes": 1622,
+      "sha256": "A2ADC4D188332CB01E79331F50CA72E4B11CC1DB4A18A6D03E9C9C12AEE1FAD0"
+    },
+    "preservation": {
+      "member": "PRESERVATION_AFTER.json",
+      "bytes": 7179,
+      "sha256": "BA7D1055908F51A5A4E0BDA7491C97E89EE70EA3A9C3435E631BC75263F343A9"
+    }
+  },
+  "existing_validation": {
+    "regression": {
+      "passed": 31,
+      "failed": 0,
+      "log": {
+        "member": "hardfix/P2_REGRESSION.log",
+        "bytes": 5207,
+        "sha256": "9394A44F177E8BAB374204C0BB4C3EE6B34FD9CFDA8CB8C24507ECB2FC9F626D"
+      }
+    },
+    "compiler": {
+      "status": "LOCAL_COMPILER_PASS",
+      "invocations": 1,
+      "receipt": {
+        "member": "p2/official-compiler/COMPILER_RESULT.json",
+        "bytes": 5782,
+        "sha256": "DD574435B266B413D97D4862C8DFAA9354C0DD170CB7F186EE90BE1A599780E6"
+      },
+      "instruction_sha256": "5F5A0FDB0E04FB4E8AA3CDEC6C8AC2CCECF33355B413F4A90AB0F9E3D824ABDC"
+    },
+    "tests_and_compiler_during_checkpoint": "NOT_RUN"
+  },
+  "residual_risks": [
+    "The source-only routing preference depends on equivalent diagnostic value and observed call costs.",
+    "The synthetic oracle and compiler leave real Gemma routing, graph effectiveness, scorer parity, and performance unverified."
+  ],
+  "rollback": {
+    "version": "Agent_v0.17",
+    "commit": "aea451a0e3a0c921401f464931c5b6bc91a237cf",
+    "tree": "4173b344996f869067fe7f8e6ed7f09471c2e4c2",
+    "branch": "codex/agent-v0.17-caller-aware-verification"
+  },
+  "ENGINEERING_REVIEW": "PASS_WITH_RISKS",
+  "BEHAVIORAL_VALIDATION": "NOT_RUN",
+  "HIDDEN_SCORER_PARITY": "NOT_VERIFIED",
+  "PERFORMANCE_IMPROVEMENT": "NOT_VERIFIED",
+  "RELEASE_READY": "NO",
+  "KAGGLE_SUBMITTED": "NO"
+}
