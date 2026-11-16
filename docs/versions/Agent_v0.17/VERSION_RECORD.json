@@ -1,0 +1,128 @@
+{
+  "version": "Agent_v0.17",
+  "candidate": "P1 Caller-Aware Verification Selection",
+  "checkpoint_policy": "CHECKPOINT_ONLY",
+  "parent": {
+    "version": "Agent_v0.16",
+    "commit": "11388b51cce562c2b4ae479c2c9d9795cd8897e3",
+    "tree": "0bff4b0c101656b1b9aa622abcb421e4e8eaca95",
+    "branch": "codex/agent-v0.16-budget-aware-completion"
+  },
+  "source_directory": "experiments/gemma4-v0.17/submission",
+  "shipping_members": {
+    "agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 35091,
+      "sha256": "DED5A4ED2F1B89B12600DD0B54269DE5A2AEE4428519B5400948E288369AE921"
+    }
+  },
+  "delta": {
+    "file": "experiments/gemma4-v0.17/submission/prompts/system.md",
+    "line": 47,
+    "net_utf8_bytes": 430,
+    "scope": "Prefer one eligible caller check covering both the symptom and the confirmed boundary when a leaf check is partial.",
+    "parent_prompt": {
+      "bytes": 34661,
+      "sha256": "40763BF6FD38C98592B6C1F7FF922C8565D4890DEB7DD322B9C9347FEA88C2F8"
+    },
+    "exact_diff": {
+      "member": "evidence/V016_TO_V017_P1.patch",
+      "bytes": 5262,
+      "sha256": "88A321D85449465C9686CCF5AB624694F8F8698D823D081B30EF1B5F853DE483"
+    },
+    "preserved": [
+      "Both YAMLs",
+      "Prompt bytes outside line 47",
+      "P0 Priority 2",
+      "Model, official tools and budgets",
+      "Reserve, correction and finalization rules"
+    ]
+  },
+  "review": {
+    "verdict": "V0.17_REVIEW1_TECHNICAL_PASS_WITH_RISKS",
+    "verdict_provenance": "Owner-provided checkpoint authorization in the conversation, 2026-11-16 Asia/Bangkok",
+    "evidence_bundle": {
+      "name": "Agent_v0.17_P1_REVIEW1_EVIDENCE.zip",
+      "bytes": 65446,
+      "sha256": "18CF49F0C27C3508BFB6B9145DAA379382B458A00A615BC25E31DFD4EBE5FB5B",
+      "members": 46
+    },
+    "export_manifest_review_state": "PENDING",
+    "separately_signed_reviewer_receipt": "NOT_VERIFIED"
+  },
+  "existing_validation": {
+    "fixture_executions": {
+      "count": 5,
+      "status": "EXPECTED_MATCH",
+      "exit_codes": {
+        "incomplete-leaf": 0,
+        "incomplete-caller": 1,
+        "complete-leaf": 0,
+        "complete-caller": 0,
+        "single-file-leaf": 0
+      },
+      "receipt": {
+        "member": "evidence/ACTUAL_FIXTURE_RESULTS.json",
+        "bytes": 9711,
+        "sha256": "DC16AFAAF39A1F3985791DB59AD2658CBCA82878CFA183DF078BBAE4C0F9A606"
+      }
+    },
+    "synthetic_policy_checks": {
+      "pass": 42,
+      "total": 42,
+      "negative_controls": 13,
+      "groups": {
+        "NORMAL": 5,
+        "BOUNDARY": 15,
+        "INVALID": 13,
+        "SECURITY": 5,
+        "ENVIRONMENT": 4
+      },
+      "receipt": {
+        "member": "evidence/P1_TEST_MATRIX.json",
+        "bytes": 24108,
+        "sha256": "9B052FB6A437F537499B36E44A358ABD6051823B50DF5B6921BB0B55C526CC17"
+      }
+    },
+    "official_structural_compiler": {
+      "status": "LOCAL_COMPILER_PASS",
+      "invocations": 1,
+      "versions": {
+        "adk-submission": "0.2.13",
+        "google-adk": "1.36.1",
+        "swegemma": "0.2.11",
+        "pydantic": "2.14.0",
+        "PyYAML": "6.0.3"
+      },
+      "receipt": {
+        "member": "evidence/official-compiler/COMPILER_RESULT.json",
+        "bytes": 5817,
+        "sha256": "1E94CD72FE5294C279DFE556065BAC35FE06534FB8F558AE2580B7E37041BA63"
+      }
+    },
+    "tests_and_compiler_during_checkpoint": "NOT_RUN"
+  },
+  "residual_risks": [
+    "A caller check can consume more time or produce noisier diagnostics than a leaf check.",
+    "A source-confirmed call edge alone does not establish executed coverage.",
+    "Fixture and structural compiler results leave model policy adherence and hidden scorer behavior unverified."
+  ],
+  "rollback": {
+    "version": "Agent_v0.16",
+    "commit": "11388b51cce562c2b4ae479c2c9d9795cd8897e3",
+    "tree": "0bff4b0c101656b1b9aa622abcb421e4e8eaca95",
+    "branch": "codex/agent-v0.16-budget-aware-completion"
+  },
+  "BEHAVIORAL_VALIDATION": "NOT_RUN",
+  "HIDDEN_SCORER_PARITY": "NOT_VERIFIED",
+  "PERFORMANCE_IMPROVEMENT": "NOT_VERIFIED",
+  "RELEASE_READY": "NO",
+  "KAGGLE_SUBMITTED": "NO"
+}
