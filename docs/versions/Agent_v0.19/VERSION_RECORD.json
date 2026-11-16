@@ -1,0 +1,137 @@
+{
+  "version": "Agent_v0.19",
+  "candidate": "P3 Prompt & Context Optimization, Fix1",
+  "checkpoint_policy": "CHECKPOINT_ONLY",
+  "parent": {
+    "version": "Agent_v0.18",
+    "commit": "2efff50e68ef024734ad5af162fad539cd7d6714",
+    "tree": "11788408b57089427b182fd7d3b063a496e92fb1",
+    "branch": "codex/agent-v0.18-source-cost-routing"
+  },
+  "source_directory": "experiments/gemma4-v0.19/submission",
+  "shipping_members": {
+    "agent.yaml": {
+      "bytes": 267,
+      "sha256": "AF886C8A383560C755217900620AD325BAC1A3A0BE95BF04D6B8EE9A635803E0"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1980F72EEC3DC8BDF80D621FF3E165681FBA71703002238892E19674C91744E9"
+    },
+    "prompts/system.md": {
+      "bytes": 34742,
+      "sha256": "F47589F16623896D93C4B4013DC0A91593F4EEFCC170860ADDDABF1619B79422"
+    }
+  },
+  "delta": {
+    "source_path": "experiments/gemma4-v0.19/submission/prompts/system.md",
+    "scope": "Consolidate the transient verification and context summaries and streamline recovery instructions.",
+    "p3_exact_diff": {
+      "member": "p3/EXACT_PARENT_TO_CANDIDATE.patch",
+      "bytes": 10083,
+      "sha256": "1FF1D506994A50C49D2976B6C62B70C4FC6E925FE3E582BF334B6F1E66110857"
+    },
+    "combined_diff_from_v0.18": {
+      "bytes": 10178,
+      "sha256": "14F07E25EDD387D551AE28EFCF5D0DF5B18832A19C9F208FAED83FC6FB8DE10E"
+    },
+    "fix1": {
+      "issue_id": "RUSH-P3-REVIEW1-001",
+      "line": 80,
+      "scope": "Original-source recovery gathers evidence, leaves C2 correction usage unchanged and preserves the C3 no-progress stop and v0.8 graph cap.",
+      "exact_diff": {
+        "member": "EXACT_FIX1.patch",
+        "bytes": 749,
+        "sha256": "9FFF35ED8825FE934477A55AD99CA2C9E30D338B9A4A679B8385E0D99F03388D"
+      }
+    },
+    "preserved": [
+      "Both YAML files",
+      "P0 Priority 2",
+      "P1 caller-aware verification",
+      "P2 graph-routing section",
+      "Security gates, verification reserve, source integrity and exactly-once final submit_patch"
+    ]
+  },
+  "review": {
+    "source": "Current Owner GO for the two source checkpoints",
+    "separately_signed_reviewer_receipt": "NOT_VERIFIED",
+    "consolidated_review_1": {
+      "finding": "RUSH-P3-REVIEW1-001",
+      "severity": "MEDIUM",
+      "issue": "Original-source wording could imply consuming the code-correction allowance.",
+      "basis": "Owner-supplied Independent Review 1 finding in the Fix1 instruction"
+    },
+    "scoped_review_2": {
+      "checkpoint_result": "PASS_WITH_RISKS",
+      "basis": "Current Owner GO records Fix1 approval for this checkpoint and supplies the engineering disposition.",
+      "independent_review_verdict_text": "NOT_VERIFIED"
+    }
+  },
+  "evidence": {
+    "rush": {
+      "name": "GEMMA4_RUSH_P2_P3_HARDFIX_EVIDENCE.zip",
+      "bytes": 90907,
+      "sha256": "B6EEC76AA754AAC99FDC352BAFB9F2CA721FE39DE771E8E8FA94344A5C8CD864",
+      "members": 49,
+      "crc": "VERIFIED"
+    },
+    "fix1": {
+      "name": "GEMMA4_RUSH_P3_FIX1_EVIDENCE.zip",
+      "bytes": 28099,
+      "sha256": "A7647ECFC887FE3D7F42817365A8B5E3ADCB1585812EB3842AE212622EF53AF2",
+      "members": 15,
+      "crc": "VERIFIED"
+    },
+    "source_identity": {
+      "member": "SOURCE_HASHES.json",
+      "bytes": 1087,
+      "sha256": "3F4819293F4DB13777CC611BC718B3EE211657C0D5862F010E241C4F5C8276D3"
+    },
+    "preservation": {
+      "member": "PRESERVATION_MANIFEST.json",
+      "bytes": 6289,
+      "sha256": "88B56855F89754FEE85D532724BBF0F33BEF4C2B04AD7314A6A696A446A57A31"
+    }
+  },
+  "existing_validation": {
+    "regression": {
+      "p3_passed": 32,
+      "focused_fix1_passed": 1,
+      "failed": 0,
+      "log": {
+        "member": "REGRESSION.log",
+        "bytes": 6423,
+        "sha256": "295E601DD84B44D382BE4FC2DADC9355F73A7FDC1C2FEDA460E77B63F88880DC"
+      }
+    },
+    "compiler": {
+      "status": "LOCAL_COMPILER_PASS",
+      "invocations": 1,
+      "receipt": {
+        "member": "compiler/official-compiler/COMPILER_RESULT.json",
+        "bytes": 6221,
+        "sha256": "0AC3C39E6DA202D55CA03A1FB99B807FFC024E2474CF1DD483849C672CBFD8D9"
+      },
+      "instruction_sha256": "F47589F16623896D93C4B4013DC0A91593F4EEFCC170860ADDDABF1619B79422"
+    },
+    "hardfix_note": "RUSH-HF-01 corrected the synthetic localization verifier only.",
+    "tests_and_compiler_during_checkpoint": "NOT_RUN"
+  },
+  "residual_risks": [
+    "Runtime instruction salience and adherence to the recovery and finalization gates remain unverified.",
+    "Token savings, graph effectiveness, hidden-scorer parity and score improvement remain unverified."
+  ],
+  "rollback": {
+    "version": "Agent_v0.18",
+    "commit": "2efff50e68ef024734ad5af162fad539cd7d6714",
+    "tree": "11788408b57089427b182fd7d3b063a496e92fb1",
+    "branch": "codex/agent-v0.18-source-cost-routing"
+  },
+  "ENGINEERING_REVIEW": "PASS_WITH_RISKS",
+  "BEHAVIORAL_VALIDATION": "NOT_RUN",
+  "HIDDEN_SCORER_PARITY": "NOT_VERIFIED",
+  "PERFORMANCE_IMPROVEMENT": "NOT_VERIFIED",
+  "RELEASE_READY": "NO",
+  "KAGGLE_SUBMITTED": "NO"
+}
