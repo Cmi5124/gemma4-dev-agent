@@ -1,0 +1,6 @@
+agent_class: SequentialAgent
+name: gemma4_v024_twostage_agent
+description: Two-stage software engineering workflow separating code implementation from fresh-context diff verification and patch submission.
+sub_agents:
+  - config_path: sub_agents/coder.yaml
+  - config_path: sub_agents/reviewer.yaml

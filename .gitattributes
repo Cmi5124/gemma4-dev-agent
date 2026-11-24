@@ -7,3 +7,6 @@ experiments/gemma4-v0.16/submission/** -text
 experiments/gemma4-v0.17/submission/** -text
 experiments/gemma4-v0.18/submission/** -text
 experiments/gemma4-v0.19/submission/** -text
+experiments/gemma4-v0.23-pure6/** -text
+experiments/gemma4-v0.24-twostage/** -text
+experiments/gemma4-v0.23-pure6/V021A_TO_V023_PURE6.patch whitespace=-blank-at-eol

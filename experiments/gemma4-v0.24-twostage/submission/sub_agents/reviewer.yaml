@@ -1,0 +1,15 @@
+name: reviewer_agent
+description: Stage 2 fresh-context verification and finalization agent that audits git diff against issue requirements, fixes missed edge cases or hygiene issues, and calls submit_patch.
+model: gemma-4-31b-it-qat-w4a16-ct
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+instruction: !include ../prompts/reviewer.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include ../configs/reviewer_sampling.yaml

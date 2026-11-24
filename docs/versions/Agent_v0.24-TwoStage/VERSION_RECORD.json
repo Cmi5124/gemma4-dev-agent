@@ -1,0 +1,97 @@
+{
+  "version": "Agent_v0.24-TwoStage",
+  "candidate": "Agent_v0.24-TwoStage (SequentialAgent: Stage 1 Coder 5-Tool -> Stage 2 Fresh-Context Reviewer include_contents=none 6-Tool + Shared 30-Call/15-Min Budget)",
+  "recorded_date": "2026-11-24",
+  "freeze": {
+    "version": "Agent_v0.24-TwoStage",
+    "phase": "CANONICAL_LOCAL_FREEZE",
+    "freeze_timestamp_utc": "2026-11-24T02:40:21Z",
+    "canonical_zip": "c:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\.local\\artifacts\\gemma4-v0.24-twostage\\frozen\\Agent_v0.24-TwoStage\\submission.zip",
+    "submission_bytes": 6939,
+    "submission_sha256": "01A808EFE7022CCC8943B2856D2AF7CD16568B6F6ED034CD01C30D3063B1FB53",
+    "manifest_sha256": "5E25D9C02B1F7CABE59E3A155207F01236D5D85402B6C089D4786DDE0869BD8E",
+    "compiler_status": "LOCAL_COMPILER_PASS",
+    "offline_handoff_smoke": "OFFLINE_DETERMINISTIC_HANDOFF_SMOKE_PASS",
+    "windows_tests": "8/8 PASS",
+    "wsl_tests": "8/8 PASS",
+    "status": "FROZEN_SLOT2_CANDIDATE_NOT_SUBMITTED",
+    "freeze_receipt_sha256": "BD3186F85342A6579E762475D008D255FC47A4D7B38CF3C84A2B6BA9D7C64956"
+  },
+  "manifest": {
+    "version": "Agent_v0.24-TwoStage",
+    "parent_version": "Agent_v0.23-Pure6",
+    "parent_zip_sha256": "3E017544D0ACD6030692237349003459F5DDF006531A46A10ABD0453621D7BC3",
+    "candidate": "Agent_v0.24-TwoStage (SequentialAgent: Stage 1 Coder 5-Tool -> Stage 2 Fresh-Context Reviewer include_contents=none 6-Tool + Shared 30-Call/15-Min Budget)",
+    "freeze_timestamp_utc": "2026-11-24T02:40:21Z",
+    "canonical_directory": "c:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\.local\\artifacts\\gemma4-v0.24-twostage\\frozen\\Agent_v0.24-TwoStage",
+    "submission": {
+      "name": "submission.zip",
+      "bytes": 6939,
+      "sha256": "01A808EFE7022CCC8943B2856D2AF7CD16568B6F6ED034CD01C30D3063B1FB53",
+      "members": {
+        "agent.yaml": {
+          "bytes": 298,
+          "sha256": "9146F8D6221CC272464CD46FF77030FA7DF2A0E4B18294433E8B89D2A803F6FC",
+          "crc32": "8358F641"
+        },
+        "configs/coder_sampling.yaml": {
+          "bytes": 121,
+          "sha256": "BCB06B0CDDFC915DDB91F2CF65868D608493ACDCBF96D653D3BFC4707EC0A0B2",
+          "crc32": "726C12A3"
+        },
+        "configs/reviewer_sampling.yaml": {
+          "bytes": 119,
+          "sha256": "A4DA859BE4C61D544B61444EBB72A938B65B4A42F4C6CC442C2C5847D57CF52B",
+          "crc32": "FAF0A1F6"
+        },
+        "eval_config.yaml": {
+          "bytes": 96,
+          "sha256": "1B0CD90C2A5DFD32F4B9FA75F9C301B6FEF7434F1BC82B4F7D2A0E800566006D",
+          "crc32": "7E9AEB8B"
+        },
+        "prompts/coder.md": {
+          "bytes": 5895,
+          "sha256": "26C9AA19BA51E73299EFDD6DC41BBD5BB51FA3EE2076627641EF11FA7DEF98BD",
+          "crc32": "5F82C62B"
+        },
+        "prompts/reviewer.md": {
+          "bytes": 4100,
+          "sha256": "3A493E711F395D4F0D51DB604E21F830973931A399DA562FFBB2206847DE91E5",
+          "crc32": "E4A1C096"
+        },
+        "sub_agents/coder.yaml": {
+          "bytes": 514,
+          "sha256": "034D02B0436D4CB85097D15791B06A7845EFF3631AA521AF17D1213CCC3833AD",
+          "crc32": "D064A2B0"
+        },
+        "sub_agents/reviewer.yaml": {
+          "bytes": 544,
+          "sha256": "F13DCFA080A4069215D5113349E57F7F2872A6C5C6880A0D1E7A890DC1CBCE97",
+          "crc32": "76B6DCC8"
+        }
+      }
+    },
+    "compiler_receipt": {
+      "path": ".local/artifacts/gemma4-v0.24-twostage/local-validation-v1/official-compiler/COMPILER_RESULT.json",
+      "bytes": 5769,
+      "sha256": "F59341BBFBDAC58EBF19D0039DE803AEDC245C07AB607A2DD2461AF8CF62B54B",
+      "status": "LOCAL_COMPILER_PASS"
+    },
+    "offline_handoff_smoke_receipt": {
+      "path": ".local/artifacts/gemma4-v0.24-twostage/local-validation-v1/HANDOFF_SMOKE_RESULT.json",
+      "bytes": 1193,
+      "sha256": "FE5E8AAC4082722E2530D975BB803020E57A1CFF1A50DAFBD8A6D5532E302632",
+      "status": "OFFLINE_DETERMINISTIC_HANDOFF_SMOKE_PASS"
+    }
+  },
+  "status": {
+    "ENGINEERING_QUALIFIED": "YES",
+    "OFFICIAL_COMPILER": "LOCAL_COMPILER_PASS",
+    "OFFLINE_DETERMINISTIC_HANDOFF_SMOKE": "PASS",
+    "BEHAVIORAL_VALIDATION": "NOT_RUN",
+    "HIDDEN_SCORER_PARITY": "NOT_VERIFIED",
+    "PERFORMANCE_IMPROVEMENT": "NOT_VERIFIED",
+    "RELEASE_READY": "NO",
+    "KAGGLE_SUBMITTED": "NO"
+  }
+}
