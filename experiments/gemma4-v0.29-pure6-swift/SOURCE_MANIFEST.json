@@ -1,0 +1,26 @@
+{
+  "candidate": "Agent_v0.29-Pure6-Swift",
+  "parent_version": "Agent_v0.21A",
+  "parent_frozen_zip_sha256": "F029E6E8E5285CA5751ADEF7B1BD4D367777475228493CBCC18D8CC386917126",
+  "members": {
+    "agent.yaml": {
+      "bytes": 265,
+      "sha256": "D688349F43D82B50A0D7FFAE2491E07D74D8C1B40B9CCC35B9D61115B2998226"
+    },
+    "configs/sampling.yaml": {
+      "bytes": 120,
+      "sha256": "4F35EAD8761B155B5D6780D6969EE3BBD52827754D6700B0EE686CE61FC5CF12"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "D22E61341B5A71A683C3662E12F866D216B088B41B85938168BA416AB4DDB50E"
+    },
+    "prompts/system.md": {
+      "bytes": 6712,
+      "sha256": "2A0C410FE13FFBA55EB0BD1D596B5D58E918B6871D4E41D6AA59985B224BD55C"
+    }
+  },
+  "frozen": true,
+  "frozen_zip_sha256": "29D9D08C9D9CB0155CF31ABFD39092A7B3400EEDB177B2F67B297D91AD9456B8",
+  "frozen_at_utc": "2026-11-30T15:23:51.501455+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "version": "Agent_v0.29-Pure6-Swift",
+  "parent_version": "Agent_v0.21A",
+  "parent_frozen_zip_sha256": "F029E6E8E5285CA5751ADEF7B1BD4D367777475228493CBCC18D8CC386917126",
+  "frozen_zip_path": ".local/artifacts/gemma4-v0.29-pure6-swift/frozen/Agent_v0.29-Pure6-Swift/submission.zip",
+  "frozen_zip_bytes": 3861,
+  "frozen_zip_sha256": "29D9D08C9D9CB0155CF31ABFD39092A7B3400EEDB177B2F67B297D91AD9456B8",
+  "status": {
+    "ENGINEERING_QUALIFIED": "YES",
+    "OFFICIAL_COMPILER": "LOCAL_COMPILER_PASS",
+    "PRODUCTION_WRAPPER_SMOKE": "OFFLINE_PRODUCTION_WRAPPER_SWIFT_SMOKE_PASS",
+    "BEHAVIORAL_VALIDATION": "NOT_RUN",
+    "HIDDEN_SCORER_PARITY": "NOT_VERIFIED",
+    "PERFORMANCE_IMPROVEMENT": "NOT_VERIFIED",
+    "RELEASE_READY": "NO",
+    "KAGGLE_SUBMITTED": "YES",
+    "KAGGLE_DELIVERY_STATE": "SubmissionStatus.PENDING"
+  },
+  "created_at_utc": "2026-11-30T15:23:51.501455+00:00",
+  "kaggle_submission_id": 59164178,
+  "kaggle_submission_date_utc": "2026-11-30 15:24:25.750000",
+  "kaggle_description": "Agent_v0.29-Pure6-Swift | Pure6 Swift include_thoughts=true | 3072/30c/10m | frozen 29D9D08C9D9C | parent v0.21A"
+}
