@@ -1,0 +1,117 @@
+{
+  "version": "Agent_v0.26-MiniH2",
+  "candidate": "Agent_v0.26-MiniH2 (Hybrid Harness 1 + Mini-Harness^2: ParallelAgent Read-Only Direct/Boundary Proposers -> Fresh-Context Probe and Compose Coder + 45 Calls)",
+  "recorded_date": "2026-11-27",
+  "freeze": {
+    "version": "Agent_v0.26-MiniH2",
+    "phase": "CANONICAL_LOCAL_FREEZE",
+    "freeze_timestamp_utc": "2026-11-27T04:58:29Z",
+    "canonical_zip": "c:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\.local\\artifacts\\gemma4-v0.26-minih2\\frozen\\Agent_v0.26-MiniH2\\submission.zip",
+    "submission_bytes": 7123,
+    "submission_sha256": "1A4297120BB293AF5C01C55155668F88C97FEAF7C8295671C42949DEEC8ADE48",
+    "manifest_sha256": "EBF4B80FE9792474CF50827DC6FC7BDB89C0D39CD65C8457276E4FDB0492E679",
+    "compiler_status": "LOCAL_COMPILER_PASS",
+    "windows_tests": "8/8 PASS",
+    "wsl_tests": "8/8 PASS",
+    "status": "FROZEN_LOCAL_CANDIDATE_NOT_SUBMITTED",
+    "offline_parallel_handoff_smoke": "OFFLINE_DETERMINISTIC_PARALLEL_HANDOFF_SMOKE_PASS",
+    "freeze_receipt_sha256": "DC585A6ACE13F0899A2F1D3694009D8B0AD5DFB76FBDF4BAF6EA363074AA59DE"
+  },
+  "manifest": {
+    "version": "Agent_v0.26-MiniH2",
+    "parent_version": "Agent_v0.25-DeepLean",
+    "parent_zip_sha256": "240C988D97DC18A9B808D6358819383A25719CC401B7939F05CFE5D264DA4B0E",
+    "candidate": "Agent_v0.26-MiniH2 (Hybrid Harness 1 + Mini-Harness^2: ParallelAgent Read-Only Direct/Boundary Proposers -> Fresh-Context Probe and Compose Coder + 45 Calls)",
+    "freeze_timestamp_utc": "2026-11-27T04:58:29Z",
+    "canonical_directory": "c:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\.local\\artifacts\\gemma4-v0.26-minih2\\frozen\\Agent_v0.26-MiniH2",
+    "submission": {
+      "name": "submission.zip",
+      "bytes": 7123,
+      "sha256": "1A4297120BB293AF5C01C55155668F88C97FEAF7C8295671C42949DEEC8ADE48",
+      "members": {
+        "agent.yaml": {
+          "bytes": 382,
+          "sha256": "6AA295B441915A8646C8EFB6DFE3ADD184C668CAC43B487CBD72E1D9CE6F4E49",
+          "crc32": "3EB5D552"
+        },
+        "configs/composer_sampling.yaml": {
+          "bytes": 120,
+          "sha256": "B737211878D683D11429EF57A6622EE40AB685BAB052A30AD4D57A3E885D06DF",
+          "crc32": "34946478"
+        },
+        "configs/proposer_boundary_sampling.yaml": {
+          "bytes": 121,
+          "sha256": "C9486103A70383D4BA541A8EB7BF3469334A7B0AFB3AA39AE19E5B072F65456A",
+          "crc32": "1E5824F8"
+        },
+        "configs/proposer_direct_sampling.yaml": {
+          "bytes": 121,
+          "sha256": "A6C22A7A2DF0BFA7E93A14574CEA8B6368E18CCB39957D20B0A5684DDBA63D8C",
+          "crc32": "774C6FAA"
+        },
+        "eval_config.yaml": {
+          "bytes": 96,
+          "sha256": "06F674F5B5C913E064400B8FA5A5718E8755C7F40D31C990AD5C5B8ED7807D21",
+          "crc32": "3B5864D0"
+        },
+        "prompts/coder_composer.md": {
+          "bytes": 4694,
+          "sha256": "A4160A4DFB234D7ECB42F4BDF1D557C3B78AE8F7D005A98D60DE10F8FC2007DA",
+          "crc32": "CD13C024"
+        },
+        "prompts/proposer_boundary.md": {
+          "bytes": 1489,
+          "sha256": "A12D219F8862B5D14E467A3C9386BD82A499766D5AD26C95811041ACAF36000E",
+          "crc32": "74BDB5CE"
+        },
+        "prompts/proposer_direct.md": {
+          "bytes": 1256,
+          "sha256": "F3A5404CE2B604C38FC397BC3655580A15712CE6E92702BB352986E72DE42730",
+          "crc32": "0BAA3E2A"
+        },
+        "sub_agents/coder_composer.yaml": {
+          "bytes": 579,
+          "sha256": "A593690E73D96BD1337B7FFBE1E0AFD525F6A89E8287E9C3679C4DB1B63A939C",
+          "crc32": "4D0817B2"
+        },
+        "sub_agents/propose_parallel.yaml": {
+          "bytes": 296,
+          "sha256": "8F9408331068665F782B73A554DA778D0766DD697B61BD5602BD7B1FA9490336",
+          "crc32": "2794A2F6"
+        },
+        "sub_agents/proposer_boundary.yaml": {
+          "bytes": 446,
+          "sha256": "23E4C7E6CCA288E0E6BF0FC9C14966ABDFF6C4CC89BB3AB6F24FDAE2B158EE31",
+          "crc32": "99E758A4"
+        },
+        "sub_agents/proposer_direct.yaml": {
+          "bytes": 452,
+          "sha256": "1DB9905D02DE84ED713DB2F67F1AF1E15982F7221D36D619AC7B1F971C3649B6",
+          "crc32": "8F529026"
+        }
+      }
+    },
+    "compiler_receipt": {
+      "path": ".local/artifacts/gemma4-v0.26-minih2/local-validation-v1/official-compiler/COMPILER_RESULT.json",
+      "bytes": 5643,
+      "sha256": "AF9DE0EC514C4EBEB815AB85C61940B84003E24603F83A280513EEB234CF5B9E",
+      "status": "LOCAL_COMPILER_PASS"
+    },
+    "offline_parallel_handoff_smoke_receipt": {
+      "path": ".local/artifacts/gemma4-v0.26-minih2/local-validation-v1/PARALLEL_HANDOFF_SMOKE_RESULT.json",
+      "bytes": 1491,
+      "sha256": "4F87A235DA7FE9CAEEFBB1734C44ADCB4215A243C59862A234FFB33CDAE0908A",
+      "status": "OFFLINE_DETERMINISTIC_PARALLEL_HANDOFF_SMOKE_PASS"
+    }
+  },
+  "status": {
+    "ENGINEERING_QUALIFIED": "YES",
+    "OFFICIAL_COMPILER": "LOCAL_COMPILER_PASS",
+    "BEHAVIORAL_VALIDATION": "NOT_RUN",
+    "HIDDEN_SCORER_PARITY": "NOT_VERIFIED",
+    "PERFORMANCE_IMPROVEMENT": "NOT_VERIFIED",
+    "RELEASE_READY": "NO",
+    "KAGGLE_SUBMITTED": "NO",
+    "OFFLINE_DETERMINISTIC_PARALLEL_HANDOFF_SMOKE": "PASS"
+  }
+}

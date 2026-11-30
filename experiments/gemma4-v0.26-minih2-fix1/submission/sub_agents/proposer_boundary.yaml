@@ -1,0 +1,11 @@
+name: proposer_boundary
+description: Read-only contrastive proposer focused on callers, secondary requirements, edge cases, and alternative root causes.
+model: gemma-4-31b-it-qat-w4a16-ct
+output_key: proposal_b
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+instruction: !include ../prompts/proposer_boundary.md
+tools:
+  - read_file
+  - run_command
+generate_content_config: !include ../configs/proposer_boundary_sampling.yaml

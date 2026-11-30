@@ -1,0 +1,11 @@
+--- a/submission/prompts/system.md
++++ b/submission/prompts/system.md
+@@ -17,7 +17,7 @@
+    - Strictly adhere to specified error messages, exception types, return types, HTTP status codes, and public API signatures. For documentation-code tasks (such as `docs_src/`), edit the executable source files referenced by the issue. Preserve existing public interfaces and unrelated behavior.
+ 
+ 3. **Run bounded targeted tests only (pre-existing repository tests may be broken).**
+-   - **Run ONLY targeted tests with bounded output:** Run only the narrowest test file or selector directly verifying the modified behavior and keep output compact so noisy logs do not bloat context (e.g., `pytest path/to/test_target.py -k test_feature --tb=short -q | tail -n 60` or `python3 -m unittest path/to/test_target.py`).
++   - **Run ONLY targeted tests with bounded output:** Run only the narrowest test file or selector directly verifying the modified behavior and keep output compact so noisy logs do not bloat context (e.g., `set -o pipefail; pytest path/to/test_target.py -k test_feature --tb=short -q | tail -n 60` or `python3 -m unittest path/to/test_target.py`; whenever piping any verification command to `tail`, always prefix with `set -o pipefail;` so failing or missing test runners preserve their nonzero exit code instead of returning `0`).
+    - **NEVER run bare `pytest` or full-repository sweeps:** Never run bare `pytest`, `pytest .`, `python3 -m unittest discover`, or full-repo test suites without specifying a target test file. Full test suites cause 120-second timeouts and exhaust your budget.
+    - **Ignore pre-existing unrelated test or fixture breakages:** Many repositories contain pre-existing test failures, missing `/test_data` fixtures, or optional import errors outside your scope. Treat unrelated fixture or environment tracebacks as noise—never let them hijack your diagnosis or spend turns fixing unrelated tests.
+    - **Clean inline fallback:** When existing repo tests are missing or blocked by environment/fixture breakages, verify syntax, the primary bug, and 1–2 boundary/caller cases with one fast `python3 -B -c "..."` check without creating scratch files inside `/workspace`.

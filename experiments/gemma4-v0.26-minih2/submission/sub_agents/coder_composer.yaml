@@ -1,0 +1,15 @@
+name: coder_composer
+description: Fresh-context Probe and Compose implementation agent that contrasts Proposal A and Proposal B against real source, applies the minimal complete fix, verifies with targeted tests, and calls submit_patch.
+model: gemma-4-31b-it-qat-w4a16-ct
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+instruction: !include ../prompts/coder_composer.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include ../configs/composer_sampling.yaml

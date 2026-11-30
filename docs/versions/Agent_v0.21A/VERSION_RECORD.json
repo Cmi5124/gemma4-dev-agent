@@ -1,0 +1,79 @@
+{
+  "version": "Agent_v0.21A",
+  "candidate": "6-Tool Pure Coder + Official Sampling Config (temp=0.2, thinking=4096) + 30-Call/15-Min Budget",
+  "recorded_date": "2026-11-20",
+  "freeze": {
+    "version": "Agent_v0.21A",
+    "phase": "CANONICAL_LOCAL_FREEZE",
+    "freeze_timestamp_utc": "2026-11-20T06:39:33Z",
+    "canonical_zip": "c:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\.local\\artifacts\\gemma4-v0.21a\\frozen\\Agent_v0.21A\\submission.zip",
+    "submission_bytes": 3569,
+    "submission_sha256": "F029E6E8E5285CA5751ADEF7B1BD4D367777475228493CBCC18D8CC386917126",
+    "manifest_sha256": "2871B9061D8DF81004D59F186CB41D2A7755AF7EA472D89475C8489030C03652",
+    "compiler_status": "LOCAL_COMPILER_PASS",
+    "windows_tests": "8/8 PASS",
+    "wsl_tests": "8/8 PASS",
+    "status": "FROZEN_READY_FOR_NEXT_QUOTA_WINDOW"
+  },
+  "manifest": {
+    "version": "Agent_v0.21A",
+    "candidate": "6-Tool Pure Coder + Official Sampling Config (temp=0.2, thinking=4096) + 30-Call/15-Min Budget",
+    "freeze_timestamp_utc": "2026-11-20T06:39:33Z",
+    "canonical_directory": "c:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\.local\\artifacts\\gemma4-v0.21a\\frozen\\Agent_v0.21A",
+    "submission": {
+      "name": "submission.zip",
+      "bytes": 3569,
+      "sha256": "F029E6E8E5285CA5751ADEF7B1BD4D367777475228493CBCC18D8CC386917126",
+      "members": {
+        "agent.yaml": {
+          "bytes": 259,
+          "sha256": "A5D436A6A2D0291DAEF6CC1EEEFAB9052544CBD7ABFD399D92EC39C393F4F077",
+          "crc32": "96CCD8C6"
+        },
+        "configs/sampling.yaml": {
+          "bytes": 120,
+          "sha256": "3DAB0B2506DAE34CE92FEF7B380D6073729104B23FE2CF66D44AC1D2F213AA6A",
+          "crc32": "F887AC4F"
+        },
+        "eval_config.yaml": {
+          "bytes": 96,
+          "sha256": "1B0CD90C2A5DFD32F4B9FA75F9C301B6FEF7434F1BC82B4F7D2A0E800566006D",
+          "crc32": "7E9AEB8B"
+        },
+        "prompts/system.md": {
+          "bytes": 6174,
+          "sha256": "7C6343FC186876F6DFBEBA60D8CC086143FDD3EBFB0842D4930AE3C3FF53A181",
+          "crc32": "BCB2F0BA"
+        }
+      }
+    },
+    "compiler_receipt": {
+      "path": ".local/artifacts/gemma4-v0.21a/local-validation-v1/official-compiler/COMPILER_RESULT.json",
+      "bytes": 4910,
+      "sha256": "27A6A2FA14D89E7F45A1551A35174C7BABEED8D508835443C3C097CD26E0D173",
+      "status": "LOCAL_COMPILER_PASS"
+    }
+  },
+  "status": {
+    "ENGINEERING_QUALIFIED": "YES",
+    "OFFICIAL_COMPILER": "LOCAL_COMPILER_PASS",
+    "BEHAVIORAL_VALIDATION": "NOT_RUN",
+    "HIDDEN_SCORER_PARITY": "NOT_VERIFIED",
+    "PERFORMANCE_IMPROVEMENT": "NOT_VERIFIED",
+    "RELEASE_READY": "NO",
+    "KAGGLE_SUBMITTED": "YES",
+    "KAGGLE_DELIVERY_STATE": "OFFICIALLY_SCORED"
+  },
+  "kaggle": {
+    "competition": "gemma-4-developer-agent",
+    "kaggle_submission_id": "58691850",
+    "submission_timestamp_utc": "2026-11-21T23:49:53.740000Z",
+    "description": "Agent_v0.21A | 6-Tool Pure Coder + sampling.yaml + 30 calls | frozen F029E6E8E528",
+    "status": "OFFICIALLY_SCORED",
+    "observed_cli_status": "SubmissionStatus.COMPLETE",
+    "public_score": 0.18,
+    "quota_remaining_today": 0,
+    "receipt_path": ".local/artifacts/gemma4-v0.21a/submissions/Agent_v0.21A_KAGGLE_SUBMISSION_RECEIPT_20261121T234953Z.json",
+    "score_reconciliation_path": ".local/artifacts/gemma4-v0.21a/submissions/Agent_v0.21A_KAGGLE_SCORE_RECONCILIATION_20261124T021308Z.json"
+  }
+}

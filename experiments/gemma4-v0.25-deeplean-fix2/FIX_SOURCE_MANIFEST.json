@@ -1,0 +1,23 @@
+{
+  "issue_id": "V025F1-R1-001",
+  "candidate": "Agent_v0.25-DeepLean-Fix2",
+  "members": {
+    "agent.yaml": {
+      "bytes": 267,
+      "sha256": "0D9692E14C28F7B68B199B35EC358CDB437C506C58CDA59E6F91772A1236D7E7"
+    },
+    "configs/sampling.yaml": {
+      "bytes": 121,
+      "sha256": "02F1016F77CC5B0A030B81CE86B104B0FB92C801A384A109982D5FEE3FFC7C46"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "7E6FA334446D077FEBCA31BBD788D3171E0155D719FB75E6FD97B9FBDEF8F2F0"
+    },
+    "prompts/system.md": {
+      "bytes": 8367,
+      "sha256": "21B302C21F47CF8722C1299A73418C3C8AD8C2F286466C52340231987A584B14"
+    }
+  },
+  "frozen": false
+}

@@ -1,0 +1,11 @@
+name: proposer_direct
+description: Read-only direct localization proposer focused on the explicit file paths, tracebacks, and primary symptom stated in the issue.
+model: gemma-4-31b-it-qat-w4a16-ct
+output_key: proposal_a
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+instruction: !include ../prompts/proposer_direct.md
+tools:
+  - read_file
+  - run_command
+generate_content_config: !include ../configs/proposer_direct_sampling.yaml

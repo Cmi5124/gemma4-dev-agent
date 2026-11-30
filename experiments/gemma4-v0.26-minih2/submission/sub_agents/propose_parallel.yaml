@@ -1,0 +1,6 @@
+agent_class: ParallelAgent
+name: propose_parallel_stage
+description: Parallel read-only hypothesis generation stage producing two contrastive root-cause and fix proposals without modifying workspace files.
+sub_agents:
+  - config_path: proposer_direct.yaml
+  - config_path: proposer_boundary.yaml

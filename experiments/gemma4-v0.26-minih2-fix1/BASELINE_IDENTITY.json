@@ -1,0 +1,58 @@
+{
+  "candidate": "Agent_v0.26-MiniH2",
+  "issue_id": "V026-R1-001",
+  "frozen_zip_sha256": "1A4297120BB293AF5C01C55155668F88C97FEAF7C8295671C42949DEEC8ADE48",
+  "frozen_zip_bytes": 7123,
+  "members": {
+    "agent.yaml": {
+      "bytes": 382,
+      "sha256": "6AA295B441915A8646C8EFB6DFE3ADD184C668CAC43B487CBD72E1D9CE6F4E49"
+    },
+    "configs/composer_sampling.yaml": {
+      "bytes": 120,
+      "sha256": "B737211878D683D11429EF57A6622EE40AB685BAB052A30AD4D57A3E885D06DF"
+    },
+    "configs/proposer_boundary_sampling.yaml": {
+      "bytes": 121,
+      "sha256": "C9486103A70383D4BA541A8EB7BF3469334A7B0AFB3AA39AE19E5B072F65456A"
+    },
+    "configs/proposer_direct_sampling.yaml": {
+      "bytes": 121,
+      "sha256": "A6C22A7A2DF0BFA7E93A14574CEA8B6368E18CCB39957D20B0A5684DDBA63D8C"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "06F674F5B5C913E064400B8FA5A5718E8755C7F40D31C990AD5C5B8ED7807D21"
+    },
+    "prompts/coder_composer.md": {
+      "bytes": 4694,
+      "sha256": "A4160A4DFB234D7ECB42F4BDF1D557C3B78AE8F7D005A98D60DE10F8FC2007DA"
+    },
+    "prompts/proposer_boundary.md": {
+      "bytes": 1489,
+      "sha256": "A12D219F8862B5D14E467A3C9386BD82A499766D5AD26C95811041ACAF36000E"
+    },
+    "prompts/proposer_direct.md": {
+      "bytes": 1256,
+      "sha256": "F3A5404CE2B604C38FC397BC3655580A15712CE6E92702BB352986E72DE42730"
+    },
+    "sub_agents/coder_composer.yaml": {
+      "bytes": 579,
+      "sha256": "A593690E73D96BD1337B7FFBE1E0AFD525F6A89E8287E9C3679C4DB1B63A939C"
+    },
+    "sub_agents/propose_parallel.yaml": {
+      "bytes": 296,
+      "sha256": "8F9408331068665F782B73A554DA778D0766DD697B61BD5602BD7B1FA9490336"
+    },
+    "sub_agents/proposer_boundary.yaml": {
+      "bytes": 446,
+      "sha256": "23E4C7E6CCA288E0E6BF0FC9C14966ABDFF6C4CC89BB3AB6F24FDAE2B158EE31"
+    },
+    "sub_agents/proposer_direct.yaml": {
+      "bytes": 452,
+      "sha256": "1DB9905D02DE84ED713DB2F67F1AF1E15982F7221D36D619AC7B1F971C3649B6"
+    }
+  },
+  "contract_test_sha256": "5AB48030190EA3D602CFCB6668AA91C990C024D32F4A30FBFEA555CCFF15AB39",
+  "provenance": "Actual original frozen ZIP and hash-verified original source test; copy created before Fix1"
+}

@@ -1,0 +1,6 @@
+agent_class: SequentialAgent
+name: gemma4_v026_minih2_agent
+description: Hybrid Harness 1 + Mini-Harness^2 workflow pairing parallel read-only contrastive diagnosis (Propose) with fresh-context implementation, real test probing, and patch composition (Probe and Compose).
+sub_agents:
+  - config_path: sub_agents/propose_parallel.yaml
+  - config_path: sub_agents/coder_composer.yaml

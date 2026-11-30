@@ -1,0 +1,24 @@
+{
+  "candidate": "Agent_v0.28-Pure6-FastClean",
+  "parent_version": "Agent_v0.21A",
+  "parent_frozen_zip_sha256": "F029E6E8E5285CA5751ADEF7B1BD4D367777475228493CBCC18D8CC386917126",
+  "members": {
+    "agent.yaml": {
+      "bytes": 269,
+      "sha256": "9A79D489C65FF913FD38AF18A922E5D5F0466232004B61D21FA2697264C92147"
+    },
+    "configs/sampling.yaml": {
+      "bytes": 121,
+      "sha256": "F6DDA212BFE68F2496A20B799BD6100118B88F3DAD638C60EB8E7E097B74A74F"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "AE42AE97538FC7D09462AC1D7C236F383ACB9A058F713475CDDF3EFDC13218B6"
+    },
+    "prompts/system.md": {
+      "bytes": 8360,
+      "sha256": "42A721C2C9647AA916E9AAFFA5AD4BD8276D5F2CCDB4B20BAE0C14BE6FFBED12"
+    }
+  },
+  "frozen": false
+}

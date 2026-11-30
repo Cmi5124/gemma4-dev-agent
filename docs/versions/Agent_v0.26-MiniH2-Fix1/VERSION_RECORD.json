@@ -1,0 +1,170 @@
+{
+  "version": "Agent_v0.26-MiniH2-Fix1",
+  "candidate": "Agent_v0.26-MiniH2-Fix1 (Hybrid Harness 1 + Mini-Harness^2 + Continuation Pass-Through Fix1 for V026-R1-001)",
+  "recorded_date": "2026-11-27",
+  "freeze": {
+    "version": "Agent_v0.26-MiniH2-Fix1",
+    "phase": "CANONICAL_LOCAL_FREEZE",
+    "freeze_timestamp_utc": "2026-11-27T08:06:42Z",
+    "canonical_zip": "c:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\.local\\artifacts\\gemma4-v0.26-minih2-fix1\\frozen\\Agent_v0.26-MiniH2-Fix1\\submission.zip",
+    "submission_bytes": 8103,
+    "submission_sha256": "94A10C95F6E15017AF0660FEFDD8B6A051A2E784B9A964D234F2E6BA8F288760",
+    "manifest_sha256": "990EED59E282FA14924D79E32561BFDBEF0EF6B499EAAAC157F1E695853A0337",
+    "parent_v026_zip_sha256": "1A4297120BB293AF5C01C55155668F88C97FEAF7C8295671C42949DEEC8ADE48",
+    "compiler_status": "LOCAL_COMPILER_PASS",
+    "windows_tests": "12/12 PASS (8/8 inherited + 4/4 Fix1 continuation)",
+    "wsl_tests": "12/12 PASS (8/8 inherited + 4/4 Fix1 continuation)",
+    "cpu_continuation_probe": "PASS (10/10 scripted CPU observations; Review 2)",
+    "independent_review2": "V026_REVIEW2_TECHNICAL_PASS_WITH_RISKS (non-author reviewer PASS)",
+    "issue_v026_r1_001_state": "CLOSED_VERIFIED",
+    "status": "FROZEN_LOCAL_CANDIDATE_NOT_SUBMITTED",
+    "freeze_receipt_sha256": "113EE4977909A26DA9AEBC256D3EFD6B93FC5E72F8B8522F82F12FC81468C4AF"
+  },
+  "manifest": {
+    "version": "Agent_v0.26-MiniH2-Fix1",
+    "parent_version": "Agent_v0.26-MiniH2",
+    "parent_zip_sha256": "1A4297120BB293AF5C01C55155668F88C97FEAF7C8295671C42949DEEC8ADE48",
+    "scoped_issue_closed": "V026-R1-001",
+    "candidate": "Agent_v0.26-MiniH2-Fix1 (Hybrid Harness 1 + Mini-Harness^2 + Continuation Pass-Through Fix1 for V026-R1-001)",
+    "freeze_timestamp_utc": "2026-11-27T08:06:42Z",
+    "canonical_directory": "c:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\.local\\artifacts\\gemma4-v0.26-minih2-fix1\\frozen\\Agent_v0.26-MiniH2-Fix1",
+    "source_directory": "c:\\Users\\ADMIN\\Documents\\Project\\gemma4-dev-agent\\experiments\\gemma4-v0.26-minih2-fix1",
+    "codex_worktree_provenance_source": "C:\\Users\\ADMIN\\.codex\\worktrees\\gemma4-v023-v024-checkpoint\\gemma4-dev-agent\\experiments\\gemma4-v0.26-minih2-fix1",
+    "submission": {
+      "name": "submission.zip",
+      "bytes": 8103,
+      "sha256": "94A10C95F6E15017AF0660FEFDD8B6A051A2E784B9A964D234F2E6BA8F288760",
+      "members": {
+        "agent.yaml": {
+          "bytes": 382,
+          "sha256": "6AA295B441915A8646C8EFB6DFE3ADD184C668CAC43B487CBD72E1D9CE6F4E49",
+          "crc32": "3EB5D552"
+        },
+        "configs/composer_sampling.yaml": {
+          "bytes": 120,
+          "sha256": "B737211878D683D11429EF57A6622EE40AB685BAB052A30AD4D57A3E885D06DF",
+          "crc32": "34946478"
+        },
+        "configs/proposer_boundary_sampling.yaml": {
+          "bytes": 121,
+          "sha256": "C9486103A70383D4BA541A8EB7BF3469334A7B0AFB3AA39AE19E5B072F65456A",
+          "crc32": "1E5824F8"
+        },
+        "configs/proposer_direct_sampling.yaml": {
+          "bytes": 121,
+          "sha256": "A6C22A7A2DF0BFA7E93A14574CEA8B6368E18CCB39957D20B0A5684DDBA63D8C",
+          "crc32": "774C6FAA"
+        },
+        "eval_config.yaml": {
+          "bytes": 96,
+          "sha256": "06F674F5B5C913E064400B8FA5A5718E8755C7F40D31C990AD5C5B8ED7807D21",
+          "crc32": "3B5864D0"
+        },
+        "prompts/coder_composer.md": {
+          "bytes": 5511,
+          "sha256": "73DBBEF386669A2BF20F29B275AB878D4CA6DF70E8B62FEB11F64BE97B734303",
+          "crc32": "F9AD8E19"
+        },
+        "prompts/proposer_boundary.md": {
+          "bytes": 2158,
+          "sha256": "71E206A892B8ECF29ACFE2FAA212FC4C863BAA706275F149FF677C49B9685E94",
+          "crc32": "8514F042"
+        },
+        "prompts/proposer_direct.md": {
+          "bytes": 1925,
+          "sha256": "D8ABE4B3FF76F7DDE58EFA5B3919A2D8A73C5FC82E3F03A45DCDA871A10A49F5",
+          "crc32": "941FB61A"
+        },
+        "sub_agents/coder_composer.yaml": {
+          "bytes": 579,
+          "sha256": "A593690E73D96BD1337B7FFBE1E0AFD525F6A89E8287E9C3679C4DB1B63A939C",
+          "crc32": "4D0817B2"
+        },
+        "sub_agents/propose_parallel.yaml": {
+          "bytes": 296,
+          "sha256": "8F9408331068665F782B73A554DA778D0766DD697B61BD5602BD7B1FA9490336",
+          "crc32": "2794A2F6"
+        },
+        "sub_agents/proposer_boundary.yaml": {
+          "bytes": 446,
+          "sha256": "23E4C7E6CCA288E0E6BF0FC9C14966ABDFF6C4CC89BB3AB6F24FDAE2B158EE31",
+          "crc32": "99E758A4"
+        },
+        "sub_agents/proposer_direct.yaml": {
+          "bytes": 452,
+          "sha256": "1DB9905D02DE84ED713DB2F67F1AF1E15982F7221D36D619AC7B1F971C3649B6",
+          "crc32": "8F529026"
+        }
+      }
+    },
+    "exact_shipping_diff": {
+      "path": ".local/artifacts/gemma4-v0.26-minih2-fix1/local-validation/20261127T063754Z/V026_R1_001_EXACT_SHIPPING_DIFF.patch",
+      "bytes": 4324,
+      "sha256": "D23BB1531808820F5EBD320196664B3C9F032C078DD0C2E67B9AE4510B00C009"
+    },
+    "compiler_receipt": {
+      "path": ".local/artifacts/gemma4-v0.26-minih2-fix1/local-validation/20261127T063754Z/official-compiler/COMPILER_RESULT.json",
+      "bytes": 3570,
+      "sha256": "D28C183963F35AA054C77D6BA788275D6319F46EF7003F18B0320CD7130798A1",
+      "status": "LOCAL_COMPILER_PASS"
+    },
+    "independent_review1_receipt": {
+      "path": ".local/artifacts/gemma4-v025-v026/independent-review1/20261127T060818Z/INDEPENDENT_REVIEW_1.json",
+      "bytes": 11318,
+      "sha256": "74EC03D6DDCCB329F8F2F8536C29697F4969B946580E63D5D447D4775BE95100",
+      "parent_verdict": "FIX_REQUIRED: V026-R1-001 (P2)"
+    },
+    "independent_review2_receipt": {
+      "path": ".local/artifacts/gemma4-v0.26-minih2-fix1/independent-review2/20261127T065628Z/INDEPENDENT_REVIEW_2.json",
+      "bytes": 11669,
+      "sha256": "09462D6FF73A9BF4579A04E6FDA67AAD1EB46877C120A138BD5DB7803DA07983",
+      "verdict": "V026_REVIEW2_TECHNICAL_PASS_WITH_RISKS",
+      "non_author_reviewer_verdict": "PASS"
+    },
+    "cpu_continuation_probe_receipt": {
+      "path": ".local/artifacts/gemma4-v0.26-minih2-fix1/independent-review2/20261127T065628Z/cpu_probe/CPU_CONTINUATION_RESULTS.json",
+      "bytes": 35805,
+      "sha256": "3B7216A21448FE2330CA8F9C013DBF0E3D002F95CA554F161062306FD5148567",
+      "status": "PASS (10/10 scripted CPU observations)"
+    },
+    "issue_ledger": {
+      "path": "experiments/gemma4-v0.26-minih2-fix1/ISSUE_LEDGER.jsonl",
+      "bytes": 2706,
+      "sha256": "8C52EDB8A870400FCB35539E27C2F739FBD8BDCCCFFCA4DFFBC0DD8B2DB0C5FE",
+      "v026_r1_001_state": "CLOSED_VERIFIED"
+    }
+  },
+  "status": {
+    "ENGINEERING_QUALIFIED": "YES",
+    "OFFICIAL_COMPILER": "LOCAL_COMPILER_PASS",
+    "INDEPENDENT_REVIEW_2": "V026_REVIEW2_TECHNICAL_PASS_WITH_RISKS",
+    "ISSUE_V026_R1_001": "CLOSED_VERIFIED",
+    "CPU_CONTINUATION_PROBE": "PASS_SCRIPTED_MECHANICS_ONLY",
+    "REAL_GEMMA_COMPLIANCE": "NOT_VERIFIED",
+    "BEHAVIORAL_VALIDATION": "NOT_RUN",
+    "HIDDEN_SCORER_PARITY": "NOT_VERIFIED",
+    "PERFORMANCE_IMPROVEMENT": "NOT_VERIFIED",
+    "EXTERNAL_ORGANIZATIONAL_INDEPENDENCE": "NOT_VERIFIED",
+    "RELEASE_READY": "NO",
+    "KAGGLE_SUBMITTED": "YES",
+    "KAGGLE_DELIVERY_STATE": "OFFICIALLY_COMPLETED_WITH_ERROR"
+  },
+  "kaggle": {
+    "competition": "gemma-4-developer-agent",
+    "kaggle_submission_id": "59024314",
+    "submission_timestamp_utc": "2026-11-28 00:01:44.163000",
+    "observed_utc": "2026-11-28T00:01:50.329600+00:00",
+    "description": "Agent_v0.26-MiniH2-Fix1 | Parallel Propose + Fresh Compose + Pure6 + Fix1 | 45 calls/15m | frozen 94A10C95F6E1 | parent v0.26-MiniH2",
+    "official_acknowledgment": "{\"message\": \"Successfully submitted to Google - The Gemma 4 Developer Agent Competition\", \"ref\": 59024314}",
+    "status": "OFFICIALLY_COMPLETED_WITH_ERROR",
+    "observed_cli_status": "SubmissionStatus.COMPLETE",
+    "public_score": "NOT_AVAILABLE",
+    "receipt_path": ".local/artifacts/gemma4-v0.26-minih2-fix1/submissions/20261128T000141Z/SUBMISSION_RECEIPT.json",
+    "receipt_sha256": "1EA8F09CA45F798167E153CAF378136412BF430098E85DFA4D9F28B08A4A8179",
+    "outcome": "RUNTIME_EXCEEDED_ERROR",
+    "error_description": "Your submission notebook exceeded the allowed runtime. Review the competition's Code Requirements page for the time limits. Note that the hidden dataset can be larger/smaller/different than the public dataset.",
+    "reconciled_timestamp_utc": "2026-11-29T08:00:24.865212Z",
+    "score_reconciliation_receipt_path": ".local/artifacts/gemma4-v0.26-minih2-fix1/submissions/Agent_v0.26-MiniH2-Fix1_KAGGLE_SCORE_RECONCILIATION_20261129T080024Z.json",
+    "score_reconciliation_receipt_sha256": "319D3F7F3EDBEB941B2B05CB37F9FAB19B495C6DE7485783DBF9B7162DB6D01E"
+  }
+}
