@@ -1,0 +1,26 @@
+{
+  "candidate": "Agent_v0.30-Pure6-Final",
+  "parent_version": "Agent_v0.21A",
+  "parent_frozen_zip_sha256": "F029E6E8E5285CA5751ADEF7B1BD4D367777475228493CBCC18D8CC386917126",
+  "members": {
+    "agent.yaml": {
+      "bytes": 265,
+      "sha256": "16CB78405E6E701782B5FF6A67F00DEA1FB9157B3E420038626A2BC8EA780342"
+    },
+    "configs/sampling.yaml": {
+      "bytes": 120,
+      "sha256": "3DAB0B2506DAE34CE92FEF7B380D6073729104B23FE2CF66D44AC1D2F213AA6A"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1B0CD90C2A5DFD32F4B9FA75F9C301B6FEF7434F1BC82B4F7D2A0E800566006D"
+    },
+    "prompts/system.md": {
+      "bytes": 7772,
+      "sha256": "806BFCF212EF020DF3E47F5C005E2B1BD09F838BCAE3472E03092318546A3D7F"
+    }
+  },
+  "frozen": true,
+  "frozen_zip_sha256": "A7E05E0F0D52890E057253E59FF831668D04B9C8AB40B3EFF11C448697705198",
+  "frozen_at_utc": "2026-12-02T00:09:49.533275+00:00"
+}

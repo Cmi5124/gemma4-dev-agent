@@ -1,0 +1,26 @@
+{
+  "candidate": "Agent_v0.21A",
+  "kaggle_submission_id": 58691850,
+  "public_score": 0.18,
+  "frozen_zip_path": ".local/artifacts/gemma4-v0.21a/frozen/Agent_v0.21A/submission.zip",
+  "frozen_zip_bytes": 3569,
+  "frozen_zip_sha256": "F029E6E8E5285CA5751ADEF7B1BD4D367777475228493CBCC18D8CC386917126",
+  "members": {
+    "agent.yaml": {
+      "bytes": 259,
+      "sha256": "A5D436A6A2D0291DAEF6CC1EEEFAB9052544CBD7ABFD399D92EC39C393F4F077"
+    },
+    "configs/sampling.yaml": {
+      "bytes": 120,
+      "sha256": "3DAB0B2506DAE34CE92FEF7B380D6073729104B23FE2CF66D44AC1D2F213AA6A"
+    },
+    "eval_config.yaml": {
+      "bytes": 96,
+      "sha256": "1B0CD90C2A5DFD32F4B9FA75F9C301B6FEF7434F1BC82B4F7D2A0E800566006D"
+    },
+    "prompts/system.md": {
+      "bytes": 6174,
+      "sha256": "7C6343FC186876F6DFBEBA60D8CC086143FDD3EBFB0842D4930AE3C3FF53A181"
+    }
+  }
+}
