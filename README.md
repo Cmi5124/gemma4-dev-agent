@@ -1,25 +1,51 @@
-# Gemma 4 Developer Agent
+# Gemma 4 Developer Agent (`gemma4-dev-agent`)
 
-Project for the Google / Kaggle Gemma 4 Developer Agent Competition.
+Open-source declarative ADK agent configurations, deterministic packaging & verification tooling, contract tests, and empirical closeout records from **Google - The Gemma 4 Developer Agent Competition** on Kaggle (`2026-10-03` – `2026-12-02`).
 
-## Status
+## Highlights
 
-Roadmap v2.0 is adopted for execution. R2-S1 model inference, R2-S2 trusted Gemma tool loop and R2-S3 trusted Gemma E2E patch verification passed. R2-S4 is DONE for the accepted trusted baseline: `STABLE_BASELINE_READY = YES`, after regression/E2E evidence review and the owner's bounded carry-forward of the unresolved P1 Docker availability risk. Hidden scorer compatibility and genuine Gemma policy-denial recovery remain NOT_VERIFIED. R2-S5 entry is ready but NOT_STARTED. Frozen baselines and historical evidence are preserved locally. See the [R2-S4 gate review](docs/r2-s4/GATE_REVIEW.md) and [mandatory risk conditions](docs/r2-s4/OWNER_RISK_DISPOSITION.md).
+- **Base model:** `gemma-4-31b-it-qat-w4a16-ct` (offline sandbox, declarative YAML via `adk-submission`, zero external model APIs).
+- **Official submissions:** `20` submissions (`0` schema or compiler errors across all uploads).
+- **Verified Personal Best (Public LB):** **`0.18`** — [`Agent_v0.21A`](experiments/gemma4-v0.21a/) (1-Agent Pure-6, `temperature: 0.2`, `top_p: 0.95`, `thinking_budget: 4096`, `include_thoughts: true`, `30` tool calls / `15` min).
+- **Final submission:** [`Agent_v0.30-Pure6-Final`](experiments/gemma4-v0.30-pure6-final/) (anchored to `Agent_v0.21A` with Stale-Read discipline, pruned `tests/`/`docs_src/` localization guidance, `set -o pipefail;` verification exit-code preservation, and language-agnostic fallback).
+- **Closeout ledger & empirical findings:** See [`docs/PROJECT_CLOSEOUT_2026-12-02.md`](docs/PROJECT_CLOSEOUT_2026-12-02.md).
 
-## Research direction
+## Key Verified Empirical Findings
 
-Graph-aware context selection with structured execution-feedback repair.
+1. **1-Agent Pure-6 consistently outperformed Graph & Multi-Agent architectures:** All four `0.17–0.18` runs (`C1`, `C5`, `Agent_v0.23-Pure6`, `Agent_v0.21A`) used a single Pure-6 agent (`run_command`, `read_file`, `edit_file`, `write_file`, `get_status`, `submit_patch`) with `thinking_budget: 4096` and `include_thoughts: true`, while every graph-enabled or multi-agent variant scored `<= 0.13` or hit Kaggle's 12-hour global timeout.
+2. **Preserving `include_thoughts: true` is critical for Gemma 4 31B:** Setting `include_thoughts: false` (`Agent_v0.28-Pure6-FastClean`) degraded multi-turn reasoning continuity and triggered a 12-hour runtime timeout; restoring `include_thoughts: true` eliminated the timeout immediately.
+3. **Sandbox pipeline exit-code trap (`set -o pipefail;`):** `swegemma` invokes `run_command` via `/bin/bash -c` without `pipefail`, so piping verification commands to `| tail` silently masks exit codes `1 -> 0` and `127 -> 0` unless prefixed with `set -o pipefail;`.
+4. **Grader timeout coupling:** In `swegemma/harness/verification.py`, `eval_config.yaml: timeout_seconds` also bounds Phase 2 grader `pytest` execution (`command_timeout_seconds`) — a key post-mortem finding documented for future harness work.
 
-Experimental progression: **B0 → B1 → B2 → B3**.
+## Repository Structure
 
-## Workflow
+```text
+experiments/
+  gemma4-v0.21a/               # Personal Best (0.18) 1-Agent Pure-6 source & contract tests
+  gemma4-v0.23-pure6/          # Harness-aligned Pure-6 (0.17)
+  gemma4-v0.24-twostage/       # Sequential Coder-Reviewer control (0.12)
+  gemma4-v0.26-minih2-fix1/    # 3-Agent Parallel Propose + Compose control
+  gemma4-v0.28-pure6-fastclean/# CleanThought (include_thoughts=false) ablation
+  gemma4-v0.29-pure6-swift/    # Reduced thinking_budget (3072 / 10m) ablation (0.13)
+  gemma4-v0.30-pure6-final/    # Final PB-anchored Pure-6 candidate + contract tests
+docs/
+  PROJECT_CLOSEOUT_2026-12-02.md
+  governance/                  # CASR governance & Git checkpoint policy
+  versions/                    # Version records & independent review handoffs
+```
 
-Author locally; use Kaggle for the official Gemma 4 runtime and evaluation. The approximately 20 GB competition dataset is intentionally excluded from Git.
+> Competition datasets, model weights, local caches, and frozen binary ZIP archives are intentionally excluded from Git (`.gitignore`).
 
-## Planning documents
+## Verification & Contract Tests
 
-See the [five-phase roadmap](docs/planning/GEMMA4_ROADMAP_V2_0_FUNCTIONAL_FIRST_2026-10-15.md), [Git checkpoint policy](docs/governance/GIT_CHECKPOINT_POLICY.md) and [`docs/sprint0/`](docs/sprint0/) for the unchanged imported baseline.
+Run the stdlib-only contract and negative `/bin/bash -c` `pipefail` test suite for the final candidate:
 
-## Agent_v0.13 version record
+```bash
+python3 -I -B experiments/gemma4-v0.30-pure6-final/tests/test_v030_final_contract.py
+```
 
-The [Agent_v0.13 version metadata](docs/versions/Agent_v0.13/README.md) records the canonical local freeze and the Owner screenshot public score of 0.13. `SCORE_PROVENANCE=OWNER_SCREENSHOT` and `ARTIFACT_MAPPING=NOT_VERIFIED`. Independent review verdicts remain `NOT_VERIFIED` and `RELEASE_READY=NO`.
+*(On Windows, the POSIX `/bin/bash` `pipefail` test skips cleanly and executes in full on Linux/WSL: `9/9 PASS`.)*
+
+## License
+
+Licensed under the **Apache License, Version 2.0**. See [`LICENSE`](LICENSE) for the full license text.
